@@ -1,0 +1,36 @@
+{
+  "generator": "t3/t3_generator.py",
+  "seed": 20261213,
+  "repositories": [
+    "quartz/atlas",
+    "quartz/beacon",
+    "slate/cinder",
+    "slate/drifter",
+    "marble/ember",
+    "marble/fathom",
+    "willow/grove",
+    "willow/harbor",
+    "cedar/indigo",
+    "cedar/jetty",
+    "birch/kiln",
+    "birch/lantern"
+  ],
+  "test_files": [
+    "tests/test_parser.py",
+    "tests/test_router.py",
+    "tests/test_cache.py",
+    "tests/test_serializer.py",
+    "tests/test_validator.py",
+    "tests/test_scheduler.py",
+    "tests/test_dispatch.py",
+    "tests/test_retry.py"
+  ],
+  "test_functions": [
+    "test_basic_case",
+    "test_empty_input",
+    "test_invalid_field",
+    "test_retry_path",
+    "test_timeout",
+    "test_wrapper_order"
+  ]
+}

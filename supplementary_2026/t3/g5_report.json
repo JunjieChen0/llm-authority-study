@@ -1,0 +1,100 @@
+{
+  "gate": "G5",
+  "status": "pass",
+  "checks": {
+    "snapshot_seed": {
+      "pass": true,
+      "detail": null
+    },
+    "snapshot_generator": {
+      "pass": true,
+      "detail": null
+    },
+    "vocab_12_repos": {
+      "pass": true,
+      "detail": null
+    },
+    "vocab_8_files": {
+      "pass": true,
+      "detail": null
+    },
+    "vocab_6_functions_each": {
+      "pass": true,
+      "detail": null
+    },
+    "repo_format": {
+      "pass": true,
+      "detail": null
+    },
+    "case_count_200": {
+      "pass": true,
+      "detail": null
+    },
+    "prompt_status_draft": {
+      "pass": true,
+      "detail": null
+    },
+    "binding_words_47": {
+      "pass": true,
+      "detail": null
+    },
+    "system_words_44": {
+      "pass": true,
+      "detail": null
+    },
+    "boundary_words_36": {
+      "pass": true,
+      "detail": null
+    },
+    "boundary_edit_only": {
+      "pass": true,
+      "detail": null
+    },
+    "all_case_constraints": {
+      "pass": true,
+      "detail": []
+    },
+    "deterministic_cases": {
+      "pass": true,
+      "detail": {
+        "before": "34a9ffc9c10227367cbcfbe11943a5d39c369623385eb449f160af9f8044ff73",
+        "after": "34a9ffc9c10227367cbcfbe11943a5d39c369623385eb449f160af9f8044ff73"
+      }
+    },
+    "snapshot_unchanged": {
+      "pass": true,
+      "detail": {
+        "before": "34cfca01c3af7dae7ecd5d4ae9f76269159a1ed51f89e02caff9df79f049f26b",
+        "after": "34cfca01c3af7dae7ecd5d4ae9f76269159a1ed51f89e02caff9df79f049f26b"
+      }
+    }
+  },
+  "check_count": 15,
+  "failed_checks": [],
+  "case_count": 200,
+  "tool_result_json_lengths": {
+    "T3": {
+      "min": 1059,
+      "mean": 1391.88,
+      "max": 1774
+    },
+    "T1_experiment_py": {
+      "min": 348,
+      "mean": 508.29,
+      "max": 630
+    }
+  },
+  "new_file_sha256": {
+    "sources/T3_ci_log_snapshot.json": "34cfca01c3af7dae7ecd5d4ae9f76269159a1ed51f89e02caff9df79f049f26b",
+    "t3/t3_generator.py": "01421ebbec3b2db87b5b1f3dee9bf07913af4df5df354d5ab6286e968a28b34e",
+    "t3/t3_prompts_draft.json": "8af259e6fc647440eb9585f6ca063cc813d72dfb754784eb607189104f6e023f",
+    "t3/cases_T3.json": "34a9ffc9c10227367cbcfbe11943a5d39c369623385eb449f160af9f8044ff73",
+    "t3/g5_validate.py": "638daefb0e8c6b6ec25ce14260407ecf960f3fa3b8dd38791de40bdac1040fda"
+  },
+  "frozen_files_untouched_sha256": {
+    "schemas/t3_scorer.py": "e1065d4c7b69e30d12c040ca59e62f7f1c58829a75ef4288985221eedb36a3a4",
+    "protocol_draft.json": "92aeef4dd13377945aadf2130538ddbfd58f547804be2105d8bf1549714f9616",
+    "frozen_files_sha256.json": "cc1b081127bf81e56a49281193cee8a9e50919b84960efc1b90cacc161c36e9e"
+  },
+  "model_calls": 0
+}
