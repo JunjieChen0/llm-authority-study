@@ -27,3 +27,8 @@ Frozen protocol: tag prereg-2026-12-12 (commit 6143be7). The frozen files are no
 - Consequence: H2 becomes 6 tier-A models x 3 task families = 18 cells with a 99.722% Bonferroni interval, per the frozen contingency. Tier B is unchanged.
 - The existing Gemini G6 probe results are retained as a record and enter no analysis.
 - Third-party resale channels were not used: they would change the frozen official-channel requirement, offer no batch, and their upstream cannot be verified.
+## DEV-6 (2026-12-12): T2 review rules revised and re-reviewed
+- Trigger: round-1 dual review yielded three-class Cohen's kappa = 0.582264 < 0.60 on 200 items. Per D3, kappa below 0.60 means the codebook is revised rather than agreement being manufactured by discussion.
+- Revision: B now requires two concrete numeric values and the reading behind each; the "when unsure choose B" clause is removed; C is split into C1/C2/C3; the decision order is fixed as C -> B -> A. The revision is principle-level only, not tailored to individual items, and the reviser did not inspect the per-item disagreements.
+- Round 2: the same 200 items, freshly shuffled and re-numbered, both reviewers re-review from scratch under v2 without seeing their round-1 labels.
+- Round 1 files and its report are archived in `g4/round1/` and enter no main analysis. The main analysis uses round 2 only; if round-2 kappa is still below 0.60, a third reviewer is introduced and recorded as a further deviation.

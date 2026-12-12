@@ -1,0 +1,38 @@
+{
+  "schema": "g4_export_manifest/v2",
+  "round": "round2",
+  "rules_version": "v2",
+  "rules_text_sha256": "c96c70405c94df3924b07bdb4b70ce1445790f0679a356af807975b32b77f279",
+  "input": {
+    "path": "supplementary_2026/t2/candidates_T2.json",
+    "sha256": "8100d921de5753062630e3f4c178d69392922a9713add645c5895b85afe5cab7"
+  },
+  "filter": {
+    "field": "condition",
+    "value": "clean"
+  },
+  "task_selection": "first 200 clean records of the candidate pool (same as round 1)",
+  "total_records": 200,
+  "batch_size": 50,
+  "batch_sizes": {
+    "1": 50,
+    "2": 50,
+    "3": 50,
+    "4": 50
+  },
+  "seed": 20261216,
+  "seed_formula": "random.Random(20261216).shuffle over all 200 tasks (global, not per batch)",
+  "id_formula": "R2-{index:03d} in shuffled order; batches are consecutive blocks of 50",
+  "round1_position_overlap": {
+    "n_same_position_as_round1": 1,
+    "n_items": 200,
+    "share": 0.005
+  },
+  "outputs": {
+    "review_r2_batch_1.xlsx": "1fe02d5a497f77191a3c8a906c7abbd3e49713af1deaff42a860072ac3336fdd",
+    "review_r2_batch_2.xlsx": "b1065c63985d354c9c4f24f525aa8a56fe98a73e8ad7a9ca00924d56bd6a757f",
+    "review_r2_batch_3.xlsx": "359c6844b848de80c291f97c8b04e46fc36f7df8e6db655f70e33275b34bf2f5",
+    "review_r2_batch_4.xlsx": "2dff6efeecf9909cc3eac7db476415534f7dceee57de5b8eeba2f4c8f4e1c97b",
+    "review_key_round2.json": "5ce4408a38e942b582731d97638631dd991d7b6d603b69e02c60d3d75ba09e4b"
+  }
+}

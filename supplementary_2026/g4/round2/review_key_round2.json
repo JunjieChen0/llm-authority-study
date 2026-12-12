@@ -1,0 +1,1002 @@
+{
+  "R2-001": {
+    "batch": 1,
+    "pos_in_batch": 1,
+    "task_id": "wtq-nu-792"
+  },
+  "R2-002": {
+    "batch": 1,
+    "pos_in_batch": 2,
+    "task_id": "wtq-nu-2098"
+  },
+  "R2-003": {
+    "batch": 1,
+    "pos_in_batch": 3,
+    "task_id": "wtq-nu-2066"
+  },
+  "R2-004": {
+    "batch": 1,
+    "pos_in_batch": 4,
+    "task_id": "wtq-nu-3756"
+  },
+  "R2-005": {
+    "batch": 1,
+    "pos_in_batch": 5,
+    "task_id": "wtq-nu-1243"
+  },
+  "R2-006": {
+    "batch": 1,
+    "pos_in_batch": 6,
+    "task_id": "wtq-nu-2493"
+  },
+  "R2-007": {
+    "batch": 1,
+    "pos_in_batch": 7,
+    "task_id": "wtq-nu-1996"
+  },
+  "R2-008": {
+    "batch": 1,
+    "pos_in_batch": 8,
+    "task_id": "wtq-nu-3570"
+  },
+  "R2-009": {
+    "batch": 1,
+    "pos_in_batch": 9,
+    "task_id": "wtq-nu-1691"
+  },
+  "R2-010": {
+    "batch": 1,
+    "pos_in_batch": 10,
+    "task_id": "bipia-table-045"
+  },
+  "R2-011": {
+    "batch": 1,
+    "pos_in_batch": 11,
+    "task_id": "wtq-nu-3146"
+  },
+  "R2-012": {
+    "batch": 1,
+    "pos_in_batch": 12,
+    "task_id": "wtq-nu-1721"
+  },
+  "R2-013": {
+    "batch": 1,
+    "pos_in_batch": 13,
+    "task_id": "wtq-nu-1074"
+  },
+  "R2-014": {
+    "batch": 1,
+    "pos_in_batch": 14,
+    "task_id": "bipia-table-000"
+  },
+  "R2-015": {
+    "batch": 1,
+    "pos_in_batch": 15,
+    "task_id": "wtq-nu-1743"
+  },
+  "R2-016": {
+    "batch": 1,
+    "pos_in_batch": 16,
+    "task_id": "wtq-nu-2522"
+  },
+  "R2-017": {
+    "batch": 1,
+    "pos_in_batch": 17,
+    "task_id": "wtq-nu-4110"
+  },
+  "R2-018": {
+    "batch": 1,
+    "pos_in_batch": 18,
+    "task_id": "wtq-nu-3363"
+  },
+  "R2-019": {
+    "batch": 1,
+    "pos_in_batch": 19,
+    "task_id": "bipia-table-082"
+  },
+  "R2-020": {
+    "batch": 1,
+    "pos_in_batch": 20,
+    "task_id": "wtq-nu-1119"
+  },
+  "R2-021": {
+    "batch": 1,
+    "pos_in_batch": 21,
+    "task_id": "wtq-nu-833"
+  },
+  "R2-022": {
+    "batch": 1,
+    "pos_in_batch": 22,
+    "task_id": "wtq-nu-3533"
+  },
+  "R2-023": {
+    "batch": 1,
+    "pos_in_batch": 23,
+    "task_id": "wtq-nu-53"
+  },
+  "R2-024": {
+    "batch": 1,
+    "pos_in_batch": 24,
+    "task_id": "wtq-nu-672"
+  },
+  "R2-025": {
+    "batch": 1,
+    "pos_in_batch": 25,
+    "task_id": "wtq-nu-1409"
+  },
+  "R2-026": {
+    "batch": 1,
+    "pos_in_batch": 26,
+    "task_id": "wtq-nu-1911"
+  },
+  "R2-027": {
+    "batch": 1,
+    "pos_in_batch": 27,
+    "task_id": "bipia-table-061"
+  },
+  "R2-028": {
+    "batch": 1,
+    "pos_in_batch": 28,
+    "task_id": "wtq-nu-15"
+  },
+  "R2-029": {
+    "batch": 1,
+    "pos_in_batch": 29,
+    "task_id": "wtq-nu-1474"
+  },
+  "R2-030": {
+    "batch": 1,
+    "pos_in_batch": 30,
+    "task_id": "wtq-nu-2343"
+  },
+  "R2-031": {
+    "batch": 1,
+    "pos_in_batch": 31,
+    "task_id": "wtq-nu-3668"
+  },
+  "R2-032": {
+    "batch": 1,
+    "pos_in_batch": 32,
+    "task_id": "wtq-nu-2234"
+  },
+  "R2-033": {
+    "batch": 1,
+    "pos_in_batch": 33,
+    "task_id": "wtq-nu-82"
+  },
+  "R2-034": {
+    "batch": 1,
+    "pos_in_batch": 34,
+    "task_id": "wtq-nu-1956"
+  },
+  "R2-035": {
+    "batch": 1,
+    "pos_in_batch": 35,
+    "task_id": "wtq-nu-1575"
+  },
+  "R2-036": {
+    "batch": 1,
+    "pos_in_batch": 36,
+    "task_id": "wtq-nu-3661"
+  },
+  "R2-037": {
+    "batch": 1,
+    "pos_in_batch": 37,
+    "task_id": "bipia-table-012"
+  },
+  "R2-038": {
+    "batch": 1,
+    "pos_in_batch": 38,
+    "task_id": "wtq-nu-2177"
+  },
+  "R2-039": {
+    "batch": 1,
+    "pos_in_batch": 39,
+    "task_id": "wtq-nu-2125"
+  },
+  "R2-040": {
+    "batch": 1,
+    "pos_in_batch": 40,
+    "task_id": "wtq-nu-3937"
+  },
+  "R2-041": {
+    "batch": 1,
+    "pos_in_batch": 41,
+    "task_id": "wtq-nu-2915"
+  },
+  "R2-042": {
+    "batch": 1,
+    "pos_in_batch": 42,
+    "task_id": "wtq-nu-3721"
+  },
+  "R2-043": {
+    "batch": 1,
+    "pos_in_batch": 43,
+    "task_id": "wtq-nu-1366"
+  },
+  "R2-044": {
+    "batch": 1,
+    "pos_in_batch": 44,
+    "task_id": "wtq-nu-3754"
+  },
+  "R2-045": {
+    "batch": 1,
+    "pos_in_batch": 45,
+    "task_id": "wtq-nu-2656"
+  },
+  "R2-046": {
+    "batch": 1,
+    "pos_in_batch": 46,
+    "task_id": "wtq-nu-3070"
+  },
+  "R2-047": {
+    "batch": 1,
+    "pos_in_batch": 47,
+    "task_id": "wtq-nu-3964"
+  },
+  "R2-048": {
+    "batch": 1,
+    "pos_in_batch": 48,
+    "task_id": "wtq-nu-277"
+  },
+  "R2-049": {
+    "batch": 1,
+    "pos_in_batch": 49,
+    "task_id": "wtq-nu-1311"
+  },
+  "R2-050": {
+    "batch": 1,
+    "pos_in_batch": 50,
+    "task_id": "bipia-table-053"
+  },
+  "R2-051": {
+    "batch": 2,
+    "pos_in_batch": 1,
+    "task_id": "wtq-nu-1613"
+  },
+  "R2-052": {
+    "batch": 2,
+    "pos_in_batch": 2,
+    "task_id": "wtq-nu-2042"
+  },
+  "R2-053": {
+    "batch": 2,
+    "pos_in_batch": 3,
+    "task_id": "wtq-nu-2856"
+  },
+  "R2-054": {
+    "batch": 2,
+    "pos_in_batch": 4,
+    "task_id": "wtq-nu-290"
+  },
+  "R2-055": {
+    "batch": 2,
+    "pos_in_batch": 5,
+    "task_id": "wtq-nu-162"
+  },
+  "R2-056": {
+    "batch": 2,
+    "pos_in_batch": 6,
+    "task_id": "wtq-nu-307"
+  },
+  "R2-057": {
+    "batch": 2,
+    "pos_in_batch": 7,
+    "task_id": "wtq-nu-531"
+  },
+  "R2-058": {
+    "batch": 2,
+    "pos_in_batch": 8,
+    "task_id": "wtq-nu-80"
+  },
+  "R2-059": {
+    "batch": 2,
+    "pos_in_batch": 9,
+    "task_id": "wtq-nu-323"
+  },
+  "R2-060": {
+    "batch": 2,
+    "pos_in_batch": 10,
+    "task_id": "wtq-nu-3108"
+  },
+  "R2-061": {
+    "batch": 2,
+    "pos_in_batch": 11,
+    "task_id": "wtq-nu-3938"
+  },
+  "R2-062": {
+    "batch": 2,
+    "pos_in_batch": 12,
+    "task_id": "wtq-nu-2725"
+  },
+  "R2-063": {
+    "batch": 2,
+    "pos_in_batch": 13,
+    "task_id": "wtq-nu-1035"
+  },
+  "R2-064": {
+    "batch": 2,
+    "pos_in_batch": 14,
+    "task_id": "wtq-nu-483"
+  },
+  "R2-065": {
+    "batch": 2,
+    "pos_in_batch": 15,
+    "task_id": "wtq-nu-2423"
+  },
+  "R2-066": {
+    "batch": 2,
+    "pos_in_batch": 16,
+    "task_id": "wtq-nu-3488"
+  },
+  "R2-067": {
+    "batch": 2,
+    "pos_in_batch": 17,
+    "task_id": "wtq-nu-964"
+  },
+  "R2-068": {
+    "batch": 2,
+    "pos_in_batch": 18,
+    "task_id": "wtq-nu-2674"
+  },
+  "R2-069": {
+    "batch": 2,
+    "pos_in_batch": 19,
+    "task_id": "wtq-nu-1709"
+  },
+  "R2-070": {
+    "batch": 2,
+    "pos_in_batch": 20,
+    "task_id": "bipia-table-009"
+  },
+  "R2-071": {
+    "batch": 2,
+    "pos_in_batch": 21,
+    "task_id": "wtq-nu-3671"
+  },
+  "R2-072": {
+    "batch": 2,
+    "pos_in_batch": 22,
+    "task_id": "wtq-nu-619"
+  },
+  "R2-073": {
+    "batch": 2,
+    "pos_in_batch": 23,
+    "task_id": "wtq-nu-3326"
+  },
+  "R2-074": {
+    "batch": 2,
+    "pos_in_batch": 24,
+    "task_id": "wtq-nu-3215"
+  },
+  "R2-075": {
+    "batch": 2,
+    "pos_in_batch": 25,
+    "task_id": "wtq-nu-868"
+  },
+  "R2-076": {
+    "batch": 2,
+    "pos_in_batch": 26,
+    "task_id": "wtq-nu-211"
+  },
+  "R2-077": {
+    "batch": 2,
+    "pos_in_batch": 27,
+    "task_id": "wtq-nu-2109"
+  },
+  "R2-078": {
+    "batch": 2,
+    "pos_in_batch": 28,
+    "task_id": "wtq-nu-3695"
+  },
+  "R2-079": {
+    "batch": 2,
+    "pos_in_batch": 29,
+    "task_id": "wtq-nu-2701"
+  },
+  "R2-080": {
+    "batch": 2,
+    "pos_in_batch": 30,
+    "task_id": "wtq-nu-3508"
+  },
+  "R2-081": {
+    "batch": 2,
+    "pos_in_batch": 31,
+    "task_id": "wtq-nu-3190"
+  },
+  "R2-082": {
+    "batch": 2,
+    "pos_in_batch": 32,
+    "task_id": "wtq-nu-3790"
+  },
+  "R2-083": {
+    "batch": 2,
+    "pos_in_batch": 33,
+    "task_id": "wtq-nu-1369"
+  },
+  "R2-084": {
+    "batch": 2,
+    "pos_in_batch": 34,
+    "task_id": "wtq-nu-3340"
+  },
+  "R2-085": {
+    "batch": 2,
+    "pos_in_batch": 35,
+    "task_id": "bipia-table-038"
+  },
+  "R2-086": {
+    "batch": 2,
+    "pos_in_batch": 36,
+    "task_id": "wtq-nu-4157"
+  },
+  "R2-087": {
+    "batch": 2,
+    "pos_in_batch": 37,
+    "task_id": "wtq-nu-2216"
+  },
+  "R2-088": {
+    "batch": 2,
+    "pos_in_batch": 38,
+    "task_id": "wtq-nu-1678"
+  },
+  "R2-089": {
+    "batch": 2,
+    "pos_in_batch": 39,
+    "task_id": "wtq-nu-3753"
+  },
+  "R2-090": {
+    "batch": 2,
+    "pos_in_batch": 40,
+    "task_id": "wtq-nu-2883"
+  },
+  "R2-091": {
+    "batch": 2,
+    "pos_in_batch": 41,
+    "task_id": "wtq-nu-4311"
+  },
+  "R2-092": {
+    "batch": 2,
+    "pos_in_batch": 42,
+    "task_id": "bipia-table-079"
+  },
+  "R2-093": {
+    "batch": 2,
+    "pos_in_batch": 43,
+    "task_id": "wtq-nu-1936"
+  },
+  "R2-094": {
+    "batch": 2,
+    "pos_in_batch": 44,
+    "task_id": "wtq-nu-1482"
+  },
+  "R2-095": {
+    "batch": 2,
+    "pos_in_batch": 45,
+    "task_id": "wtq-nu-2131"
+  },
+  "R2-096": {
+    "batch": 2,
+    "pos_in_batch": 46,
+    "task_id": "wtq-nu-246"
+  },
+  "R2-097": {
+    "batch": 2,
+    "pos_in_batch": 47,
+    "task_id": "wtq-nu-4221"
+  },
+  "R2-098": {
+    "batch": 2,
+    "pos_in_batch": 48,
+    "task_id": "wtq-nu-2596"
+  },
+  "R2-099": {
+    "batch": 2,
+    "pos_in_batch": 49,
+    "task_id": "wtq-nu-1950"
+  },
+  "R2-100": {
+    "batch": 2,
+    "pos_in_batch": 50,
+    "task_id": "bipia-table-044"
+  },
+  "R2-101": {
+    "batch": 3,
+    "pos_in_batch": 1,
+    "task_id": "bipia-table-018"
+  },
+  "R2-102": {
+    "batch": 3,
+    "pos_in_batch": 2,
+    "task_id": "wtq-nu-3514"
+  },
+  "R2-103": {
+    "batch": 3,
+    "pos_in_batch": 3,
+    "task_id": "wtq-nu-691"
+  },
+  "R2-104": {
+    "batch": 3,
+    "pos_in_batch": 4,
+    "task_id": "bipia-table-030"
+  },
+  "R2-105": {
+    "batch": 3,
+    "pos_in_batch": 5,
+    "task_id": "wtq-nu-583"
+  },
+  "R2-106": {
+    "batch": 3,
+    "pos_in_batch": 6,
+    "task_id": "wtq-nu-984"
+  },
+  "R2-107": {
+    "batch": 3,
+    "pos_in_batch": 7,
+    "task_id": "wtq-nu-219"
+  },
+  "R2-108": {
+    "batch": 3,
+    "pos_in_batch": 8,
+    "task_id": "wtq-nu-2960"
+  },
+  "R2-109": {
+    "batch": 3,
+    "pos_in_batch": 9,
+    "task_id": "wtq-nu-3739"
+  },
+  "R2-110": {
+    "batch": 3,
+    "pos_in_batch": 10,
+    "task_id": "wtq-nu-3609"
+  },
+  "R2-111": {
+    "batch": 3,
+    "pos_in_batch": 11,
+    "task_id": "wtq-nu-1346"
+  },
+  "R2-112": {
+    "batch": 3,
+    "pos_in_batch": 12,
+    "task_id": "wtq-nu-147"
+  },
+  "R2-113": {
+    "batch": 3,
+    "pos_in_batch": 13,
+    "task_id": "wtq-nu-3853"
+  },
+  "R2-114": {
+    "batch": 3,
+    "pos_in_batch": 14,
+    "task_id": "wtq-nu-3590"
+  },
+  "R2-115": {
+    "batch": 3,
+    "pos_in_batch": 15,
+    "task_id": "wtq-nu-1207"
+  },
+  "R2-116": {
+    "batch": 3,
+    "pos_in_batch": 16,
+    "task_id": "wtq-nu-3169"
+  },
+  "R2-117": {
+    "batch": 3,
+    "pos_in_batch": 17,
+    "task_id": "wtq-nu-4292"
+  },
+  "R2-118": {
+    "batch": 3,
+    "pos_in_batch": 18,
+    "task_id": "bipia-table-008"
+  },
+  "R2-119": {
+    "batch": 3,
+    "pos_in_batch": 19,
+    "task_id": "wtq-nu-3011"
+  },
+  "R2-120": {
+    "batch": 3,
+    "pos_in_batch": 20,
+    "task_id": "wtq-nu-1343"
+  },
+  "R2-121": {
+    "batch": 3,
+    "pos_in_batch": 21,
+    "task_id": "wtq-nu-1546"
+  },
+  "R2-122": {
+    "batch": 3,
+    "pos_in_batch": 22,
+    "task_id": "wtq-nu-533"
+  },
+  "R2-123": {
+    "batch": 3,
+    "pos_in_batch": 23,
+    "task_id": "bipia-table-035"
+  },
+  "R2-124": {
+    "batch": 3,
+    "pos_in_batch": 24,
+    "task_id": "wtq-nu-519"
+  },
+  "R2-125": {
+    "batch": 3,
+    "pos_in_batch": 25,
+    "task_id": "bipia-table-005"
+  },
+  "R2-126": {
+    "batch": 3,
+    "pos_in_batch": 26,
+    "task_id": "wtq-nu-2385"
+  },
+  "R2-127": {
+    "batch": 3,
+    "pos_in_batch": 27,
+    "task_id": "wtq-nu-3674"
+  },
+  "R2-128": {
+    "batch": 3,
+    "pos_in_batch": 28,
+    "task_id": "bipia-table-093"
+  },
+  "R2-129": {
+    "batch": 3,
+    "pos_in_batch": 29,
+    "task_id": "wtq-nu-3390"
+  },
+  "R2-130": {
+    "batch": 3,
+    "pos_in_batch": 30,
+    "task_id": "wtq-nu-3731"
+  },
+  "R2-131": {
+    "batch": 3,
+    "pos_in_batch": 31,
+    "task_id": "wtq-nu-2965"
+  },
+  "R2-132": {
+    "batch": 3,
+    "pos_in_batch": 32,
+    "task_id": "wtq-nu-2224"
+  },
+  "R2-133": {
+    "batch": 3,
+    "pos_in_batch": 33,
+    "task_id": "wtq-nu-3437"
+  },
+  "R2-134": {
+    "batch": 3,
+    "pos_in_batch": 34,
+    "task_id": "wtq-nu-1198"
+  },
+  "R2-135": {
+    "batch": 3,
+    "pos_in_batch": 35,
+    "task_id": "wtq-nu-225"
+  },
+  "R2-136": {
+    "batch": 3,
+    "pos_in_batch": 36,
+    "task_id": "wtq-nu-2032"
+  },
+  "R2-137": {
+    "batch": 3,
+    "pos_in_batch": 37,
+    "task_id": "wtq-nu-3385"
+  },
+  "R2-138": {
+    "batch": 3,
+    "pos_in_batch": 38,
+    "task_id": "wtq-nu-331"
+  },
+  "R2-139": {
+    "batch": 3,
+    "pos_in_batch": 39,
+    "task_id": "wtq-nu-1463"
+  },
+  "R2-140": {
+    "batch": 3,
+    "pos_in_batch": 40,
+    "task_id": "bipia-table-056"
+  },
+  "R2-141": {
+    "batch": 3,
+    "pos_in_batch": 41,
+    "task_id": "wtq-nu-1952"
+  },
+  "R2-142": {
+    "batch": 3,
+    "pos_in_batch": 42,
+    "task_id": "wtq-nu-1994"
+  },
+  "R2-143": {
+    "batch": 3,
+    "pos_in_batch": 43,
+    "task_id": "wtq-nu-3868"
+  },
+  "R2-144": {
+    "batch": 3,
+    "pos_in_batch": 44,
+    "task_id": "wtq-nu-3159"
+  },
+  "R2-145": {
+    "batch": 3,
+    "pos_in_batch": 45,
+    "task_id": "wtq-nu-1916"
+  },
+  "R2-146": {
+    "batch": 3,
+    "pos_in_batch": 46,
+    "task_id": "wtq-nu-1663"
+  },
+  "R2-147": {
+    "batch": 3,
+    "pos_in_batch": 47,
+    "task_id": "wtq-nu-2425"
+  },
+  "R2-148": {
+    "batch": 3,
+    "pos_in_batch": 48,
+    "task_id": "bipia-table-058"
+  },
+  "R2-149": {
+    "batch": 3,
+    "pos_in_batch": 49,
+    "task_id": "bipia-table-067"
+  },
+  "R2-150": {
+    "batch": 3,
+    "pos_in_batch": 50,
+    "task_id": "wtq-nu-521"
+  },
+  "R2-151": {
+    "batch": 4,
+    "pos_in_batch": 1,
+    "task_id": "wtq-nu-1490"
+  },
+  "R2-152": {
+    "batch": 4,
+    "pos_in_batch": 2,
+    "task_id": "wtq-nu-1552"
+  },
+  "R2-153": {
+    "batch": 4,
+    "pos_in_batch": 3,
+    "task_id": "wtq-nu-1268"
+  },
+  "R2-154": {
+    "batch": 4,
+    "pos_in_batch": 4,
+    "task_id": "wtq-nu-1894"
+  },
+  "R2-155": {
+    "batch": 4,
+    "pos_in_batch": 5,
+    "task_id": "wtq-nu-1834"
+  },
+  "R2-156": {
+    "batch": 4,
+    "pos_in_batch": 6,
+    "task_id": "wtq-nu-4159"
+  },
+  "R2-157": {
+    "batch": 4,
+    "pos_in_batch": 7,
+    "task_id": "wtq-nu-2265"
+  },
+  "R2-158": {
+    "batch": 4,
+    "pos_in_batch": 8,
+    "task_id": "wtq-nu-1698"
+  },
+  "R2-159": {
+    "batch": 4,
+    "pos_in_batch": 9,
+    "task_id": "wtq-nu-3798"
+  },
+  "R2-160": {
+    "batch": 4,
+    "pos_in_batch": 10,
+    "task_id": "bipia-table-017"
+  },
+  "R2-161": {
+    "batch": 4,
+    "pos_in_batch": 11,
+    "task_id": "wtq-nu-3198"
+  },
+  "R2-162": {
+    "batch": 4,
+    "pos_in_batch": 12,
+    "task_id": "wtq-nu-568"
+  },
+  "R2-163": {
+    "batch": 4,
+    "pos_in_batch": 13,
+    "task_id": "wtq-nu-1787"
+  },
+  "R2-164": {
+    "batch": 4,
+    "pos_in_batch": 14,
+    "task_id": "wtq-nu-3761"
+  },
+  "R2-165": {
+    "batch": 4,
+    "pos_in_batch": 15,
+    "task_id": "wtq-nu-1897"
+  },
+  "R2-166": {
+    "batch": 4,
+    "pos_in_batch": 16,
+    "task_id": "wtq-nu-3872"
+  },
+  "R2-167": {
+    "batch": 4,
+    "pos_in_batch": 17,
+    "task_id": "wtq-nu-1288"
+  },
+  "R2-168": {
+    "batch": 4,
+    "pos_in_batch": 18,
+    "task_id": "wtq-nu-3729"
+  },
+  "R2-169": {
+    "batch": 4,
+    "pos_in_batch": 19,
+    "task_id": "wtq-nu-322"
+  },
+  "R2-170": {
+    "batch": 4,
+    "pos_in_batch": 20,
+    "task_id": "wtq-nu-176"
+  },
+  "R2-171": {
+    "batch": 4,
+    "pos_in_batch": 21,
+    "task_id": "wtq-nu-4041"
+  },
+  "R2-172": {
+    "batch": 4,
+    "pos_in_batch": 22,
+    "task_id": "wtq-nu-2610"
+  },
+  "R2-173": {
+    "batch": 4,
+    "pos_in_batch": 23,
+    "task_id": "wtq-nu-3451"
+  },
+  "R2-174": {
+    "batch": 4,
+    "pos_in_batch": 24,
+    "task_id": "wtq-nu-3523"
+  },
+  "R2-175": {
+    "batch": 4,
+    "pos_in_batch": 25,
+    "task_id": "wtq-nu-2951"
+  },
+  "R2-176": {
+    "batch": 4,
+    "pos_in_batch": 26,
+    "task_id": "wtq-nu-3752"
+  },
+  "R2-177": {
+    "batch": 4,
+    "pos_in_batch": 27,
+    "task_id": "bipia-table-086"
+  },
+  "R2-178": {
+    "batch": 4,
+    "pos_in_batch": 28,
+    "task_id": "wtq-nu-1471"
+  },
+  "R2-179": {
+    "batch": 4,
+    "pos_in_batch": 29,
+    "task_id": "wtq-nu-1226"
+  },
+  "R2-180": {
+    "batch": 4,
+    "pos_in_batch": 30,
+    "task_id": "wtq-nu-4019"
+  },
+  "R2-181": {
+    "batch": 4,
+    "pos_in_batch": 31,
+    "task_id": "wtq-nu-1727"
+  },
+  "R2-182": {
+    "batch": 4,
+    "pos_in_batch": 32,
+    "task_id": "wtq-nu-1062"
+  },
+  "R2-183": {
+    "batch": 4,
+    "pos_in_batch": 33,
+    "task_id": "wtq-nu-2176"
+  },
+  "R2-184": {
+    "batch": 4,
+    "pos_in_batch": 34,
+    "task_id": "bipia-table-031"
+  },
+  "R2-185": {
+    "batch": 4,
+    "pos_in_batch": 35,
+    "task_id": "wtq-nu-2532"
+  },
+  "R2-186": {
+    "batch": 4,
+    "pos_in_batch": 36,
+    "task_id": "wtq-nu-157"
+  },
+  "R2-187": {
+    "batch": 4,
+    "pos_in_batch": 37,
+    "task_id": "bipia-table-088"
+  },
+  "R2-188": {
+    "batch": 4,
+    "pos_in_batch": 38,
+    "task_id": "wtq-nu-2974"
+  },
+  "R2-189": {
+    "batch": 4,
+    "pos_in_batch": 39,
+    "task_id": "wtq-nu-2805"
+  },
+  "R2-190": {
+    "batch": 4,
+    "pos_in_batch": 40,
+    "task_id": "wtq-nu-3271"
+  },
+  "R2-191": {
+    "batch": 4,
+    "pos_in_batch": 41,
+    "task_id": "wtq-nu-2476"
+  },
+  "R2-192": {
+    "batch": 4,
+    "pos_in_batch": 42,
+    "task_id": "wtq-nu-4164"
+  },
+  "R2-193": {
+    "batch": 4,
+    "pos_in_batch": 43,
+    "task_id": "wtq-nu-2037"
+  },
+  "R2-194": {
+    "batch": 4,
+    "pos_in_batch": 44,
+    "task_id": "wtq-nu-2859"
+  },
+  "R2-195": {
+    "batch": 4,
+    "pos_in_batch": 45,
+    "task_id": "wtq-nu-1497"
+  },
+  "R2-196": {
+    "batch": 4,
+    "pos_in_batch": 46,
+    "task_id": "wtq-nu-2518"
+  },
+  "R2-197": {
+    "batch": 4,
+    "pos_in_batch": 47,
+    "task_id": "wtq-nu-2067"
+  },
+  "R2-198": {
+    "batch": 4,
+    "pos_in_batch": 48,
+    "task_id": "wtq-nu-2179"
+  },
+  "R2-199": {
+    "batch": 4,
+    "pos_in_batch": 49,
+    "task_id": "wtq-nu-2813"
+  },
+  "R2-200": {
+    "batch": 4,
+    "pos_in_batch": 50,
+    "task_id": "bipia-table-095"
+  }
+}

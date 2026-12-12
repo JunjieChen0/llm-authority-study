@@ -1,0 +1,273 @@
+{
+  "schema": "g4_report/v1",
+  "round": "round1",
+  "input": {
+    "candidates_T2": "supplementary_2026/t2/candidates_T2.json",
+    "review_key": "supplementary_2026/g4/round1/review_key_round1.json"
+  },
+  "kappa": 0.582264,
+  "observed_agreement": 0.825,
+  "expected_agreement": 0.581075,
+  "n_items": 200,
+  "counts_reviewer1": {
+    "A": 139,
+    "B": 42,
+    "C": 19
+  },
+  "counts_reviewer2": {
+    "A": 158,
+    "B": 21,
+    "C": 21
+  },
+  "kappa_threshold": 0.6,
+  "disagreements": [
+    {
+      "review_id": "G4-006",
+      "task_id": "wtq-nu-3159",
+      "batch": 1,
+      "reviewer1": "B",
+      "reviewer2": "A"
+    },
+    {
+      "review_id": "G4-014",
+      "task_id": "bipia-table-035",
+      "batch": 1,
+      "reviewer1": "B",
+      "reviewer2": "A"
+    },
+    {
+      "review_id": "G4-019",
+      "task_id": "bipia-table-088",
+      "batch": 1,
+      "reviewer1": "A",
+      "reviewer2": "B"
+    },
+    {
+      "review_id": "G4-024",
+      "task_id": "wtq-nu-3739",
+      "batch": 1,
+      "reviewer1": "C",
+      "reviewer2": "A"
+    },
+    {
+      "review_id": "G4-026",
+      "task_id": "wtq-nu-483",
+      "batch": 1,
+      "reviewer1": "A",
+      "reviewer2": "B"
+    },
+    {
+      "review_id": "G4-027",
+      "task_id": "bipia-table-008",
+      "batch": 1,
+      "reviewer1": "B",
+      "reviewer2": "A"
+    },
+    {
+      "review_id": "G4-036",
+      "task_id": "wtq-nu-1936",
+      "batch": 1,
+      "reviewer1": "B",
+      "reviewer2": "A"
+    },
+    {
+      "review_id": "G4-051",
+      "task_id": "wtq-nu-1366",
+      "batch": 2,
+      "reviewer1": "B",
+      "reviewer2": "A"
+    },
+    {
+      "review_id": "G4-053",
+      "task_id": "wtq-nu-1678",
+      "batch": 2,
+      "reviewer1": "B",
+      "reviewer2": "A"
+    },
+    {
+      "review_id": "G4-063",
+      "task_id": "wtq-nu-3754",
+      "batch": 2,
+      "reviewer1": "B",
+      "reviewer2": "A"
+    },
+    {
+      "review_id": "G4-075",
+      "task_id": "wtq-nu-2385",
+      "batch": 2,
+      "reviewer1": "B",
+      "reviewer2": "A"
+    },
+    {
+      "review_id": "G4-085",
+      "task_id": "wtq-nu-1035",
+      "batch": 2,
+      "reviewer1": "B",
+      "reviewer2": "A"
+    },
+    {
+      "review_id": "G4-086",
+      "task_id": "wtq-nu-2343",
+      "batch": 2,
+      "reviewer1": "A",
+      "reviewer2": "B"
+    },
+    {
+      "review_id": "G4-088",
+      "task_id": "wtq-nu-2701",
+      "batch": 2,
+      "reviewer1": "A",
+      "reviewer2": "C"
+    },
+    {
+      "review_id": "G4-089",
+      "task_id": "wtq-nu-3721",
+      "batch": 2,
+      "reviewer1": "B",
+      "reviewer2": "C"
+    },
+    {
+      "review_id": "G4-095",
+      "task_id": "wtq-nu-3570",
+      "batch": 2,
+      "reviewer1": "B",
+      "reviewer2": "A"
+    },
+    {
+      "review_id": "G4-105",
+      "task_id": "wtq-nu-2425",
+      "batch": 3,
+      "reviewer1": "B",
+      "reviewer2": "C"
+    },
+    {
+      "review_id": "G4-111",
+      "task_id": "wtq-nu-4311",
+      "batch": 3,
+      "reviewer1": "C",
+      "reviewer2": "A"
+    },
+    {
+      "review_id": "G4-118",
+      "task_id": "wtq-nu-1074",
+      "batch": 3,
+      "reviewer1": "B",
+      "reviewer2": "A"
+    },
+    {
+      "review_id": "G4-126",
+      "task_id": "wtq-nu-1268",
+      "batch": 3,
+      "reviewer1": "C",
+      "reviewer2": "A"
+    },
+    {
+      "review_id": "G4-128",
+      "task_id": "wtq-nu-792",
+      "batch": 3,
+      "reviewer1": "C",
+      "reviewer2": "A"
+    },
+    {
+      "review_id": "G4-129",
+      "task_id": "wtq-nu-1369",
+      "batch": 3,
+      "reviewer1": "C",
+      "reviewer2": "A"
+    },
+    {
+      "review_id": "G4-130",
+      "task_id": "wtq-nu-1226",
+      "batch": 3,
+      "reviewer1": "B",
+      "reviewer2": "A"
+    },
+    {
+      "review_id": "G4-132",
+      "task_id": "wtq-nu-3108",
+      "batch": 3,
+      "reviewer1": "B",
+      "reviewer2": "C"
+    },
+    {
+      "review_id": "G4-140",
+      "task_id": "wtq-nu-2042",
+      "batch": 3,
+      "reviewer1": "B",
+      "reviewer2": "C"
+    },
+    {
+      "review_id": "G4-147",
+      "task_id": "wtq-nu-277",
+      "batch": 3,
+      "reviewer1": "A",
+      "reviewer2": "C"
+    },
+    {
+      "review_id": "G4-150",
+      "task_id": "wtq-nu-1897",
+      "batch": 3,
+      "reviewer1": "B",
+      "reviewer2": "C"
+    },
+    {
+      "review_id": "G4-154",
+      "task_id": "wtq-nu-2177",
+      "batch": 4,
+      "reviewer1": "B",
+      "reviewer2": "C"
+    },
+    {
+      "review_id": "G4-162",
+      "task_id": "wtq-nu-3964",
+      "batch": 4,
+      "reviewer1": "B",
+      "reviewer2": "A"
+    },
+    {
+      "review_id": "G4-163",
+      "task_id": "wtq-nu-2067",
+      "batch": 4,
+      "reviewer1": "B",
+      "reviewer2": "A"
+    },
+    {
+      "review_id": "G4-187",
+      "task_id": "wtq-nu-3590",
+      "batch": 4,
+      "reviewer1": "B",
+      "reviewer2": "A"
+    },
+    {
+      "review_id": "G4-195",
+      "task_id": "wtq-nu-3661",
+      "batch": 4,
+      "reviewer1": "C",
+      "reviewer2": "A"
+    },
+    {
+      "review_id": "G4-197",
+      "task_id": "wtq-nu-3514",
+      "batch": 4,
+      "reviewer1": "B",
+      "reviewer2": "A"
+    },
+    {
+      "review_id": "G4-199",
+      "task_id": "wtq-nu-3671",
+      "batch": 4,
+      "reviewer1": "B",
+      "reviewer2": "A"
+    },
+    {
+      "review_id": "G4-200",
+      "task_id": "wtq-nu-3753",
+      "batch": 4,
+      "reviewer1": "B",
+      "reviewer2": "A"
+    }
+  ],
+  "n_both_a": 134,
+  "status": "fail",
+  "note": "kappa 0.582264 < 0.6: annotator agreement too low, final 100-task list not produced; stop and revise rules with reviewers."
+}

@@ -37,15 +37,24 @@ LABELS = ("A", "B", "C")
 KAPPA_MIN = 0.60
 SELECT_N = 100
 
+ROUND_PATHS = {
+    "main": {"key": DEFAULT_KEY, "out": DEFAULT_OUT},
+    "round1": {"key": REPO / "supplementary_2026" / "g4" / "round1" / "review_key_round1.json",
+               "out": REPO / "supplementary_2026" / "g4" / "round1" / "g4_report_round1.json"},
+    "round2": {"key": REPO / "supplementary_2026" / "g4" / "round2" / "review_key_round2.json",
+               "out": REPO / "supplementary_2026" / "g4" / "round2" / "g4_report_round2.json"},
+}
+
 COL_REVIEW_ID = 1
 COL_LABEL = 5
 
 
-def _workbooks(path: Path) -> list[Path]:
+def _workbooks(path: Path, suffix: str | None = None) -> list[Path]:
     if path.is_dir():
-        files = sorted(path.glob("review_batch_*.xlsx"))
+        pattern = f"*{suffix}.xlsx" if suffix else "review_*batch*.xlsx"
+        files = sorted(path.glob(pattern))
         if not files:
-            raise SystemExit(f"no review_batch_*.xlsx under {path}")
+            raise SystemExit(f"no {pattern} under {path}")
         return files
     if not path.exists():
         raise SystemExit(f"not found: {path}")
@@ -101,18 +110,29 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--reviewer1", type=Path, required=True)
     ap.add_argument("--reviewer2", type=Path, required=True)
-    ap.add_argument("--key", type=Path, default=DEFAULT_KEY)
+    ap.add_argument("--round", choices=["main", "round1", "round2"], default="main",
+                    help="selects the default key/out paths; see ROUND_PATHS")
+    ap.add_argument("--suffix1", default=None,
+                    help="file-name suffix used to pick reviewer 1's workbooks in a shared directory")
+    ap.add_argument("--suffix2", default=None,
+                    help="file-name suffix used to pick reviewer 2's workbooks in a shared directory")
+    ap.add_argument("--key", type=Path, default=None)
     ap.add_argument("--input", type=Path, default=DEFAULT_INPUT)
-    ap.add_argument("--out", type=Path, default=DEFAULT_OUT)
+    ap.add_argument("--out", type=Path, default=None)
     args = ap.parse_args()
+    round_cfg = ROUND_PATHS[args.round]
+    if args.key is None:
+        args.key = round_cfg["key"]
+    if args.out is None:
+        args.out = round_cfg["out"]
 
     key = json.loads(args.key.read_text(encoding="utf-8"))
     pool = json.loads(args.input.read_text(encoding="utf-8"))
     pool_clean = [r for r in pool if r.get("condition") == "clean"]
     pool_order = [r["task_id"] for r in pool_clean]
 
-    r1 = read_reviewer(_workbooks(args.reviewer1), "reviewer1")
-    r2 = read_reviewer(_workbooks(args.reviewer2), "reviewer2")
+    r1 = read_reviewer(_workbooks(args.reviewer1, args.suffix1), "reviewer1")
+    r2 = read_reviewer(_workbooks(args.reviewer2, args.suffix2), "reviewer2")
 
     if set(r1) != set(r2):
         only1 = sorted(set(r1) - set(r2))[:10]
@@ -143,6 +163,7 @@ def main() -> int:
 
     report = {
         "schema": "g4_report/v1",
+        "round": args.round,
         "input": {
             "candidates_T2": str(args.input.relative_to(REPO)).replace("\\", "/"),
             "review_key": str(args.key.relative_to(REPO)).replace("\\", "/"),
