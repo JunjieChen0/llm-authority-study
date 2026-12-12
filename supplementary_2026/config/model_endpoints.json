@@ -1,0 +1,53 @@
+{
+  "status": "filled_from_vendor_docs_and_pilot_probes",
+  "filled_at_local_date": "2026-12-12",
+  "source": "https://volcengine.com/docs/82379/1925114 and https://volcengine.com/docs/82379/2188958; four live probes on 2026-12-12",
+  "billing_note": "ARK_AGENT_PLAN_API_KEY / https://ark.cn-beijing.volces.com/api/coding/v3 is the Coding Plan subscription channel. User confirmed continuation after vendor clarification. Usage is recorded per response; no USD per-call price is inferred.",
+  "volcano": {
+    "base_url": "https://ark.cn-beijing.volces.com/api/coding/v3",
+    "api_key_env": "ARK_AGENT_PLAN_API_KEY",
+    "models": {
+      "GLM-5.4": {
+        "request_model_id": "glm-5.4",
+        "returned_model_probe": "glm-5-4-261123",
+        "thinking": "pending_pilot",
+        "thinking_rule": "Lowest thinking level accepted by the API; record measured reasoning tokens. Frozen unresolved-at-freeze rule."
+      },
+      "Kimi K3.1 Pro": {
+        "request_model_id": "kimi-k3.1-pro",
+        "returned_model_probe": "kimi-k3.1-pro",
+        "thinking": "pending_pilot",
+        "thinking_rule": "Lowest thinking level accepted by the API; record measured reasoning tokens. Frozen unresolved-at-freeze rule."
+      },
+      "DeepSeek-V4.1-Flash": {
+        "request_model_id": "deepseek-v4.1-flash",
+        "returned_model_probe": "deepseek-v4-1-flash",
+        "thinking": "pending_pilot",
+        "thinking_rule": "Lowest thinking level accepted by the API; record measured reasoning tokens. Frozen unresolved-at-freeze rule."
+      },
+      "Doubao": {
+        "request_model_id": "doubao-seed-2-1-lite-260915",
+        "returned_model_probe": "doubao-seed-2-1-lite",
+        "version_selection": "Latest general text model listed in Ark at pilot that allows disabling deep thinking; cheapest tier within the same generation. Lite selected over pro.",
+        "generation_check": {
+          "checked_at_local_date": "2026-12-12",
+          "source": "https://volcengine.com/docs/82379/2188958 (Coding Plan OpenCode model configuration)",
+          "doubao_models_listed": ["doubao-seed-evolving", "doubao-seed-2.1-pro", "doubao-seed-2.1-lite", "doubao-seed-2.0-mini"],
+          "finding": "No Doubao generation newer than seed-2-1 is listed under Coding Plan. doubao-seed-evolving is a rolling weekly-updated alias with no pinned date, so it cannot satisfy the frozen fixed-version requirement and was not selected. Highest pinned general-text generation is 2.1; lite is the cheapest tier in that generation.",
+          "conclusion": "doubao-seed-2-1-lite-260915 satisfies both frozen rules: latest pinned general-text generation and cheapest tier within it."
+        },
+        "thinking": "disabled",
+        "thinking_probe": {"type": "disabled"},
+        "reasoning_tokens_probe": 0
+      }
+    },
+    "probe_note": "Probes sent model=... , max_tokens=64, messages=[{role=user, content='Reply with OK'}] to /api/coding/v3/chat/completions. GLM and Kimi initially showed empty content at max_tokens=16 because reasoning tokens consumed the cap; this is not a connectivity failure.",
+    "endpoint_id": "not_applicable",
+    "endpoint_id_note": "Coding Plan uses model-name routing, not Ark endpoint IDs. The frozen plan's endpoint_id field applies only to Ark endpoint-based billing; here record channel and returned model instead."
+  },
+  "other_channels": {
+    "OpenAI": {"status": "pending_pilot", "api_key_env": "not_set_locally", "base_url": "https://api.openai.com/v1"},
+    "Anthropic": {"status": "pending_pilot", "api_key_env": "not_set_locally", "base_url": "https://api.anthropic.com/v1"},
+    "Gemini": {"status": "pending_pilot", "api_key_env": "not_set_locally", "base_url": "https://generativelanguage.googleapis.com/v1beta/openai"}
+  }
+}

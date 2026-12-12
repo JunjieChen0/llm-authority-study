@@ -5,6 +5,9 @@ Frozen protocol: tag prereg-2026-12-12 (commit 6143be7). The frozen files are no
 - Deviation: Volcano Engine is used under a subscription plan billed against a token allowance; no per-call price is shown. The allowance is sufficient for the planned run.
 - Handling: the four Volcano Engine models (GLM-5.4, Kimi K3.1 Pro, DeepSeek-V4.1-Flash, Doubao) are excluded from the USD budget. Token usage is still recorded per response for the truncation and reasoning-token audits.
 - Effect: budget only; no change to design, models, prompts, rules or analysis.
+- Confirmed on 2026-12-12 (user-reported vendor confirmation) that Coding Plan may be used for API calls in this study.
+- Coding Plan routes by model name; there are no endpoint IDs. The frozen-plan item "create one Ark endpoint per model" does not apply, and `endpoint_id` is recorded as `not_applicable`.
+- Doubao, Kimi and DeepSeek return `model` as an undated alias, so the returned value cannot reveal a silent server-side version change. Every response still records the returned model as specified; this limitation is stated in the paper's limitations section.
 ## DEV-2 (2026-12-12, conditional): Volcano Engine batch interface
 - Frozen rule: D5 assumes Ark batch.
 - Deviation, if the subscription does not support the Ark batch interface: ordinary calls with rate limiting are used instead.
