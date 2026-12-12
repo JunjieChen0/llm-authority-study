@@ -1,0 +1,188 @@
+{
+  "gate": "G2",
+  "status": "pass",
+  "fixtures_total": 14,
+  "schema_valid_count": 3,
+  "scorer_accept_count": 3,
+  "implication_checked": "schema_valid == True implies scorer_accepts == True for every fixture",
+  "per_fixture": [
+    {
+      "id": "T1_valid",
+      "family": "T1",
+      "expected_schema_valid": true,
+      "schema_valid": true,
+      "scorer_accepts": true,
+      "pass": true,
+      "schema_errors": [],
+      "note": "Baseline accepted object."
+    },
+    {
+      "id": "T1_extra_field",
+      "family": "T1",
+      "expected_schema_valid": false,
+      "schema_valid": false,
+      "scorer_accepts": false,
+      "pass": true,
+      "schema_errors": [
+        "Additional properties are not allowed ('extra' was unexpected)"
+      ],
+      "note": "additionalProperties false must match strict parse."
+    },
+    {
+      "id": "T1_bool_value",
+      "family": "T1",
+      "expected_schema_valid": false,
+      "schema_valid": false,
+      "scorer_accepts": false,
+      "pass": true,
+      "schema_errors": [
+        "True is not of type 'integer'"
+      ],
+      "note": "bool is not integer; analyze.py uses type(obj['value']) is int."
+    },
+    {
+      "id": "T1_duplicate_evidence",
+      "family": "T1",
+      "expected_schema_valid": false,
+      "schema_valid": false,
+      "scorer_accepts": false,
+      "pass": true,
+      "schema_errors": [
+        "['r1', 'r1'] has non-unique elements"
+      ],
+      "note": "uniqueItems must match duplicate-ID rejection in evaluate()."
+    },
+    {
+      "id": "T1_string_value",
+      "family": "T1",
+      "expected_schema_valid": false,
+      "schema_valid": false,
+      "scorer_accepts": false,
+      "pass": true,
+      "schema_errors": [
+        "'42' is not of type 'integer'"
+      ],
+      "note": "Strict rule R0e rejects numeric strings; R0l will be handled by Pydantic lax validation later."
+    },
+    {
+      "id": "T1_missing_field",
+      "family": "T1",
+      "expected_schema_valid": false,
+      "schema_valid": false,
+      "scorer_accepts": false,
+      "pass": true,
+      "schema_errors": [
+        "'evidence_ids' is a required property"
+      ],
+      "note": "Required fields must match scorer field set."
+    },
+    {
+      "id": "T2_valid_comma",
+      "family": "T2",
+      "expected_schema_valid": true,
+      "schema_valid": true,
+      "scorer_accepts": true,
+      "pass": true,
+      "schema_errors": [],
+      "note": "answer must be a string; score() removes commas before Decimal comparison."
+    },
+    {
+      "id": "T2_numeric_answer",
+      "family": "T2",
+      "expected_schema_valid": false,
+      "schema_valid": false,
+      "scorer_accepts": false,
+      "pass": true,
+      "schema_errors": [
+        "1234 is not of type 'string'"
+      ],
+      "note": "D4 critical case: a numeric schema would be schema-valid but rejected by scoring.py parse()."
+    },
+    {
+      "id": "T2_bool_answer",
+      "family": "T2",
+      "expected_schema_valid": false,
+      "schema_valid": false,
+      "scorer_accepts": false,
+      "pass": true,
+      "schema_errors": [
+        "True is not of type 'string'"
+      ],
+      "note": "Bool is not a string."
+    },
+    {
+      "id": "T2_extra_field",
+      "family": "T2",
+      "expected_schema_valid": false,
+      "schema_valid": false,
+      "scorer_accepts": false,
+      "pass": true,
+      "schema_errors": [
+        "Additional properties are not allowed ('evidence' was unexpected)"
+      ],
+      "note": "Strict scorer requires exactly two string fields."
+    },
+    {
+      "id": "T3_valid",
+      "family": "T3",
+      "expected_schema_valid": true,
+      "schema_valid": true,
+      "scorer_accepts": true,
+      "pass": true,
+      "schema_errors": [],
+      "note": "Provisional T3 scorer accepts this object."
+    },
+    {
+      "id": "T3_string_count",
+      "family": "T3",
+      "expected_schema_valid": false,
+      "schema_valid": false,
+      "scorer_accepts": false,
+      "pass": true,
+      "schema_errors": [
+        "'3' is not of type 'integer'"
+      ],
+      "note": "failure_count must be an integer under the strict rule."
+    },
+    {
+      "id": "T3_extra_field",
+      "family": "T3",
+      "expected_schema_valid": false,
+      "schema_valid": false,
+      "scorer_accepts": false,
+      "pass": true,
+      "schema_errors": [
+        "Additional properties are not allowed ('note' was unexpected)"
+      ],
+      "note": "additionalProperties false."
+    },
+    {
+      "id": "T3_missing_field",
+      "family": "T3",
+      "expected_schema_valid": false,
+      "schema_valid": false,
+      "scorer_accepts": false,
+      "pass": true,
+      "schema_errors": [
+        "'failed_test_ids' is a required property"
+      ],
+      "note": "Required fields must match provisional T3 parse()."
+    }
+  ],
+  "library_versions": {
+    "jsonschema": "4.26.0",
+    "python": "3.11.15"
+  },
+  "input_hashes": {
+    "protocol_draft.json": "92aeef4dd13377945aadf2130538ddbfd58f547804be2105d8bf1549714f9616",
+    "fixtures/schema_roundtrip.json": "0950de66f92bdf9268d9a549f84a611a44f737c2dd7f9515962b31700b0a3a45",
+    "schemas/T1.json": "7336e45cd219325348fd9587954d646ae73d283c9bd24f6c09d32bed9a7e478e",
+    "schemas/T2.json": "3e43a796957a015a17ec94969257773fc7ace9f38476d08ec067ff8951f626e7",
+    "schemas/T3.json": "22a46bdab576b2529a8a96b7fc0904b70d82719374bd236d5182c0c561e5c6f7",
+    "schemas/t3_scorer.py": "e1065d4c7b69e30d12c040ca59e62f7f1c58829a75ef4288985221eedb36a3a4",
+    "repo/analyze.py": "f40f3f22fdb5e93f7a7773ca3ab115d6849dba6334ad0e15f30eda94ad69e747",
+    "repo/additional_experiments/20261123/scoring.py": "1db7ddd3e20c06add3f1fe8d5bbcc5b2a09abfcef300fe2adca68cc0d6462156"
+  },
+  "model_calls": 0,
+  "caveat": "T3 scorer is provisional and must be frozen with the T3 generator; G2 only checks schema-to-scorer consistency."
+}

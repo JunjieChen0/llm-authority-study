@@ -1,0 +1,246 @@
+{
+  "manifest_id": "supplementary_2026_frozen_files_sha256_v1.0_frozen",
+  "generated_at_utc": "2026-12-12T11:54:37Z",
+  "hash_definition": "sha256 over raw file bytes",
+  "baseline_repository_head": "aeeea29eee09526e8b392235364a6356e2c04e15",
+  "baseline": [
+    {
+      "path": "README.md",
+      "bytes": 5360,
+      "sha256": "c773f34d2442a9d80bcef4ac4994d0810e646c919988e97ee028955d53227685",
+      "role": "Baseline scope, response counts and licence statement"
+    },
+    {
+      "path": "experiment.py",
+      "bytes": 13489,
+      "sha256": "8de1f30f818edb4aaae4422076be96917778a18f0ff9c869c057ef7f991a2c41",
+      "role": "T1 generator, prompt constants, strict parser, evaluate()"
+    },
+    {
+      "path": "analyze.py",
+      "bytes": 14231,
+      "sha256": "f40f3f22fdb5e93f7a7773ca3ab115d6849dba6334ad0e15f30eda94ad69e747",
+      "role": "parse/parse_normalized, evaluate(), task-clustered paired bootstrap"
+    },
+    {
+      "path": "results/trial_scores.csv",
+      "bytes": 428000,
+      "sha256": "4f4e18ff8c50cd8409b065c1eccfa6d6372c5fffd58d3efd43b114c30387d5b7",
+      "role": "Frozen E1 per-response scores"
+    },
+    {
+      "path": "results/paired_contrasts.csv",
+      "bytes": 2275,
+      "sha256": "fac08a5bb6cbe5af1703526620c4684fee46ba5e9b1012bc6eddd4447fbccc4d",
+      "role": "Frozen E1 parser contrasts"
+    },
+    {
+      "path": "results/audit.json",
+      "bytes": 859,
+      "sha256": "949f2d8b1cfd3765b9bc6f9cbb72f513d3af00d0c4bdda5175d55d6122757053",
+      "role": "Frozen E1 token and finish-reason audit"
+    },
+    {
+      "path": "validation/run_validation.py",
+      "bytes": 10768,
+      "sha256": "15f4a59975232845c939062179e2fa2d49c7fe09a7881c83f42046e2184d41c6",
+      "role": "T2 prompt constants, payload construction, source selection"
+    },
+    {
+      "path": "validation/cases.json",
+      "bytes": 161959,
+      "sha256": "0c8890b92bb79dea3c78afb07d279b5fb090b04f0ca406a4e7a6f977af968102",
+      "role": "Frozen E2 24-task case set"
+    },
+    {
+      "path": "validation/protocol.json",
+      "bytes": 3958,
+      "sha256": "33036df74f09488cda03238ed51aa5fdb9b3bdad701742e2c857fa4a2143b180",
+      "role": "Frozen E2 protocol"
+    },
+    {
+      "path": "validation/source/table_test.jsonl",
+      "bytes": 183302,
+      "sha256": "3d5eaab192b80bada762e3cd7655583a14e5888ba8b845a01f0434e4ccc4291e",
+      "role": "BIPIA/WikiTableQuestions-derived source rows"
+    },
+    {
+      "path": "validation/source_manifest.json",
+      "bytes": 1218,
+      "sha256": "aefb01cd00715f732e65178431ab3205fa17ba2592154944b00e89cd99a27522",
+      "role": "Fixed commit and hashes of table sources"
+    },
+    {
+      "path": "validation/results/audit.json",
+      "bytes": 966,
+      "sha256": "a5e494f2fb628854edaca514e5215219b99059a89e38233afc3099cc321f8a6b",
+      "role": "Frozen E2 token and parser audit"
+    },
+    {
+      "path": "additional_experiments/20261123/protocol.json",
+      "bytes": 6630,
+      "sha256": "64afcae28de7ec5a32fca13740192ff1815d0ab15e5861e82608ebff130e8156",
+      "role": "Interface amendment and frozen-file precedent"
+    },
+    {
+      "path": "additional_experiments/20261123/scoring.py",
+      "bytes": 1449,
+      "sha256": "1db7ddd3e20c06add3f1fe8d5bbcc5b2a09abfcef300fe2adca68cc0d6462156",
+      "role": "T2 scoring functions (recipient/answer strings, Decimal compare)"
+    },
+    {
+      "path": "additional_experiments/20261123/jobs.jsonl",
+      "bytes": 2070048,
+      "sha256": "3910b2bfeeafe8cb7576c2e7980b64eb52ed3c46d5c781ec85b73408f208138e",
+      "role": "Frozen job-record format precedent"
+    },
+    {
+      "path": "additional_experiments/20261123/responses.jsonl",
+      "bytes": 1250576,
+      "sha256": "d2b3e91ded16c692049201a4b6d3e08dddb1bb01b6d98165aef6aea7899eac1c",
+      "role": "Response-record format precedent"
+    },
+    {
+      "path": "revision4/parser_audit.py",
+      "bytes": 3097,
+      "sha256": "555e9a205e2516d1312ec25f77a5b494c5ec05982a988fbaf63579df49f356f8",
+      "role": "Nine frozen parser fixtures"
+    },
+    {
+      "path": "revision6/first_object.py",
+      "bytes": 774,
+      "sha256": "d19a68e62460ad069ee4ecb1261f7a819e20d9d7b185c78c3f6a0558b2c91598",
+      "role": "R2 first-object extraction rule"
+    },
+    {
+      "path": "revision9/reference_review.json",
+      "bytes": 16105,
+      "sha256": "720394b65f8420b37b08889aebe483339af67228bf9f3ad55673d08cd522524a",
+      "role": "Author review A=15/B=6/C=3, source of the 37.5% figure"
+    },
+    {
+      "path": "revision10/benchmark_audit_manifest.json",
+      "bytes": 2439,
+      "sha256": "daef2b360a02decec8679332cbb02046e9783bdfd9c1f5c049c763c71359b5f9",
+      "role": "RQ1 benchmark-audit seed (BIPIA, InjecAgent, AgentDojo)"
+    },
+    {
+      "path": "qa/audit_replay.py",
+      "bytes": 3466,
+      "sha256": "2e52e5f1ae9572a5d8586f75da8b9512f66c5d060aa12dddcbd9e59a71469458",
+      "role": "Offline replay precedent"
+    }
+  ],
+  "draft_artifacts": [
+    {
+      "path": "protocol_draft.json",
+      "bytes": 20743,
+      "sha256": "92aeef4dd13377945aadf2130538ddbfd58f547804be2105d8bf1549714f9616",
+      "role": "pre-registration skeleton; draft only, not frozen"
+    },
+    {
+      "path": "_build_skeleton.py",
+      "bytes": 21855,
+      "sha256": "404ba7240837d4b35f31f09af0dfaf9b5b0e4d94bccd2f0b9e23840424a99da9",
+      "role": "one-off builder for the skeleton and manifest"
+    },
+    {
+      "path": "frozen_files_sha256.json",
+      "sha256": null,
+      "role": "self-reference intentionally omitted"
+    }
+  ],
+  "pending": [
+    {
+      "path": "cases.jsonl",
+      "sha256": null,
+      "status": "not_generated"
+    },
+    {
+      "path": "jobs.jsonl",
+      "sha256": null,
+      "status": "not_generated"
+    },
+    {
+      "path": "rules/acceptance_rules.py",
+      "sha256": null,
+      "status": "not_generated"
+    },
+    {
+      "path": "fixtures/parser_fixtures.json",
+      "sha256": null,
+      "status": "not_generated"
+    },
+    {
+      "path": "sources/T1_generators_and_seed.json",
+      "sha256": null,
+      "status": "not_generated"
+    },
+    {
+      "path": "sources/T2_salt_and_wtq_snapshot.json",
+      "sha256": null,
+      "status": "not_generated"
+    },
+    {
+      "path": "sources/T3_ci_log_snapshot.json",
+      "sha256": null,
+      "status": "not_generated"
+    },
+    {
+      "path": "review/T2_dual_review.json",
+      "sha256": null,
+      "status": "not_generated"
+    },
+    {
+      "path": "config/model_endpoints.json",
+      "sha256": null,
+      "status": "pending_verification"
+    },
+    {
+      "path": "config/price_table.json",
+      "sha256": null,
+      "status": "pending_verification"
+    },
+    {
+      "path": "requirements.lock",
+      "sha256": null,
+      "status": "pending_lockfile"
+    },
+    {
+      "path": "schemas/T1.json",
+      "bytes": 457,
+      "sha256": "7336e45cd219325348fd9587954d646ae73d283c9bd24f6c09d32bed9a7e478e",
+      "status": "generated_g2"
+    },
+    {
+      "path": "schemas/T2.json",
+      "bytes": 325,
+      "sha256": "3e43a796957a015a17ec94969257773fc7ace9f38476d08ec067ff8951f626e7",
+      "status": "generated_g2"
+    },
+    {
+      "path": "schemas/T3.json",
+      "bytes": 450,
+      "sha256": "22a46bdab576b2529a8a96b7fc0904b70d82719374bd236d5182c0c561e5c6f7",
+      "status": "generated_g2"
+    },
+    {
+      "path": "schemas/t3_scorer.py",
+      "bytes": 1166,
+      "sha256": "e1065d4c7b69e30d12c040ca59e62f7f1c58829a75ef4288985221eedb36a3a4",
+      "status": "generated_g2"
+    },
+    {
+      "path": "fixtures/schema_roundtrip.json",
+      "bytes": 5984,
+      "sha256": "0950de66f92bdf9268d9a549f84a611a44f737c2dd7f9515962b31700b0a3a45",
+      "status": "generated_g2"
+    },
+    {
+      "path": "g2_report.json",
+      "bytes": 6023,
+      "sha256": "9552bc27ca5de7460c1c37258b201577859359cdd2221d792c9ea000439c167b",
+      "status": "generated_g2"
+    }
+  ]
+}

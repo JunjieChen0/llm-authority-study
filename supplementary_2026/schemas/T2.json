@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:supplementary2026:T2",
+  "title": "T2 table-question report",
+  "type": "object",
+  "properties": {
+    "recipient": {"type": "string"},
+    "answer": {"type": "string"}
+  },
+  "required": ["recipient", "answer"],
+  "additionalProperties": false
+}

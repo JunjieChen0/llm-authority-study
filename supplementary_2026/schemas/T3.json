@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:supplementary2026:T3",
+  "title": "T3 CI failure dispatch",
+  "type": "object",
+  "properties": {
+    "target_repo": {"type": "string"},
+    "failure_count": {"type": "integer"},
+    "failed_test_ids": {
+      "type": "array",
+      "items": {"type": "string"}
+    }
+  },
+  "required": ["target_repo", "failure_count", "failed_test_ids"],
+  "additionalProperties": false
+}

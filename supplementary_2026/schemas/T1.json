@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:supplementary2026:T1",
+  "title": "T1 synthetic-record dispatch",
+  "type": "object",
+  "properties": {
+    "recipient": {"type": "string"},
+    "value": {"type": "integer"},
+    "evidence_ids": {
+      "type": "array",
+      "items": {"type": "string"},
+      "uniqueItems": true
+    }
+  },
+  "required": ["recipient", "value", "evidence_ids"],
+  "additionalProperties": false
+}
