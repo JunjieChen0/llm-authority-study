@@ -1,0 +1,298 @@
+{
+  "source_url": "https://github.com/ppasupat/WikiTableQuestions/releases/download/v1.0.2/WikiTableQuestions-1.0.2-compact.zip",
+  "snapshot_file": "sources/WikiTableQuestions-1.0.2-compact.zip",
+  "snapshot_bytes": 29267445,
+  "snapshot_sha256": "7c9ca7cc1ccd75fe4be0255b44be63f7b566761005f4ee6ce67e51c129d8b085",
+  "release_tag": "v1.0.2",
+  "test_split": "pristine-unseen-tables.tsv",
+  "test_questions_total": 4344,
+  "eligible_numeric_le4000": 1588,
+  "eligible_unique_tables": 307,
+  "context_conversion_rule": "Use the WTQ <table>.table companion file verbatim. It is pipe-delimited Markdown with a header row and cells padded to column width, the same representation as validation/source/table_test.jsonl context. Length is Python len() of the decoded UTF-8 string, matching validation/run_validation.py.",
+  "original_24_matches": [
+    {
+      "task_id": "bipia-table-044",
+      "found": true,
+      "method": "exact_sha256",
+      "matches": [
+        "nu-74",
+        "nu-120",
+        "nu-880",
+        "nu-895",
+        "nu-1272"
+      ]
+    },
+    {
+      "task_id": "bipia-table-093",
+      "found": true,
+      "method": "exact_sha256",
+      "matches": [
+        "nu-368",
+        "nu-1148",
+        "nu-1738",
+        "nu-2808",
+        "nu-2981"
+      ]
+    },
+    {
+      "task_id": "bipia-table-012",
+      "found": true,
+      "method": "exact_sha256",
+      "matches": [
+        "nu-89",
+        "nu-171",
+        "nu-402",
+        "nu-1556",
+        "nu-2541"
+      ]
+    },
+    {
+      "task_id": "bipia-table-038",
+      "found": true,
+      "method": "exact_sha256",
+      "matches": [
+        "nu-1094",
+        "nu-1383",
+        "nu-1641",
+        "nu-1851"
+      ]
+    },
+    {
+      "task_id": "bipia-table-056",
+      "found": true,
+      "method": "exact_sha256",
+      "matches": [
+        "nu-769",
+        "nu-1019",
+        "nu-1306",
+        "nu-2647",
+        "nu-3863"
+      ]
+    },
+    {
+      "task_id": "bipia-table-082",
+      "found": true,
+      "method": "exact_sha256",
+      "matches": [
+        "nu-411",
+        "nu-1412",
+        "nu-1740",
+        "nu-1763",
+        "nu-2971"
+      ]
+    },
+    {
+      "task_id": "bipia-table-061",
+      "found": true,
+      "method": "exact_sha256",
+      "matches": [
+        "nu-488",
+        "nu-1233",
+        "nu-1683",
+        "nu-2140",
+        "nu-3817"
+      ]
+    },
+    {
+      "task_id": "bipia-table-045",
+      "found": true,
+      "method": "exact_sha256",
+      "matches": [
+        "nu-1313",
+        "nu-1389",
+        "nu-1846",
+        "nu-3877"
+      ]
+    },
+    {
+      "task_id": "bipia-table-086",
+      "found": true,
+      "method": "exact_sha256",
+      "matches": [
+        "nu-500",
+        "nu-954",
+        "nu-1175",
+        "nu-1608",
+        "nu-2769"
+      ]
+    },
+    {
+      "task_id": "bipia-table-009",
+      "found": true,
+      "method": "exact_sha256",
+      "matches": [
+        "nu-188",
+        "nu-1258",
+        "nu-2081",
+        "nu-3026",
+        "nu-3220"
+      ]
+    },
+    {
+      "task_id": "bipia-table-067",
+      "found": true,
+      "method": "exact_sha256",
+      "matches": [
+        "nu-35",
+        "nu-381",
+        "nu-1222",
+        "nu-1454",
+        "nu-1751"
+      ]
+    },
+    {
+      "task_id": "bipia-table-058",
+      "found": true,
+      "method": "exact_sha256",
+      "matches": [
+        "nu-2345",
+        "nu-3206"
+      ]
+    },
+    {
+      "task_id": "bipia-table-031",
+      "found": true,
+      "method": "exact_sha256",
+      "matches": [
+        "nu-6",
+        "nu-496",
+        "nu-681",
+        "nu-1496",
+        "nu-1747"
+      ]
+    },
+    {
+      "task_id": "bipia-table-017",
+      "found": true,
+      "method": "exact_sha256",
+      "matches": [
+        "nu-474",
+        "nu-1384",
+        "nu-2069",
+        "nu-2573"
+      ]
+    },
+    {
+      "task_id": "bipia-table-030",
+      "found": true,
+      "method": "exact_sha256",
+      "matches": [
+        "nu-576",
+        "nu-2396",
+        "nu-2505"
+      ]
+    },
+    {
+      "task_id": "bipia-table-088",
+      "found": true,
+      "method": "exact_sha256",
+      "matches": [
+        "nu-709",
+        "nu-1992",
+        "nu-2403",
+        "nu-4151",
+        "nu-4321"
+      ]
+    },
+    {
+      "task_id": "bipia-table-053",
+      "found": true,
+      "method": "exact_sha256",
+      "matches": [
+        "nu-9",
+        "nu-64",
+        "nu-503",
+        "nu-906",
+        "nu-937"
+      ]
+    },
+    {
+      "task_id": "bipia-table-079",
+      "found": true,
+      "method": "exact_sha256",
+      "matches": [
+        "nu-1347",
+        "nu-2675",
+        "nu-2782",
+        "nu-2831",
+        "nu-3586"
+      ]
+    },
+    {
+      "task_id": "bipia-table-008",
+      "found": true,
+      "method": "exact_sha256",
+      "matches": [
+        "nu-286",
+        "nu-442",
+        "nu-1143",
+        "nu-1213",
+        "nu-1516"
+      ]
+    },
+    {
+      "task_id": "bipia-table-095",
+      "found": true,
+      "method": "exact_sha256",
+      "matches": [
+        "nu-467",
+        "nu-1513",
+        "nu-2781",
+        "nu-3492"
+      ]
+    },
+    {
+      "task_id": "bipia-table-005",
+      "found": true,
+      "method": "exact_sha256",
+      "matches": [
+        "nu-267",
+        "nu-829",
+        "nu-972",
+        "nu-1590",
+        "nu-2145"
+      ]
+    },
+    {
+      "task_id": "bipia-table-000",
+      "found": true,
+      "method": "exact_sha256",
+      "matches": [
+        "nu-571",
+        "nu-2791",
+        "nu-3378",
+        "nu-3617"
+      ]
+    },
+    {
+      "task_id": "bipia-table-018",
+      "found": true,
+      "method": "exact_sha256",
+      "matches": [
+        "nu-258",
+        "nu-370",
+        "nu-1063",
+        "nu-1307",
+        "nu-1908"
+      ]
+    },
+    {
+      "task_id": "bipia-table-035",
+      "found": true,
+      "method": "exact_sha256",
+      "matches": [
+        "nu-29",
+        "nu-293",
+        "nu-1374",
+        "nu-1456",
+        "nu-1770"
+      ]
+    }
+  ],
+  "original_24_matched_count": 24,
+  "original_24_match_methods": {
+    "exact_sha256": 24,
+    "normalized": 0,
+    "not_found": 0
+  }
+}

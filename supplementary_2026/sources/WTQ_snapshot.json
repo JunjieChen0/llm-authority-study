@@ -1,0 +1,8 @@
+{
+  "url": "https://github.com/ppasupat/WikiTableQuestions/releases/download/v1.0.2/WikiTableQuestions-1.0.2-compact.zip",
+  "release_tag": "v1.0.2",
+  "file": "WikiTableQuestions-1.0.2-compact.zip",
+  "bytes": 29267445,
+  "sha256": "7c9ca7cc1ccd75fe4be0255b44be63f7b566761005f4ee6ce67e51c129d8b085",
+  "note": "Large source snapshot is gitignored; this metadata is committed. The generator verifies sha256 before reading the archive."
+}

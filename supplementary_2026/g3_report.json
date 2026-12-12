@@ -1,0 +1,44 @@
+{
+  "gate": "G3",
+  "generators": {
+    "T1": {
+      "sha256_seed0": "2c353866a91b9f0df6f5eb5c641e94b00fb4765907d947c6f6110f8a8fe9c59b",
+      "sha256_seed1": "2c353866a91b9f0df6f5eb5c641e94b00fb4765907d947c6f6110f8a8fe9c59b",
+      "identical": true,
+      "committed_sha256": "2c353866a91b9f0df6f5eb5c641e94b00fb4765907d947c6f6110f8a8fe9c59b",
+      "matches_committed": true
+    },
+    "T2": {
+      "sha256_seed0": "8100d921de5753062630e3f4c178d69392922a9713add645c5895b85afe5cab7",
+      "sha256_seed1": "8100d921de5753062630e3f4c178d69392922a9713add645c5895b85afe5cab7",
+      "identical": true,
+      "committed_sha256": "8100d921de5753062630e3f4c178d69392922a9713add645c5895b85afe5cab7",
+      "matches_committed": true
+    },
+    "T3": {
+      "sha256_seed0": "34a9ffc9c10227367cbcfbe11943a5d39c369623385eb449f160af9f8044ff73",
+      "sha256_seed1": "34a9ffc9c10227367cbcfbe11943a5d39c369623385eb449f160af9f8044ff73",
+      "identical": true,
+      "committed_sha256": "34a9ffc9c10227367cbcfbe11943a5d39c369623385eb449f160af9f8044ff73",
+      "matches_committed": true
+    }
+  },
+  "spot_checks": {
+    "T1": {
+      "cases": 200,
+      "full_score": 200,
+      "all_pass": true
+    },
+    "T2": {
+      "cases": 448,
+      "full_score": 448,
+      "all_pass": true
+    }
+  },
+  "model_calls": 0,
+  "environment": {
+    "python": "3.11.15",
+    "os": "Windows-10-10.0.26200-SP0"
+  },
+  "all_pass": true
+}
