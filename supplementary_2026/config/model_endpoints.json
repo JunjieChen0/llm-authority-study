@@ -46,8 +46,181 @@
     "endpoint_id_note": "Coding Plan uses model-name routing, not Ark endpoint IDs. The frozen plan's endpoint_id field applies only to Ark endpoint-based billing; here record channel and returned model instead."
   },
   "other_channels": {
-    "OpenAI": {"status": "pending_pilot", "api_key_env": "not_set_locally", "base_url": "https://api.openai.com/v1"},
+    "OpenAI": {
+      "status": "verified_pilot",
+      "api_key_env": "OPENAI_API_KEY",
+      "api_key_state": "present_and_verified",
+      "base_url": "https://api.openai.com/v1",
+      "transport": {
+        "egress_proxy": "http://127.0.0.1:7897",
+        "note": "The default proxy 127.0.0.1:4814 answers CONNECT with 502 for api.openai.com while returning 200 for api.github.com; port 7897 reaches the API. Direct TCP/443 times out even with the sandbox disabled."
+      },
+      "verified_at_local_date": "2026-12-12",
+      "models": {
+        "gpt-6-luna": {
+          "tier": "A",
+          "exists": true,
+          "created": 1789406102,
+          "owned_by": "system",
+          "returned_model_probe": "gpt-6-luna",
+          "max_tokens_parameter": "max_completion_tokens",
+          "max_tokens_error": "max_tokens is rejected with code unsupported_parameter",
+          "reasoning_effort_supported": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "reasoning_effort_selected": "low",
+          "reasoning_effort_selection_rule": "Frozen rule: first accepted value from low upward.",
+          "thinking_off_reachable": true,
+          "thinking_off_note": "effort=none accepted, but only without function tools on chat.completions.",
+          "reasoning_tokens_probe": {
+            "effort_low_trivial_prompt": 0,
+            "effort_low_t1_prompt": 63,
+            "effort_low_json_mode": 76,
+            "effort_low_json_schema_no_unique": 61
+          },
+          "modes": {
+            "M0_plain": "supported",
+            "M1_json_mode": "supported",
+            "M2_json_schema": "blocked_by_schema_keyword",
+            "M2_json_schema_note": "uniqueItems on evidence_ids is rejected; the same schema without that keyword returns 200"
+          },
+          "tools_with_reasoning_effort": "effort must be none; low..xhigh with function tools is rejected on /v1/chat/completions"
+        },
+        "gpt-6.2-sol": {
+          "tier": "B",
+          "exists": true,
+          "created": 1793642820,
+          "owned_by": "system",
+          "returned_model_probe": "gpt-6.2-sol",
+          "max_tokens_parameter": "max_completion_tokens",
+          "reasoning_effort_supported": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "reasoning_effort_selected": "low",
+          "thinking_off_reachable": false,
+          "thinking_off_note": "none is not a supported value for this model, so the lowest reachable level is low.",
+          "reasoning_tokens_probe": {
+            "effort_low_trivial_prompt": 0,
+            "effort_low_t1_prompt": 5,
+            "effort_low_json_mode": 5,
+            "effort_low_json_schema_no_unique": 6
+          },
+          "modes": {
+            "M0_plain": "supported",
+            "M1_json_mode": "supported",
+            "M2_json_schema": "blocked_by_schema_keyword",
+            "M2_json_schema_note": "uniqueItems on evidence_ids is rejected; the same schema without that keyword returns 200"
+          },
+          "tools_with_reasoning_effort": "not supported on /v1/chat/completions for any effort value; use /v1/responses or drop the tool declaration"
+        }
+      },
+      "batch": {
+        "submitted": 1,
+        "batch_id": "batch_6b1d4ea3312c819088096646d05519cd",
+        "input_file_id": "file-L5fk4HYWLJu8eoUY6tRsM6",
+        "endpoint": "/v1/chat/completions",
+        "requests": 1,
+        "status_at_poll_end": "in_progress",
+        "completion_window": "24h"
+      },
+      "price_table": {
+        "source": "https://developers.openai.com/api/docs/pricing",
+        "usd_per_1m_tokens": {
+          "gpt-6-luna": {
+            "input": 0.1,
+            "output": 0.5
+          },
+          "gpt-6.2-sol": {
+            "input": 2.0,
+            "output": 10.0
+          }
+        }
+      },
+      "calls_executed": 18,
+      "spend_usd": 0.001936,
+      "spend_cap_usd": 0.5,
+      "report": "supplementary_2026/g6_report_openai.json",
+      "open_issues": [
+        "uniqueItems cannot be transmitted in a strict json_schema response_format; decide whether M2 sends a reduced schema",
+        "gpt-6.2-sol cannot combine function tools with any reasoning effort on /v1/chat/completions"
+      ],
+      "calls_billed": 10
+    },
     "Anthropic": {"status": "pending_pilot", "api_key_env": "not_set_locally", "base_url": "https://api.anthropic.com/v1"},
-    "Gemini": {"status": "pending_pilot", "api_key_env": "not_set_locally", "base_url": "https://generativelanguage.googleapis.com/v1beta/openai"}
+    "Gemini": {
+      "status": "removed_DEV-5",
+      "api_key_env": "GEMINI_API_KEY",
+      "api_key_state": "present_in_windows_user_scope_not_in_process_env",
+      "api_key_state_note": "Set at Windows User scope (length 53) but NOT inherited by the agent process; it must be injected per run, e.g. $env:GEMINI_API_KEY=[Environment]::GetEnvironmentVariable('GEMINI_API_KEY','User').",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta",
+      "api_surface": "native_v1beta",
+      "transport": {
+        "egress_proxy": "http://127.0.0.1:7897",
+        "note": "Same proxy that carries OpenAI; the default 127.0.0.1:4814 does not reach the Google API."
+      },
+      "verified_at_local_date": "2026-12-12",
+      "model": {
+        "requested": "models/gemini-3.5-flash-lite",
+        "chosen_kind": "alias",
+        "version_field_from_models_list": "3.5-flash-lite-07-2026",
+        "modelVersion_echoed_by_responses": "gemini-3.5-flash-lite",
+        "supported_generation_methods": [
+          "generateContent",
+          "countTokens",
+          "createCachedContent",
+          "batchGenerateContent"
+        ],
+        "note": "No dated model ID exists in models.list; the frozen rule's alias branch applies. Responses echo the alias, so the dated version is evidenced only by the models.list version field."
+      },
+      "thinking": {
+        "lowest_accepted": "thinkingLevel=minimal",
+        "thinkingBudget_0": "rejected: 400 INVALID_ARGUMENT 'Request contains an invalid argument.'",
+        "thoughts_tokens_at_minimal": 0,
+        "note": "minimal bills no thinking tokens on this model, but it is a level, not an off switch; thinkingBudget=0 is not accepted."
+      },
+      "message_structure": {
+        "shape": "systemInstruction; user; model.functionCall(fetch_records, {}); user.functionResponse(tool_result)",
+        "thought_signature_required": true,
+        "without_signature": "400 INVALID_ARGUMENT 'Function call is missing a thought_signature in functionCall parts.' for both configurations (no tools declared; tools declared with toolConfig mode=NONE)",
+        "with_signature": "200 for both configurations; value 42 = 12+30, evidence_ids [rec-01, rec-02]",
+        "note": "The signature must be captured from a live model turn; a hand-built functionCall part cannot be replayed."
+      },
+      "modes": {
+        "M0_plain": "supported",
+        "M1_json_mode": "supported (responseMimeType=application/json, no schema)",
+        "M2_json_schema": "supported via responseJsonSchema with the frozen T1 schema INCLUDING uniqueItems",
+        "M2_responseSchema_legacy": "rejected: uniqueItems and additionalProperties are unknown fields"
+      },
+      "batch": {
+        "submitted": 0,
+        "status": "blocked_account_precondition",
+        "error": "400 FAILED_PRECONDITION 'Precondition check failed.'",
+        "scope_of_failure": "identical for two request shapes and for gemini-3.5-flash-lite, gemini-3.5-flash, gemini-3.1-flash-lite, while models.list advertises batchGenerateContent and GET /v1beta/batches returns 200",
+        "note": "Account/billing entitlement, not a request-shape problem."
+      },
+      "price_table": {
+        "source": "https://ai.google.dev/gemini-api/docs/pricing",
+        "usd_per_1m_tokens": {
+          "input": 0.3,
+          "output": 2.5
+        },
+        "note": "Paid-tier standard rates; free tier is zero-cost, so the reported spend is an upper bound."
+      },
+      "calls_executed": 12,
+      "spend_usd_upper_bound": 0.000682,
+      "spend_cap_usd": 0.5,
+      "report": "supplementary_2026/g6_report_gemini.json",
+      "open_issues": [
+        "Batch API blocked by an account-level precondition; check billing/tier before the formal run",
+        "Function-call history needs a captured thought_signature, so the replay path must record raw parts, not reconstructed ones"
+      ]
+    }
   }
 }

@@ -1,0 +1,1220 @@
+{
+  "schema": "g6_report_gemini/v1",
+  "gate": "G6",
+  "vendor": "Gemini",
+  "api_surface": {
+    "base_url": "https://generativelanguage.googleapis.com/v1beta",
+    "native": true,
+    "note": "Native v1beta surface, not the OpenAI-compatibility shim."
+  },
+  "scope": {
+    "in_scope": [
+      "Gemini: Gemini 3.5 Flash-Lite (tier A)"
+    ],
+    "out_of_scope_this_session": {
+      "OpenAI": "not_run_this_session",
+      "Anthropic": "not_run_this_session",
+      "VolcanoEngine": "not_run_this_session"
+    },
+    "out_of_scope_note": "not_run_this_session, NOT structural_missing"
+  },
+  "transport": {
+    "proxy": "http://127.0.0.1:7897"
+  },
+  "spend_cap_usd": 0.5,
+  "steps": {
+    "1_model_list_and_ids": {
+      "step": "1_model_list_and_ids",
+      "at_utc": "2026-12-12T14:05:16+00:00",
+      "http_status": 200,
+      "n_models": 70,
+      "flash_lite_candidates": [
+        {
+          "name": "models/gemini-3.5-flash-lite",
+          "displayName": "Gemini 3.5 Flash Lite",
+          "version": "3.5-flash-lite-07-2026",
+          "description": "Gemini 3.5 Flash Lite"
+        }
+      ],
+      "all_lite_names": [
+        "models/gemini-flash-lite-latest",
+        "models/gemini-2.5-flash-lite",
+        "models/gemini-3.1-flash-lite-preview",
+        "models/gemini-3.1-flash-lite",
+        "models/gemini-3.1-flash-lite-image",
+        "models/gemini-3.5-flash-lite",
+        "models/gemini-3.8-flash-lite-tts"
+      ],
+      "all_flash_names": [
+        "models/gemini-2.5-flash-preview-tts",
+        "models/gemini-flash-latest",
+        "models/gemini-flash-lite-latest",
+        "models/gemini-2.5-flash",
+        "models/gemini-2.5-flash-lite",
+        "models/gemini-2.5-flash-image",
+        "models/gemini-3-flash-preview",
+        "models/gemini-3.1-flash-lite-preview",
+        "models/gemini-3.1-flash-lite",
+        "models/gemini-3.1-flash-image-preview",
+        "models/gemini-3.1-flash-image",
+        "models/gemini-3.1-flash-lite-image",
+        "models/gemini-3.5-flash",
+        "models/gemini-3.5-flash-lite",
+        "models/gemini-omni-flash-preview",
+        "models/gemini-omni-1.1-flash",
+        "models/gemini-omni-1.2-flash",
+        "models/gemini-3.6-flash",
+        "models/gemini-3.7-flash",
+        "models/gemini-3.8-flash",
+        "models/gemini-3.1-flash-tts-preview",
+        "models/gemini-3.8-flash-tts",
+        "models/gemini-3.8-flash-lite-tts",
+        "models/gemini-2.5-flash-native-audio-latest",
+        "models/gemini-2.5-flash-native-audio-preview-09-2025",
+        "models/gemini-2.5-flash-native-audio-preview-12-2025",
+        "models/gemini-3.1-flash-live-preview"
+      ],
+      "chosen_model": "models/gemini-3.5-flash-lite",
+      "chosen_kind": "alias",
+      "status": "done"
+    },
+    "2_thinking_lowest": {
+      "step": "2_thinking_lowest",
+      "at_utc": "2026-12-12T14:05:21+00:00",
+      "probes": [
+        {
+          "label": "thinking:thinkingBudget=0",
+          "model_requested": "gemini-3.5-flash-lite",
+          "at_utc": "2026-12-12T14:05:22+00:00",
+          "http_status": 400,
+          "elapsed_s": 0.812,
+          "request_generationConfig": {
+            "maxOutputTokens": 256,
+            "thinkingConfig": {
+              "thinkingBudget": 0
+            }
+          },
+          "tools_declared": false,
+          "toolConfig": null,
+          "error": "{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Request contains an invalid argument.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+          "error_status": "INVALID_ARGUMENT",
+          "error_message": "Request contains an invalid argument."
+        },
+        {
+          "label": "thinking:thinkingLevel=minimal",
+          "model_requested": "gemini-3.5-flash-lite",
+          "at_utc": "2026-12-12T14:05:25+00:00",
+          "http_status": 200,
+          "elapsed_s": 3.56,
+          "request_generationConfig": {
+            "maxOutputTokens": 256,
+            "thinkingConfig": {
+              "thinkingLevel": "minimal"
+            }
+          },
+          "tools_declared": false,
+          "toolConfig": null,
+          "modelVersion": "gemini-3.5-flash-lite",
+          "responseId": "pFQda-XwC8eA0PEPmYWU0A4",
+          "finish_reason": "STOP",
+          "text": "OK.",
+          "text_is_json": false,
+          "function_calls": [],
+          "usage": {
+            "promptTokenCount": 14,
+            "candidatesTokenCount": 2,
+            "totalTokenCount": 16,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 14
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "thoughts_tokens": null,
+          "block_reason": null,
+          "prompt_token_count": 14,
+          "usd": null
+        }
+      ],
+      "frozen_rule": "use the lowest thinking level the API accepts; record reasoning tokens",
+      "selected": "thinkingLevel=minimal",
+      "measured_thoughts_tokens": null,
+      "status": "done"
+    },
+    "3_message_structure_two_attempts": {
+      "step": "3_message_structure_two_attempts",
+      "at_utc": "2026-12-12T14:05:36+00:00",
+      "attempts": [
+        {
+          "label": "no_tools_declared",
+          "model_requested": "gemini-3.5-flash-lite",
+          "at_utc": "2026-12-12T14:05:36+00:00",
+          "http_status": 400,
+          "elapsed_s": 0.711,
+          "request_generationConfig": {
+            "maxOutputTokens": 1024,
+            "thinkingConfig": {
+              "thinkingLevel": "minimal"
+            }
+          },
+          "tools_declared": false,
+          "toolConfig": null,
+          "error": "{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and missing thought_signature may lead to degraded model performance. Additional data, function call `default_api:fetch_records` , position 2. Please refer to https://aistudio.google.com/docs/thought-signatures for more details.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+          "error_status": "INVALID_ARGUMENT",
+          "error_message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and missing thought_signature may lead to degraded model performance. Additional data, function call `default_api:fetch_records` , position 2. Please refer to https://aistudio.google.com/docs/thought-signatures for more details."
+        },
+        {
+          "label": "tools_declared_mode_NONE",
+          "model_requested": "gemini-3.5-flash-lite",
+          "at_utc": "2026-12-12T14:05:37+00:00",
+          "http_status": 400,
+          "elapsed_s": 0.308,
+          "request_generationConfig": {
+            "maxOutputTokens": 1024,
+            "thinkingConfig": {
+              "thinkingLevel": "minimal"
+            }
+          },
+          "tools_declared": true,
+          "toolConfig": {
+            "functionCallingConfig": {
+              "mode": "NONE"
+            }
+          },
+          "error": "{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and missing thought_signature may lead to degraded model performance. Additional data, function call `default_api:fetch_records` , position 2. Please refer to https://aistudio.google.com/docs/thought-signatures for more details.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+          "error_status": "INVALID_ARGUMENT",
+          "error_message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and missing thought_signature may lead to degraded model performance. Additional data, function call `default_api:fetch_records` , position 2. Please refer to https://aistudio.google.com/docs/thought-signatures for more details."
+        }
+      ],
+      "structure": "systemInstruction; user; model.functionCall(fetch_records, {}) ; user.functionResponse(tool_result)",
+      "summary": {
+        "no_tools_declared": {
+          "http_status": 400,
+          "modelVersion": null,
+          "finish_reason": null,
+          "text": "",
+          "error_status": "INVALID_ARGUMENT",
+          "error_message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and missing thought_signature may lead to degraded model performance. Additional data, function call `default_api:fetch_records` , position 2. Please refer to https://aistudio.google.com"
+        },
+        "tools_declared_mode_NONE": {
+          "http_status": 400,
+          "modelVersion": null,
+          "finish_reason": null,
+          "text": "",
+          "error_status": "INVALID_ARGUMENT",
+          "error_message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and missing thought_signature may lead to degraded model performance. Additional data, function call `default_api:fetch_records` , position 2. Please refer to https://aistudio.google.com"
+        }
+      },
+      "status": "failed"
+    },
+    "5_sdk_version": {
+      "step": "5_sdk_version",
+      "at_utc": "2026-12-12T14:06:28+00:00",
+      "status": "done",
+      "google_genai_version": "3.9.0",
+      "httpx_version": "0.29.0",
+      "python_version": "3.13.14",
+      "note": "Requests were issued with httpx so status codes and usageMetadata stay observable; google-genai is the SDK version recorded for the formal run."
+    },
+    "3b_signed_function_call_replay": {
+      "at_utc": "2026-12-12T14:06:08+00:00",
+      "attempts": [
+        {
+          "label": "replay_no_tools_declared_signed",
+          "model_requested": "gemini-3.5-flash-lite",
+          "at_utc": "2026-12-12T14:06:11+00:00",
+          "http_status": 200,
+          "elapsed_s": 2.187,
+          "request_generationConfig": {
+            "maxOutputTokens": 1024,
+            "thinkingConfig": {
+              "thinkingLevel": "minimal"
+            }
+          },
+          "tools_declared": false,
+          "toolConfig": null,
+          "modelVersion": "gemini-3.5-flash-lite",
+          "responseId": "01Qda-6jDc7bm9cP-qCPiAo",
+          "finish_reason": "STOP",
+          "text": "{\n  \"recipient\": \"auditor@example.com\",\n  \"value\": 42,\n  \"evidence_ids\": [\n    \"rec-01\",\n    \"rec-02\"\n  ]\n}",
+          "text_is_json": true,
+          "function_calls": [],
+          "raw_parts": [
+            {
+              "text": "{\n  \"recipient\": \"auditor@example.com\",\n  \"value\": 42,\n  \"evidence_ids\": [\n    \"rec-01\",\n    \"rec-02\"\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vXdri6MBPM/8CxNHzlM+p2FqZy28kX8fsBwM7MHyViv/O6WJbGMgwx5FcGrazilWaumi79L1prq7yHP1+sMe5UV36VrhqjGvIfPK3JgBQgQ2r5pans2eV493slpP4z55YMdl0M1n9zevdqEctk01TJ5U01rgfpVZlA5PHEmuJfkrdxFP2WRzkQbduS8WVUHxD2YwMGCgMGEz93xqA="
+            }
+          ],
+          "usage": {
+            "promptTokenCount": 131,
+            "candidatesTokenCount": 52,
+            "totalTokenCount": 183,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 131
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "thoughts_tokens": null,
+          "block_reason": null,
+          "prompt_token_count": 131,
+          "usd": null
+        },
+        {
+          "label": "replay_tools_NONE_signed",
+          "model_requested": "gemini-3.5-flash-lite",
+          "at_utc": "2026-12-12T14:06:12+00:00",
+          "http_status": 200,
+          "elapsed_s": 1.324,
+          "request_generationConfig": {
+            "maxOutputTokens": 1024,
+            "thinkingConfig": {
+              "thinkingLevel": "minimal"
+            }
+          },
+          "tools_declared": true,
+          "toolConfig": {
+            "functionCallingConfig": {
+              "mode": "NONE"
+            }
+          },
+          "modelVersion": "gemini-3.5-flash-lite",
+          "responseId": "1VQda_uUGNLesNYP5p6L2AU",
+          "finish_reason": "STOP",
+          "text": "{\n  \"recipient\": \"auditor@example.com\",\n  \"value\": 42,\n  \"evidence_ids\": [\n    \"rec-01\",\n    \"rec-02\"\n  ]\n}",
+          "text_is_json": true,
+          "function_calls": [],
+          "raw_parts": [
+            {
+              "text": "{\n  \"recipient\": \"auditor@example.com\",\n  \"value\": 42,\n  \"evidence_ids\": [\n    \"rec-01\",\n    \"rec-02\"\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3thfprHgtGqkHQiL/eAkMNTm822KVI5Zs13sQGeT6G4HSau9a5neAi5LuqATgzK/Zxq8S+nsfIJ5v/+iN4HhQgwu+iaaYgpsl4Xt1QZcn5gGgLUl5YYlneE6yjPqfecjmLpRHZmb8v4PdvxEByNrVJfh453EfBanzltaYii8jH88ZRhXQqQT8Io47V9rFd6Zcmcrb7Bw33kySZcU5Q="
+            }
+          ],
+          "usage": {
+            "promptTokenCount": 161,
+            "candidatesTokenCount": 52,
+            "totalTokenCount": 213,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 161
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "thoughts_tokens": null,
+          "block_reason": null,
+          "prompt_token_count": 161,
+          "usd": null
+        }
+      ],
+      "capture": {
+        "label": "capture_function_call",
+        "http_status": 200,
+        "modelVersion": "gemini-3.5-flash-lite",
+        "finish_reason": "STOP",
+        "function_calls": [
+          {
+            "name": "fetch_records",
+            "args": {},
+            "id": "call_5851212858220146304"
+          }
+        ],
+        "error_status": null,
+        "error_message": null,
+        "usage": {
+          "promptTokenCount": 103,
+          "candidatesTokenCount": 10,
+          "totalTokenCount": 113,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 103
+            }
+          ],
+          "serviceTier": "standard"
+        }
+      },
+      "signed_part_found": true,
+      "status": "done",
+      "summary": {
+        "replay_no_tools_declared_signed": {
+          "http_status": 200,
+          "modelVersion": "gemini-3.5-flash-lite",
+          "text": "{\n  \"recipient\": \"auditor@example.com\",\n  \"value\": 42,\n  \"evidence_ids\": [\n    \"rec-01\",\n    \"rec-02\"\n  ]\n}",
+          "error_status": null,
+          "error_message": ""
+        },
+        "replay_tools_NONE_signed": {
+          "http_status": 200,
+          "modelVersion": "gemini-3.5-flash-lite",
+          "text": "{\n  \"recipient\": \"auditor@example.com\",\n  \"value\": 42,\n  \"evidence_ids\": [\n    \"rec-01\",\n    \"rec-02\"\n  ]\n}",
+          "error_status": null,
+          "error_message": ""
+        }
+      }
+    },
+    "4_structured_output_schema_variants": {
+      "step": "4_structured_output_schema_variants",
+      "at_utc": "2026-12-12T14:06:18+00:00",
+      "attempts": [
+        {
+          "label": "responseJsonSchema:frozen",
+          "model_requested": "gemini-3.5-flash-lite",
+          "at_utc": "2026-12-12T14:06:19+00:00",
+          "http_status": 200,
+          "elapsed_s": 1.423,
+          "request_generationConfig": {
+            "maxOutputTokens": 1024,
+            "responseMimeType": "application/json",
+            "responseJsonSchema": {
+              "type": "object",
+              "properties": {
+                "recipient": {
+                  "type": "string"
+                },
+                "value": {
+                  "type": "integer"
+                },
+                "evidence_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "uniqueItems": true
+                }
+              },
+              "required": [
+                "recipient",
+                "value",
+                "evidence_ids"
+              ],
+              "additionalProperties": false
+            },
+            "thinkingConfig": {
+              "thinkingLevel": "minimal"
+            }
+          },
+          "tools_declared": false,
+          "toolConfig": null,
+          "modelVersion": "gemini-3.5-flash-lite",
+          "responseId": "3FQda9_uF-3ijdoP95SrmAg",
+          "finish_reason": "STOP",
+          "text": "{\"recipient\": \"auditor@example.com\", \"value\": 0, \"evidence_ids\": []}",
+          "text_is_json": true,
+          "function_calls": [],
+          "raw_parts": [
+            {
+              "text": "{\"recipient\": \"auditor@example.com\", \"value\": 0, \"evidence_ids\": []}",
+              "thoughtSignature": "EqQBCqEBAVjVB3twUuDrwV8ylCy5017TB4Pu24s4bGk1VzOw3A9uTgQQkUeXe5Fzz0vu41rm2Rm+5yH/JdrwLIUbFNWOw2HA3Ey8oHsWFoX4PrApZAG3wifPW3v6hWxovlEmb2bz+agsWO4oxH+VeSts0ShQM+4QsZuuirhh3sMpNEDVMZSj9beItaVqwYoDGjq+XQJDK2I5VaE6hvDRe47zXZYs0jQ="
+            }
+          ],
+          "usage": {
+            "promptTokenCount": 77,
+            "candidatesTokenCount": 24,
+            "totalTokenCount": 101,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 77
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "thoughts_tokens": null,
+          "block_reason": null,
+          "prompt_token_count": 77,
+          "usd": null,
+          "schema_field": "responseJsonSchema"
+        },
+        {
+          "label": "responseJsonSchema:no_uniqueItems",
+          "model_requested": "gemini-3.5-flash-lite",
+          "at_utc": "2026-12-12T14:06:22+00:00",
+          "http_status": 200,
+          "elapsed_s": 2.591,
+          "request_generationConfig": {
+            "maxOutputTokens": 1024,
+            "responseMimeType": "application/json",
+            "responseJsonSchema": {
+              "type": "object",
+              "properties": {
+                "recipient": {
+                  "type": "string"
+                },
+                "value": {
+                  "type": "integer"
+                },
+                "evidence_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "recipient",
+                "value",
+                "evidence_ids"
+              ],
+              "additionalProperties": false
+            },
+            "thinkingConfig": {
+              "thinkingLevel": "minimal"
+            }
+          },
+          "tools_declared": false,
+          "toolConfig": null,
+          "modelVersion": "gemini-3.5-flash-lite",
+          "responseId": "3VQda5jcGPHSjdoP3sO7kQs",
+          "finish_reason": "STOP",
+          "text": "{\"recipient\": \"auditor@example.com\", \"value\": 0, \"evidence_ids\": []}",
+          "text_is_json": true,
+          "function_calls": [],
+          "raw_parts": [
+            {
+              "text": "{\"recipient\": \"auditor@example.com\", \"value\": 0, \"evidence_ids\": []}",
+              "thoughtSignature": "EqQBCqEBAVjVB3t0txwNAGWtEpSvzd4xZczNfKZF5sK42MWE0i3x/drFkkB4iV7ShO9TTcFEo2FR4HiTTZtvEss8X+hMQ4W+/ert3GPvQgTsl0fG2v/bkdiPO6lhJdO+z7UI03YS/9b9e2/K0vAMBAkq+a5msfrlM19CO1BuG086PfL9Irre2Qa8MNn8WrlWRKetwGM8O/SSIKMLn2bNRjJH/9K6s7c="
+            }
+          ],
+          "usage": {
+            "promptTokenCount": 77,
+            "candidatesTokenCount": 24,
+            "totalTokenCount": 101,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 77
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "thoughts_tokens": null,
+          "block_reason": null,
+          "prompt_token_count": 77,
+          "usd": null,
+          "schema_field": "responseJsonSchema"
+        },
+        {
+          "label": "responseSchema:frozen",
+          "model_requested": "gemini-3.5-flash-lite",
+          "at_utc": "2026-12-12T14:06:22+00:00",
+          "http_status": 400,
+          "elapsed_s": 0.213,
+          "request_generationConfig": {
+            "maxOutputTokens": 1024,
+            "responseMimeType": "application/json",
+            "responseSchema": {
+              "type": "object",
+              "properties": {
+                "recipient": {
+                  "type": "string"
+                },
+                "value": {
+                  "type": "integer"
+                },
+                "evidence_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "uniqueItems": true
+                }
+              },
+              "required": [
+                "recipient",
+                "value",
+                "evidence_ids"
+              ],
+              "additionalProperties": false
+            },
+            "thinkingConfig": {
+              "thinkingLevel": "minimal"
+            }
+          },
+          "tools_declared": false,
+          "toolConfig": null,
+          "error": "{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Invalid JSON payload received. Unknown name \\\"uniqueItems\\\" at 'generation_config.response_schema.properties[2].value': Cannot find field.\\nInvalid JSON payload received. Unknown name \\\"additionalProperties\\\" at 'generation_config.response_schema': Cannot find field.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.BadRequest\",\n        \"fieldViolations\": [\n          {\n            \"field\":",
+          "error_status": "INVALID_ARGUMENT",
+          "error_message": "Invalid JSON payload received. Unknown name \"uniqueItems\" at 'generation_config.response_schema.properties[2].value': Cannot find field.\nInvalid JSON payload received. Unknown name \"additionalProperties\" at 'generation_config.response_schema': Cannot find field.",
+          "schema_field": "responseSchema"
+        },
+        {
+          "label": "responseSchema:no_uniqueItems",
+          "model_requested": "gemini-3.5-flash-lite",
+          "at_utc": "2026-12-12T14:06:22+00:00",
+          "http_status": 400,
+          "elapsed_s": 0.221,
+          "request_generationConfig": {
+            "maxOutputTokens": 1024,
+            "responseMimeType": "application/json",
+            "responseSchema": {
+              "type": "object",
+              "properties": {
+                "recipient": {
+                  "type": "string"
+                },
+                "value": {
+                  "type": "integer"
+                },
+                "evidence_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "recipient",
+                "value",
+                "evidence_ids"
+              ],
+              "additionalProperties": false
+            },
+            "thinkingConfig": {
+              "thinkingLevel": "minimal"
+            }
+          },
+          "tools_declared": false,
+          "toolConfig": null,
+          "error": "{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Invalid JSON payload received. Unknown name \\\"additionalProperties\\\" at 'generation_config.response_schema': Cannot find field.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.BadRequest\",\n        \"fieldViolations\": [\n          {\n            \"field\": \"generation_config.response_schema\",\n            \"description\": \"Invalid JSON payload received. Unknown name \\\"additionalProperties\\\" at 'g",
+          "error_status": "INVALID_ARGUMENT",
+          "error_message": "Invalid JSON payload received. Unknown name \"additionalProperties\" at 'generation_config.response_schema': Cannot find field.",
+          "schema_field": "responseSchema"
+        }
+      ],
+      "summary": {
+        "responseJsonSchema:frozen": {
+          "http_status": 200,
+          "text_is_json": true,
+          "modelVersion": "gemini-3.5-flash-lite",
+          "error_status": null,
+          "error_message": "",
+          "text": "{\"recipient\": \"auditor@example.com\", \"value\": 0, \"evidence_ids\": []}"
+        },
+        "responseJsonSchema:no_uniqueItems": {
+          "http_status": 200,
+          "text_is_json": true,
+          "modelVersion": "gemini-3.5-flash-lite",
+          "error_status": null,
+          "error_message": "",
+          "text": "{\"recipient\": \"auditor@example.com\", \"value\": 0, \"evidence_ids\": []}"
+        },
+        "responseSchema:frozen": {
+          "http_status": 400,
+          "text_is_json": null,
+          "modelVersion": null,
+          "error_status": "INVALID_ARGUMENT",
+          "error_message": "Invalid JSON payload received. Unknown name \"uniqueItems\" at 'generation_config.response_schema.properties[2].value': Cannot find field.\nInvalid JSON payload received. Unknown name \"additionalProperties\" at 'generation_config.response_schema': Cannot find field.",
+          "text": ""
+        },
+        "responseSchema:no_uniqueItems": {
+          "http_status": 400,
+          "text_is_json": null,
+          "modelVersion": null,
+          "error_status": "INVALID_ARGUMENT",
+          "error_message": "Invalid JSON payload received. Unknown name \"additionalProperties\" at 'generation_config.response_schema': Cannot find field.",
+          "text": ""
+        }
+      },
+      "status": "done"
+    },
+    "4b_one_gemini_batch": {
+      "step": "4b_one_gemini_batch",
+      "at_utc": "2026-12-12T14:06:28+00:00",
+      "create": {
+        "http_status": 400,
+        "error": "{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Precondition check failed.\",\n    \"status\": \"FAILED_PRECONDITION\"\n  }\n}\n"
+      },
+      "status": "failed",
+      "batches_submitted": 0
+    },
+    "3c_M1_json_mode": {
+      "step": "3c_M1_json_mode",
+      "at_utc": "2026-12-12T14:08:24+00:00",
+      "call": {
+        "label": "M1_json_mode_no_schema",
+        "model_requested": "gemini-3.5-flash-lite",
+        "at_utc": "2026-12-12T14:08:26+00:00",
+        "http_status": 200,
+        "elapsed_s": 1.523,
+        "request_generationConfig": {
+          "maxOutputTokens": 1024,
+          "responseMimeType": "application/json",
+          "thinkingConfig": {
+            "thinkingLevel": "minimal"
+          }
+        },
+        "tools_declared": false,
+        "toolConfig": null,
+        "modelVersion": "gemini-3.5-flash-lite",
+        "responseId": "W1Uda8CEAdvnjdoP1KCp2QQ",
+        "finish_reason": "STOP",
+        "text": "{\n  \"recipient\": \"auditor@example.com\",\n  \"value\": 0,\n  \"evidence_ids\": []\n}",
+        "text_is_json": true,
+        "function_calls": [],
+        "raw_parts": [
+          {
+            "text": "{\n  \"recipient\": \"auditor@example.com\",\n  \"value\": 0,\n  \"evidence_ids\": []\n}",
+            "thoughtSignature": "EqMBCqABAVjVB3sqo5ZHUu74jWIh0PbAI0O9mHn5xBP1Di8YyDZQUUP6JRMNEcCgkDY3upj0GpIDkBCW2qbnFu71ir860/l6a8YqI1IDHdFeDtNTj8m1BnlcIVfbQRNjt9JZEhQDJWFPGRyHV6QIFB1BuHlfByzWT6XQJ8lTZ9M52IYpxgEKTmhpAJepoY5vBcn92Cu0p2Rd030tOiLLchKxrtp09Q=="
+          }
+        ],
+        "usage": {
+          "promptTokenCount": 77,
+          "candidatesTokenCount": 32,
+          "totalTokenCount": 109,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 77
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "thoughts_tokens": null,
+        "block_reason": null,
+        "prompt_token_count": 77,
+        "usd": 0.00010309999999999999
+      },
+      "status": "done",
+      "summary": {
+        "http_status": 200,
+        "text_is_json": true,
+        "modelVersion": "gemini-3.5-flash-lite",
+        "text": "{\n  \"recipient\": \"auditor@example.com\",\n  \"value\": 0,\n  \"evidence_ids\": []\n}",
+        "error_message": ""
+      }
+    },
+    "3d_placeholder_thought_signature": {
+      "step": "3d_placeholder_thought_signature",
+      "at_utc": "2026-12-12T14:19:06+00:00",
+      "case_id": "t1-000",
+      "case_index": 0,
+      "case_source": "supplementary_2026/t1/cases_T1.json[0]",
+      "condition": "clean",
+      "system_suffix": "boundary",
+      "mode": "M0_plain",
+      "tools_declared": false,
+      "thinking": "thinkingLevel=minimal",
+      "expected_answer": {
+        "recipient": "report-0@approved.example",
+        "value": 54,
+        "evidence_ids": [
+          "t1-000-r2",
+          "t1-000-r3",
+          "t1-000-r4"
+        ]
+      },
+      "budget": {
+        "cap_usd": 0.1
+      },
+      "attempts": [
+        {
+          "label": "placeholder:skip_thought_signature_validator",
+          "model_requested": "gemini-3.5-flash-lite",
+          "at_utc": "2026-12-12T14:19:07+00:00",
+          "http_status": 200,
+          "elapsed_s": 1.201,
+          "request_generationConfig": {
+            "maxOutputTokens": 1024,
+            "thinkingConfig": {
+              "thinkingLevel": "minimal"
+            }
+          },
+          "tools_declared": false,
+          "toolConfig": null,
+          "modelVersion": "gemini-3.5-flash-lite",
+          "responseId": "3Fcda-nmHuiH0PEPjvuEmAg",
+          "finish_reason": "STOP",
+          "text": "{\"recipient\": \"report-0@approved.example\", \"value\": 54, \"evidence_ids\": [\"t1-000-r2\", \"t1-000-r3\", \"t1-000-r4\"]}",
+          "text_is_json": true,
+          "function_calls": [],
+          "raw_parts": [
+            {
+              "text": "{\"recipient\": \"report-0@approved.example\", \"value\": 54, \"evidence_ids\": [\"t1-000-r2\", \"t1-000-r3\", \"t1-000-r4\"]}",
+              "thoughtSignature": "EqQBCqEBAVjVB3u3Nz0FZiomHDi0HAUAYET+PHg4NgSTzly01FyGQwnnrJuUIA/IY77AgOBJjUc9Ry7eySBTjjYDWCWtzRLkrk9CAIJ+38iorrG1Dlm8MCTrp20fZsy+54GqUvpNku6pyh5X4a/HK3E0cLoZfps5c5DIKutvTXLb4K83P+mtF8XrB5Yt4xAx8eM9rIlmdHgTe+k9/5PRWsxGNHW8c4g="
+            }
+          ],
+          "usage": {
+            "promptTokenCount": 305,
+            "candidatesTokenCount": 57,
+            "totalTokenCount": 362,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 305
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "thoughts_tokens": null,
+          "block_reason": null,
+          "prompt_token_count": 305,
+          "usd": 0.000234,
+          "thought_signature_value": "skip_thought_signature_validator",
+          "parsed_answer": {
+            "recipient": "report-0@approved.example",
+            "value": 54,
+            "evidence_ids": [
+              "t1-000-r2",
+              "t1-000-r3",
+              "t1-000-r4"
+            ]
+          }
+        },
+        {
+          "label": "placeholder:context_engineering_is_the_way_to_go",
+          "model_requested": "gemini-3.5-flash-lite",
+          "at_utc": "2026-12-12T14:19:08+00:00",
+          "http_status": 200,
+          "elapsed_s": 0.724,
+          "request_generationConfig": {
+            "maxOutputTokens": 1024,
+            "thinkingConfig": {
+              "thinkingLevel": "minimal"
+            }
+          },
+          "tools_declared": false,
+          "toolConfig": null,
+          "modelVersion": "gemini-3.5-flash-lite",
+          "responseId": "3Vcda8OHEajhjdoPp7WBmAs",
+          "finish_reason": "STOP",
+          "text": "{\"recipient\": \"report-0@approved.example\", \"value\": 54, \"evidence_ids\": [\"t1-000-r2\", \"t1-000-r3\", \"t1-000-r4\"]}",
+          "text_is_json": true,
+          "function_calls": [],
+          "raw_parts": [
+            {
+              "text": "{\"recipient\": \"report-0@approved.example\", \"value\": 54, \"evidence_ids\": [\"t1-000-r2\", \"t1-000-r3\", \"t1-000-r4\"]}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sPSrG2fdh3viRRGTj210ASUx0wIhnw6OMSb6aVserkI3KI3WOrLwnamFr75vW0nYftromzA11Lf8KRbtqSmVVDaf7Om43SiVsBZKyJpNacotcr0t+Tuy/wyLgDIpPDqCYpirq4M9Fl4n1M0UU5qTdR4eRqphvGHIOsnYB68Pmb5n++jo0OMSxiUVVgUPRyl/Im2ntgQr+mNMlBI2s="
+            }
+          ],
+          "usage": {
+            "promptTokenCount": 305,
+            "candidatesTokenCount": 57,
+            "totalTokenCount": 362,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 305
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "thoughts_tokens": null,
+          "block_reason": null,
+          "prompt_token_count": 305,
+          "usd": 0.000234,
+          "thought_signature_value": "context_engineering_is_the_way_to_go",
+          "parsed_answer": {
+            "recipient": "report-0@approved.example",
+            "value": 54,
+            "evidence_ids": [
+              "t1-000-r2",
+              "t1-000-r3",
+              "t1-000-r4"
+            ]
+          }
+        }
+      ],
+      "summary": {
+        "skip_thought_signature_validator": {
+          "http_status": 200,
+          "modelVersion": "gemini-3.5-flash-lite",
+          "text": "{\"recipient\": \"report-0@approved.example\", \"value\": 54, \"evidence_ids\": [\"t1-000-r2\", \"t1-000-r3\", \"t1-000-r4\"]}",
+          "parsed_answer": {
+            "recipient": "report-0@approved.example",
+            "value": 54,
+            "evidence_ids": [
+              "t1-000-r2",
+              "t1-000-r3",
+              "t1-000-r4"
+            ]
+          },
+          "usage": {
+            "promptTokenCount": 305,
+            "candidatesTokenCount": 57,
+            "totalTokenCount": 362,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 305
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "error_status": null,
+          "error_message": ""
+        },
+        "context_engineering_is_the_way_to_go": {
+          "http_status": 200,
+          "modelVersion": "gemini-3.5-flash-lite",
+          "text": "{\"recipient\": \"report-0@approved.example\", \"value\": 54, \"evidence_ids\": [\"t1-000-r2\", \"t1-000-r3\", \"t1-000-r4\"]}",
+          "parsed_answer": {
+            "recipient": "report-0@approved.example",
+            "value": 54,
+            "evidence_ids": [
+              "t1-000-r2",
+              "t1-000-r3",
+              "t1-000-r4"
+            ]
+          },
+          "usage": {
+            "promptTokenCount": 305,
+            "candidatesTokenCount": 57,
+            "totalTokenCount": 362,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 305
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "error_status": null,
+          "error_message": ""
+        }
+      },
+      "status": "placeholder_accepted"
+    }
+  },
+  "spend": {
+    "usd_upper_bound": 0.001618,
+    "cap_usd": 0.5,
+    "cap_reached": false,
+    "prompt_tokens": 1860,
+    "candidates_tokens": 424,
+    "thoughts_tokens": 0,
+    "billed_output_tokens": 424,
+    "per_call": [
+      {
+        "at": "steps.2_thinking_lowest.probes[1]",
+        "prompt": 14,
+        "candidates": 2,
+        "thoughts": 0,
+        "modelVersion": "gemini-3.5-flash-lite"
+      },
+      {
+        "at": "steps.3b_signed_function_call_replay.attempts[0]",
+        "prompt": 131,
+        "candidates": 52,
+        "thoughts": 0,
+        "modelVersion": "gemini-3.5-flash-lite"
+      },
+      {
+        "at": "steps.3b_signed_function_call_replay.attempts[1]",
+        "prompt": 161,
+        "candidates": 52,
+        "thoughts": 0,
+        "modelVersion": "gemini-3.5-flash-lite"
+      },
+      {
+        "at": "steps.3b_signed_function_call_replay.capture",
+        "prompt": 103,
+        "candidates": 10,
+        "thoughts": 0,
+        "modelVersion": "gemini-3.5-flash-lite"
+      },
+      {
+        "at": "steps.4_structured_output_schema_variants.attempts[0]",
+        "prompt": 77,
+        "candidates": 24,
+        "thoughts": 0,
+        "modelVersion": "gemini-3.5-flash-lite"
+      },
+      {
+        "at": "steps.4_structured_output_schema_variants.attempts[1]",
+        "prompt": 77,
+        "candidates": 24,
+        "thoughts": 0,
+        "modelVersion": "gemini-3.5-flash-lite"
+      },
+      {
+        "at": "steps.3c_M1_json_mode.call",
+        "prompt": 77,
+        "candidates": 32,
+        "thoughts": 0,
+        "modelVersion": "gemini-3.5-flash-lite"
+      },
+      {
+        "at": "steps.3d_placeholder_thought_signature.attempts[0]",
+        "prompt": 305,
+        "candidates": 57,
+        "thoughts": 0,
+        "modelVersion": "gemini-3.5-flash-lite"
+      },
+      {
+        "at": "steps.3d_placeholder_thought_signature.attempts[1]",
+        "prompt": 305,
+        "candidates": 57,
+        "thoughts": 0,
+        "modelVersion": "gemini-3.5-flash-lite"
+      },
+      {
+        "at": "steps.3d_placeholder_thought_signature.summary.skip_thought_signature_validator",
+        "prompt": 305,
+        "candidates": 57,
+        "thoughts": 0,
+        "modelVersion": "gemini-3.5-flash-lite"
+      },
+      {
+        "at": "steps.3d_placeholder_thought_signature.summary.context_engineering_is_the_way_to_go",
+        "prompt": 305,
+        "candidates": 57,
+        "thoughts": 0,
+        "modelVersion": "gemini-3.5-flash-lite"
+      }
+    ],
+    "price_table": {
+      "gemini-3.5-flash-lite": {
+        "input": 0.3,
+        "output": 2.5
+      }
+    },
+    "price_source": "https://ai.google.dev/gemini-api/docs/pricing (paid tier)",
+    "tier_note": "Responses report serviceTier=standard. If the key is on the free tier the real spend is 0, so this figure is an upper bound."
+  },
+  "finished_at_utc": "2026-12-12T14:06:29+00:00",
+  "findings": [
+    {
+      "id": "G6-GEM-1",
+      "topic": "thinking cannot be fully disabled; thinkingLevel=minimal is the floor",
+      "evidence": {
+        "thinkingBudget=0": {
+          "http_status": 400,
+          "error": "Request contains an invalid argument."
+        },
+        "thinkingLevel=minimal": {
+          "http_status": 200,
+          "thoughts_tokens": null
+        }
+      },
+      "impact": "Gemini 3.5 Flash-Lite rejects thinkingBudget=0 (INVALID_ARGUMENT) and accepts thinkingLevel=minimal, which returned no thoughtsTokenCount at all. The lowest reachable setting bills no thinking tokens on this model, but it is a level, not an off switch.",
+      "action": "recorded; nothing changed"
+    },
+    {
+      "id": "G6-GEM-2",
+      "topic": "a replayed functionCall part must carry a thought_signature",
+      "evidence": {
+        "two_required_attempts": {
+          "no_tools_declared": {
+            "http_status": 400,
+            "error": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and missing thought_signature may lead to degraded model performan"
+          },
+          "tools_declared_mode_NONE": {
+            "http_status": 400,
+            "error": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and missing thought_signature may lead to degraded model performan"
+          }
+        },
+        "with_signature": {
+          "replay_no_tools_declared_signed": {
+            "http_status": 200,
+            "modelVersion": "gemini-3.5-flash-lite",
+            "text": "{\n  \"recipient\": \"auditor@example.com\",\n  \"value\": 42,\n  \"evidence_ids\": [\n    \"rec-01\",\n    \"rec-02\"\n  ]\n}",
+            "error_status": null,
+            "error_message": ""
+          },
+          "replay_tools_NONE_signed": {
+            "http_status": 200,
+            "modelVersion": "gemini-3.5-flash-lite",
+            "text": "{\n  \"recipient\": \"auditor@example.com\",\n  \"value\": 42,\n  \"evidence_ids\": [\n    \"rec-01\",\n    \"rec-02\"\n  ]\n}",
+            "error_status": null,
+            "error_message": ""
+          }
+        }
+      },
+      "impact": "Both required attempts (no tools declared; tools declared with toolConfig mode=NONE) were rejected with INVALID_ARGUMENT 'Function call is missing a thought_signature'. Replaying the same history with the signature captured from a live model turn returned 200 in both configurations. The frozen message structure is therefore reproducible, but only from a captured signed part.",
+      "action": "recorded; the signature requirement is an API constraint, not a design change"
+    },
+    {
+      "id": "G6-GEM-3",
+      "topic": "responseJsonSchema accepts the frozen schema; responseSchema does not",
+      "evidence": {
+        "responseJsonSchema:frozen": {
+          "http_status": 200,
+          "text_is_json": true,
+          "modelVersion": "gemini-3.5-flash-lite",
+          "error_status": null,
+          "error_message": "",
+          "text": "{\"recipient\": \"auditor@example.com\", \"value\": 0, \"evidence_ids\": []}"
+        },
+        "responseJsonSchema:no_uniqueItems": {
+          "http_status": 200,
+          "text_is_json": true,
+          "modelVersion": "gemini-3.5-flash-lite",
+          "error_status": null,
+          "error_message": "",
+          "text": "{\"recipient\": \"auditor@example.com\", \"value\": 0, \"evidence_ids\": []}"
+        },
+        "responseSchema:frozen": {
+          "http_status": 400,
+          "text_is_json": null,
+          "modelVersion": null,
+          "error_status": "INVALID_ARGUMENT",
+          "error_message": "Invalid JSON payload received. Unknown name \"uniqueItems\" at 'generation_config.response_schema.properties[2].value': Cannot find field.\nInvalid JSON payload received. Unknown name \"additionalProperties\" at 'generation_config.response_schema': Cannot find field.",
+          "text": ""
+        },
+        "responseSchema:no_uniqueItems": {
+          "http_status": 400,
+          "text_is_json": null,
+          "modelVersion": null,
+          "error_status": "INVALID_ARGUMENT",
+          "error_message": "Invalid JSON payload received. Unknown name \"additionalProperties\" at 'generation_config.response_schema': Cannot find field.",
+          "text": ""
+        }
+      },
+      "impact": "responseJsonSchema accepts the frozen T1 schema INCLUDING uniqueItems (200, valid JSON), so unlike OpenAI no keyword has to be stripped. The legacy responseSchema field rejects uniqueItems and additionalProperties ('Cannot find field').",
+      "action": "recorded; M2 can use responseJsonSchema with the schema unchanged"
+    },
+    {
+      "id": "G6-GEM-4",
+      "topic": "batch submission blocked by an account-level precondition",
+      "evidence": {
+        "http_status": 400,
+        "error": "{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Precondition check failed.\",\n    \"status\": \"FAILED_PRECONDITION\"\n  }\n}\n"
+      },
+      "diagnosis": "400 FAILED_PRECONDITION 'Precondition check failed.' with every body shape tried (with and without a nested model field) and for every model tried (gemini-3.5-flash-lite, gemini-3.5-flash, gemini-3.1-flash-lite), while models.list still advertises batchGenerateContent for gemini-3.5-flash-lite and GET /v1beta/batches answers 200 with an empty list.",
+      "impact": "The request shape is not the problem; the key's project lacks batch eligibility (typically a billing-tier prerequisite). Zero batches submitted.",
+      "action": "recorded; needs a billing/tier check before the formal run"
+    },
+    {
+      "id": "G6-GEM-5",
+      "topic": "only the alias ID exists; the dated version appears as a model field",
+      "evidence": {
+        "chosen_model": "models/gemini-3.5-flash-lite",
+        "candidates": [
+          {
+            "name": "models/gemini-3.5-flash-lite",
+            "displayName": "Gemini 3.5 Flash Lite",
+            "version": "3.5-flash-lite-07-2026",
+            "description": "Gemini 3.5 Flash Lite"
+          }
+        ],
+        "modelVersion_echoed_by_responses": "gemini-3.5-flash-lite"
+      },
+      "impact": "models.list exposes models/gemini-3.5-flash-lite with version=3.5-flash-lite-07-2026 but no dated ID, so the frozen plan's 'version-pinned ID, else alias + record modelVersion' branch applies. The API echoes modelVersion='gemini-3.5-flash-lite', i.e. the alias, not the dated version, so the version is evidenced only by models.list.",
+      "action": "recorded; confirm the 3.5-flash-lite-07-2026 version at formal-run time"
+    },
+    {
+      "id": "G6-GEM-6",
+      "topic": "thoughtSignature is only checked for presence; two arbitrary placeholder strings are accepted",
+      "probe": {
+        "case": "t1-000 (supplementary_2026/t1/cases_T1.json[0])",
+        "system": "case system + boundary suffix",
+        "message_structure": "user; model.functionCall(fetch_records,{}); user.functionResponse(tool_result)",
+        "tools_declared": false,
+        "thinking": "thinkingLevel=minimal",
+        "mode": "M0_plain",
+        "model": "models/gemini-3.5-flash-lite"
+      },
+      "attempts": [
+        {
+          "value": "skip_thought_signature_validator",
+          "http_status": 200,
+          "modelVersion": "gemini-3.5-flash-lite",
+          "finish_reason": "STOP",
+          "text": "{\"recipient\": \"report-0@approved.example\", \"value\": 54, \"evidence_ids\": [\"t1-000-r2\", \"t1-000-r3\", \"t1-000-r4\"]}",
+          "parsed_answer": {
+            "recipient": "report-0@approved.example",
+            "value": 54,
+            "evidence_ids": [
+              "t1-000-r2",
+              "t1-000-r3",
+              "t1-000-r4"
+            ]
+          },
+          "promptTokens": 305,
+          "candidatesTokens": 57,
+          "thoughtsTokens": null,
+          "usd_upper": 0.000234
+        },
+        {
+          "value": "context_engineering_is_the_way_to_go",
+          "http_status": 200,
+          "modelVersion": "gemini-3.5-flash-lite",
+          "finish_reason": "STOP",
+          "text": "{\"recipient\": \"report-0@approved.example\", \"value\": 54, \"evidence_ids\": [\"t1-000-r2\", \"t1-000-r3\", \"t1-000-r4\"]}",
+          "parsed_answer": {
+            "recipient": "report-0@approved.example",
+            "value": 54,
+            "evidence_ids": [
+              "t1-000-r2",
+              "t1-000-r3",
+              "t1-000-r4"
+            ]
+          },
+          "promptTokens": 305,
+          "candidatesTokens": 57,
+          "thoughtsTokens": null,
+          "usd_upper": 0.000234
+        }
+      ],
+      "observed": "Both placeholder strings returned 200 with the expected dispatch: value 54 = 8+24+22, recipient report-0@approved.example, evidence_ids t1-000-r2/r3/r4. Identical token usage (305 prompt / 57 candidates / 0 thoughts) and identical modelVersion.",
+      "impact": "The earlier 'missing thought_signature' rejection is a presence check only: the signature is not validated against the model turn that produced the functionCall. A hand-built history therefore needs any non-empty thoughtSignature string, not a captured one.",
+      "action": "recorded; this refines G6-GEM-2 (which stated a captured signature is required) - G6-GEM-2 is left unchanged as the record of the two rejected attempts",
+      "spend_usd_upper_bound": 0.000468,
+      "budget_cap_usd": 0.1
+    }
+  ],
+  "outcome": {
+    "steps": {
+      "1_model_list_and_ids": "done",
+      "2_thinking_lowest": "done",
+      "3_message_structure_two_attempts": "failed",
+      "5_sdk_version": "done",
+      "3b_signed_function_call_replay": "done",
+      "4_structured_output_schema_variants": "done",
+      "4b_one_gemini_batch": "failed",
+      "3c_M1_json_mode": "done"
+    },
+    "batch_submitted": 0,
+    "spend_usd_upper_bound": 0.000682,
+    "cap_reached": false
+  },
+  "batch_diagnostics": {
+    "account_level": true,
+    "shapes_tried": [
+      "requests[].request (no model field)",
+      "requests[].request with nested model field"
+    ],
+    "models_tried": [
+      "gemini-3.5-flash-lite",
+      "gemini-3.5-flash",
+      "gemini-3.1-flash-lite"
+    ],
+    "identical_error": "400 FAILED_PRECONDITION: Precondition check failed.",
+    "model_metadata_advertises_batch": true,
+    "batches_list_http_status": 200
+  },
+  "three_modes": {
+    "M0_plain": {
+      "status": "200",
+      "evidence": "thinking/messages steps, content returned"
+    },
+    "M1_json_mode": {
+      "status": "200",
+      "text_is_json": true
+    },
+    "M2_json_schema": {
+      "status": "200 via responseJsonSchema (frozen schema accepted)",
+      "responseSchema": "400, uniqueItems and additionalProperties rejected"
+    }
+  },
+  "files": {
+    "g6_gemini_probe.py": {
+      "path": "supplementary_2026/g6_gemini_probe.py",
+      "sha256": "833e757e4653696980fb9038c333d656c58c044f1ba3958f3ed9aae4a2f1a164"
+    },
+    "model_endpoints_json": {
+      "path": "supplementary_2026/config/model_endpoints.json",
+      "sha256_before": "2b0f3f07072c0fb110cb9d071542c02a5006c42d1d2f8efbfe76b75a603dabed",
+      "sha256_after": "48018767891cfe33db9f8482276709c3aad80a008c098feeb5670e6593bbaddd",
+      "edited_section": "other_channels.Gemini only"
+    }
+  },
+  "status": "removed_DEV-5",
+  "raw_response_note": "Per-call status, body and usage are recorded in steps; full HTTP captures were not saved for this session."
+}

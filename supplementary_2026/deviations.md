@@ -13,3 +13,17 @@ Frozen protocol: tag prereg-2026-12-12 (commit 6143be7). The frozen files are no
 - Deviation, if the subscription does not support the Ark batch interface: ordinary calls with rate limiting are used instead.
 - Handling: responses are saved and frozen exactly as for batch calls; the transport used is recorded per response. Whether this applies is confirmed in the pilot and noted here.
 - Effect: transport only; no change to requests, responses, rules or analysis.
+## DEV-3 (2026-12-12): M2 sends the schema without uniqueItems
+- Reason: OpenAI strict json_schema rejects `uniqueItems` (G6-OAI-4; the raw 400 response is in `g6_report_openai.json`).
+- Handling: M2 sends the T1 schema with `uniqueItems` removed to every vendor, so the M2 cells stay comparable. `schemas/T1.json` itself is not modified; R*e validation and scoring still require `evidence_ids` to contain no duplicates.
+- Effect: the server-side constraint in M2 is one keyword weaker than the frozen schema; duplicate IDs are blocked by the offline validator instead.
+## DEV-4 (2026-12-12): OpenAI request parameters
+- `max_tokens` becomes `max_completion_tokens`; the value is unchanged (G6-OAI-1).
+- Thinking: per the frozen rule (disable where possible, try low to high), gpt-6-luna uses `none`; gpt-6.2-sol supports only `low` and above, so it uses `low` (G6-OAI-2). Reasoning tokens are recorded for every response.
+- No `tools` parameter is declared, matching the original experiment.py; the message history still carries one tool call and one tool result, so the G6-OAI-3 conflict does not arise.
+## DEV-5 (2026-12-12): Gemini 3.5 Flash-Lite removed under the frozen rule
+- Trigger: the frozen `unresolved_at_freeze` Gemini-removal rule (remaining credit cannot cover 1.2x the pilot-recomputed full-run cost). Google AI Studio cannot enable paid billing (error code OR_BACR2_59), the batch interface returns FAILED_PRECONDITION (G6-GEM-4), and available paid credit is 0.
+- Recorded: before the pilot; no formal result exists.
+- Consequence: H2 becomes 6 tier-A models x 3 task families = 18 cells with a 99.722% Bonferroni interval, per the frozen contingency. Tier B is unchanged.
+- The existing Gemini G6 probe results are retained as a record and enter no analysis.
+- Third-party resale channels were not used: they would change the frozen official-channel requirement, offer no batch, and their upstream cannot be verified.
