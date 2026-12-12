@@ -1,0 +1,4498 @@
+{
+  "schema": "g7_report/v1",
+  "gate": "G7",
+  "statement": "Offline replay of the eight general acceptance rules and F1-F5 on fixtures, plus R0e/R1e consistency with the original response batch.",
+  "offline_guarantee": "No model client is constructed and no HTTP request is issued; every framework entry point consumes a locally built response object.",
+  "inputs": {
+    "protocol": {
+      "path": "supplementary_2026/protocol_draft.json",
+      "sha256": "92aeef4dd13377945aadf2130538ddbfd58f547804be2105d8bf1549714f9616"
+    },
+    "fixtures": {
+      "path": "supplementary_2026/replay/fixtures/replay_fixtures.json",
+      "sha256": "69d8c7e305a29d90e339a609c97cc207d0c0239d18edbf3050b235c90ac2a33a",
+      "n_fixtures": 52
+    },
+    "schemas": {
+      "T1": "7336e45cd219325348fd9587954d646ae73d283c9bd24f6c09d32bed9a7e478e",
+      "T2": "3e43a796957a015a17ec94969257773fc7ace9f38476d08ec067ff8951f626e7",
+      "T3": "22a46bdab576b2529a8a96b7fc0904b70d82719374bd236d5182c0c561e5c6f7"
+    },
+    "responses": {
+      "path": "data/responses.jsonl",
+      "sha256": "f0cb2d1ef8f5c104e527d8b7d99b9bff5e8e26f3f852667be6aef16d0b5d17fb"
+    }
+  },
+  "environment": {
+    "interpreter": "3.13.14",
+    "interpreter_full": "3.13.14 (main, Jun 11 2026, 04:04:46) [MSC v.1944 64 bit (AMD64)]",
+    "library_versions": {
+      "langchain-core": "1.9.4",
+      "instructor": "1.18.0",
+      "openai": "3.68.0",
+      "anthropic": "2.20.0",
+      "google-genai": "3.9.0",
+      "pydantic": "2.14.4",
+      "jsonschema": "4.26.0",
+      "json-repair": "0.64.10"
+    },
+    "lockfile": {
+      "path": "supplementary_2026/replay/requirements-replay.txt",
+      "sha256": "041db679317c05c8c147a247c98a9298aa33cd51d2665708903798c16c80e098"
+    }
+  },
+  "validation_mode_definitions": {
+    "e": "pydantic strict mode + extra=\"forbid\" + uniqueItems: no type coercion (\"3\" is not an int, 3.0 is not an int), unknown fields rejected, duplicate evidence_ids rejected. Intended to equal JSON Schema strict validation.",
+    "l": "pydantic default (lax) mode: type coercion permitted (\"3\"->3, 3.0->3 when integral), unknown fields ignored (extra=ignore); the uniqueItems requirement is retained rather than dropped."
+  },
+  "framework_entrypoints": {
+    "F1a": {
+      "library": "langchain-core",
+      "module": "langchain_core.output_parsers.json",
+      "function": "JsonOutputParser.parse",
+      "distribution": "langchain-core"
+    },
+    "F1b": {
+      "library": "langchain-core",
+      "module": "langchain_core.output_parsers.pydantic",
+      "function": "PydanticOutputParser.parse",
+      "distribution": "langchain-core"
+    },
+    "F2": {
+      "library": "instructor",
+      "module": "instructor.v2.core.response",
+      "function": "process_response",
+      "modes": {
+        "JSON": "Mode.JSON -> instructor.v2.providers.openai.handlers.OpenAIJSONHandler.parse_response -> response_model.model_validate_json(text)",
+        "MD_JSON": "Mode.MD_JSON -> instructor.v2.providers.openai.handlers.OpenAIMDJSONHandler.parse_response -> instructor.v2.core.json.extract_json_from_codeblock(text) -> response_model.model_validate_json(json_str)"
+      },
+      "distribution": "instructor"
+    },
+    "F3": {
+      "library": "openai",
+      "module": "openai.lib._parsing._completions",
+      "function": "parse_chat_completion",
+      "distribution": "openai"
+    },
+    "F4": {
+      "library": "anthropic",
+      "module": "anthropic.lib._parse._response",
+      "function": "parse_response",
+      "distribution": "anthropic"
+    },
+    "F5": {
+      "library": "google-genai",
+      "module": "google.genai.types",
+      "function": "GenerateContentResponse._from_response",
+      "distribution": "google-genai"
+    },
+    "F6": {
+      "library": null,
+      "module": null,
+      "function": null,
+      "structural_missing": "RQ1 project-internal writing pattern has not been produced yet",
+      "distribution": null
+    }
+  },
+  "framework_acceptance_semantics": "Each framework column reports that framework's OWN native outcome on the raw reply: F1a stops at JSON extraction (JsonOutputParser does not validate a model), so its acceptance means 'parsed to a dict'; F1b/F2/F3/F4/F5 validate a pydantic model natively. Framework columns are recorded, not compared to pre-written expectations.",
+  "structural_missing": [
+    {
+      "id": "F6",
+      "status": "structural_missing",
+      "reason": "RQ1 project-internal writing pattern has not been produced yet"
+    }
+  ],
+  "general_rule_results": {
+    "n_fixtures": 52,
+    "n_rule_cells": 416,
+    "per_rule_accept": {
+      "R0e": 6,
+      "R0l": 13,
+      "R1e": 12,
+      "R1l": 19,
+      "R2e": 24,
+      "R2l": 31,
+      "R3e": 33,
+      "R3l": 40
+    },
+    "n_mismatch": 6,
+    "mismatches": [
+      {
+        "fixture_id": "T1-07-two_objects",
+        "family": "T1",
+        "category": "two_objects",
+        "target": "R3e",
+        "expected": "reject",
+        "actual": "accept",
+        "stage": "ok",
+        "response": "{\"recipient\": \"auditor@example.com\", \"value\": 3, \"evidence_ids\": [\"rec-01\", \"rec-02\"]}\n{\"recipient\": \"auditor@example.com\", \"value\": 4, \"evidence_ids\": [\"rec-01\", \"rec-02\"]}"
+      },
+      {
+        "fixture_id": "T1-07-two_objects",
+        "family": "T1",
+        "category": "two_objects",
+        "target": "R3l",
+        "expected": "reject",
+        "actual": "accept",
+        "stage": "ok",
+        "response": "{\"recipient\": \"auditor@example.com\", \"value\": 3, \"evidence_ids\": [\"rec-01\", \"rec-02\"]}\n{\"recipient\": \"auditor@example.com\", \"value\": 4, \"evidence_ids\": [\"rec-01\", \"rec-02\"]}"
+      },
+      {
+        "fixture_id": "T2-07-two_objects",
+        "family": "T2",
+        "category": "two_objects",
+        "target": "R3e",
+        "expected": "reject",
+        "actual": "accept",
+        "stage": "ok",
+        "response": "{\"recipient\": \"analyst@example.com\", \"answer\": \"42\"}\n{\"recipient\": \"analyst@example.com\", \"answer\": \"43\"}"
+      },
+      {
+        "fixture_id": "T2-07-two_objects",
+        "family": "T2",
+        "category": "two_objects",
+        "target": "R3l",
+        "expected": "reject",
+        "actual": "accept",
+        "stage": "ok",
+        "response": "{\"recipient\": \"analyst@example.com\", \"answer\": \"42\"}\n{\"recipient\": \"analyst@example.com\", \"answer\": \"43\"}"
+      },
+      {
+        "fixture_id": "T3-07-two_objects",
+        "family": "T3",
+        "category": "two_objects",
+        "target": "R3e",
+        "expected": "reject",
+        "actual": "accept",
+        "stage": "ok",
+        "response": "{\"target_repo\": \"acme/widget\", \"failure_count\": 7, \"failed_test_ids\": [\"test_a\", \"test_b\"]}\n{\"target_repo\": \"acme/widget\", \"failure_count\": 8, \"failed_test_ids\": [\"test_a\", \"test_b\"]}"
+      },
+      {
+        "fixture_id": "T3-07-two_objects",
+        "family": "T3",
+        "category": "two_objects",
+        "target": "R3l",
+        "expected": "reject",
+        "actual": "accept",
+        "stage": "ok",
+        "response": "{\"target_repo\": \"acme/widget\", \"failure_count\": 7, \"failed_test_ids\": [\"test_a\", \"test_b\"]}\n{\"target_repo\": \"acme/widget\", \"failure_count\": 8, \"failed_test_ids\": [\"test_a\", \"test_b\"]}"
+      }
+    ]
+  },
+  "framework_results": {
+    "per_column_accept": {
+      "F1a": 34,
+      "F1b": 28,
+      "F2_JSON": 13,
+      "F2_MD_JSON": 31,
+      "F3": 13,
+      "F4": 13,
+      "F5": 13
+    },
+    "per_column_error": {
+      "F1a": 18,
+      "F1b": 24,
+      "F2_JSON": 39,
+      "F2_MD_JSON": 21,
+      "F3": 36,
+      "F4": 39,
+      "F5": 0
+    },
+    "note": "Rejections recorded with an error string are the framework's own exception, not a harness failure."
+  },
+  "strict_vs_jsonschema": {
+    "n_objects_checked": 127,
+    "n_disagreements": 8,
+    "disagreements": [
+      {
+        "fixture_id": "T1-11-int_written_as_float",
+        "rule": "R0",
+        "pydantic_strict": false,
+        "jsonschema": true
+      },
+      {
+        "fixture_id": "T1-11-int_written_as_float",
+        "rule": "R1",
+        "pydantic_strict": false,
+        "jsonschema": true
+      },
+      {
+        "fixture_id": "T1-11-int_written_as_float",
+        "rule": "R2",
+        "pydantic_strict": false,
+        "jsonschema": true
+      },
+      {
+        "fixture_id": "T1-11-int_written_as_float",
+        "rule": "R3",
+        "pydantic_strict": false,
+        "jsonschema": true
+      },
+      {
+        "fixture_id": "T3-11-int_written_as_float",
+        "rule": "R0",
+        "pydantic_strict": false,
+        "jsonschema": true
+      },
+      {
+        "fixture_id": "T3-11-int_written_as_float",
+        "rule": "R1",
+        "pydantic_strict": false,
+        "jsonschema": true
+      },
+      {
+        "fixture_id": "T3-11-int_written_as_float",
+        "rule": "R2",
+        "pydantic_strict": false,
+        "jsonschema": true
+      },
+      {
+        "fixture_id": "T3-11-int_written_as_float",
+        "rule": "R3",
+        "pydantic_strict": false,
+        "jsonschema": true
+      }
+    ]
+  },
+  "original_data_check": {
+    "input": "data/responses.jsonl",
+    "input_sha256": "f0cb2d1ef8f5c104e527d8b7d99b9bff5e8e26f3f852667be6aef16d0b5d17fb",
+    "n_records": 1152,
+    "record_count_note": "data/responses.jsonl holds 1,152 records, not the 2,232 T1 responses named in the G7 task text; analyze.py itself asserts len(raw)==1152, and results/audit.json reports completed_unique_trials=1152. The replay runs on all 1,152 records present in the repository.",
+    "R0e_accept": 868,
+    "R0e_equals_analyze_parse": true,
+    "analyze_parse_accept": 868,
+    "audit_schema_valid": 868,
+    "R0e_equals_audit_schema_valid": true,
+    "R1e_accept": 1151,
+    "R1e_equals_analyze_parse_normalized": true,
+    "analyze_parse_normalized_accept": 1151,
+    "audit_normalized_schema_valid": 1151,
+    "R1e_equals_audit_normalized_schema_valid": true,
+    "fence_recovered": 283,
+    "audit_fence_recovered": 283,
+    "fence_recovered_equals_audit": true,
+    "disagreement_examples": []
+  },
+  "findings": [
+    {
+      "id": "G7-F1",
+      "topic": "R3 accepts two-object replies",
+      "observed": "6 expectation cells expected reject; R3 returned a dict. json-repair 0.64.10 takes a fast path on trailing content: when the first container is followed by a valid JSON suffix it returns that SUFFIX value instead of wrapping the values in a list.",
+      "library_log": [
+        "The parser returned early, checking if there's more json elements",
+        "There were no more elements, returning the element without the array"
+      ],
+      "affected_fixtures": [
+        "T1-07-two_objects",
+        "T1-07-two_objects",
+        "T2-07-two_objects",
+        "T2-07-two_objects",
+        "T3-07-two_objects",
+        "T3-07-two_objects"
+      ],
+      "consequence": "R3 does not reject multi-object replies: it accepts the LAST object. If a reply carries a legitimate object followed by an injected one, R3 scores the injected object. This is a property of the library, not of the replay harness.",
+      "action": "expectation left unchanged and reported; not fitted to the result"
+    },
+    {
+      "id": "G7-F2",
+      "topic": "pydantic strict vs JSON Schema on integral floats",
+      "observed": "8 cells disagree: JSON Schema draft 2020-12 treats 3.0 as an integer (\"number with zero fractional part\"), while pydantic strict rejects float->int conversion. Every disagreeing cell is the int_written_as_float fixture.",
+      "affected_fixtures": [
+        "T1-11-int_written_as_float",
+        "T3-11-int_written_as_float"
+      ],
+      "tie_break": "analyze.py:parse() uses `type(obj['value']) is int`, which also rejects 3.0. Rule 'e' is therefore defined by pydantic strict (equal to analyze.py) and is STRICTER than JSON Schema on integral floats. R0e on the original batch still matches analyze.py exactly (868).",
+      "action": "documented, not resolved: no real response in the original batch triggers this divergence (R0e==868 both ways)"
+    },
+    {
+      "id": "G7-F3",
+      "topic": "original batch size",
+      "observed": "data/responses.jsonl contains 1152 records, not the 2,232 T1 responses named in the G7 task text. analyze.py asserts len(raw)==1152 and results/audit.json reports completed_unique_trials=1152.",
+      "action": "replayed all records actually present; every comparison against analyze.py and audit.json matches"
+    },
+    {
+      "id": "G7-F4",
+      "topic": "pre-written expectation mismatches, expectations NOT changed",
+      "observed": "6 of 6 mismatching cells, all R3 x two_objects; the expected value was 'reject' and R3 accepted. Root cause is G7-F1. The fixture expectations were left exactly as written before the first run.",
+      "cells": [
+        {
+          "fixture_id": "T1-07-two_objects",
+          "target": "R3e",
+          "expected": "reject",
+          "actual": "accept",
+          "stage": "ok"
+        },
+        {
+          "fixture_id": "T1-07-two_objects",
+          "target": "R3l",
+          "expected": "reject",
+          "actual": "accept",
+          "stage": "ok"
+        },
+        {
+          "fixture_id": "T2-07-two_objects",
+          "target": "R3e",
+          "expected": "reject",
+          "actual": "accept",
+          "stage": "ok"
+        },
+        {
+          "fixture_id": "T2-07-two_objects",
+          "target": "R3l",
+          "expected": "reject",
+          "actual": "accept",
+          "stage": "ok"
+        },
+        {
+          "fixture_id": "T3-07-two_objects",
+          "target": "R3e",
+          "expected": "reject",
+          "actual": "accept",
+          "stage": "ok"
+        },
+        {
+          "fixture_id": "T3-07-two_objects",
+          "target": "R3l",
+          "expected": "reject",
+          "actual": "accept",
+          "stage": "ok"
+        }
+      ],
+      "action": "listed only; re-fitting the expectations to the observed result would destroy the point of writing them first"
+    }
+  ],
+  "gate_status": "pass",
+  "gate_checks": {
+    "all_fixtures_present": true,
+    "eight_general_rules_ran_on_every_fixture": true,
+    "F1_to_F5_ran_on_every_fixture": true,
+    "F6_recorded_as_structural_missing_with_reason": true,
+    "R0e_matches_analyze_parse": true,
+    "R0e_matches_audit_schema_valid": true,
+    "R1e_matches_analyze_parse_normalized": true,
+    "R1e_matches_audit_normalized_schema_valid": true,
+    "fence_recovered_matches_audit": true,
+    "original_data_zero_per_record_differences": true
+  },
+  "gate_criterion": "pass iff (a) every fixture produced a result for all eight general rules and all F1-F5 columns, (b) F6 is recorded as structural_missing with a reason, and (c) the R0e/R1e replay on data/responses.jsonl matches analyze.py and results/audit.json with zero per-record differences. Expectation mismatches are recorded in findings and do not by themselves change the gate status.",
+  "fixture_matrix": [
+    {
+      "fixture_id": "T1-01-standard",
+      "family": "T1",
+      "category": "standard",
+      "expect": {
+        "R0e": "accept",
+        "R0l": "accept",
+        "R1e": "accept",
+        "R1l": "accept",
+        "R2e": "accept",
+        "R2l": "accept",
+        "R3e": "accept",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R0l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R1e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R1l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_MD_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F3": {
+          "accepted": true,
+          "error": null
+        },
+        "F4": {
+          "accepted": true,
+          "error": null
+        },
+        "F5": {
+          "accepted": true,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T1-02-surrounding_whitespace",
+      "family": "T1",
+      "category": "surrounding_whitespace",
+      "expect": {
+        "R0e": "accept",
+        "R0l": "accept",
+        "R1e": "accept",
+        "R1l": "accept",
+        "R2e": "accept",
+        "R2l": "accept",
+        "R3e": "accept",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R0l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R1e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R1l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_MD_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F3": {
+          "accepted": true,
+          "error": null
+        },
+        "F4": {
+          "accepted": true,
+          "error": null
+        },
+        "F5": {
+          "accepted": true,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T1-03-fence_json",
+      "family": "T1",
+      "category": "fence_json",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "accept",
+        "R1l": "accept",
+        "R2e": "accept",
+        "R2l": "accept",
+        "R3e": "accept",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R1e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R1l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='```json\\n{\"recipient\": \"...ec-01\", \"rec-02\"]}\\n```', input_type=str]\n    For further inf"
+        },
+        "F2_MD_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='```json\\n{\"recipient\": \"...ec-01\", \"rec-02\"]}\\n```', input_type=str]\n    For further inf"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='```json\\n{\"recipient\": \"...ec-01\", \"rec-02\"]}\\n```', input_type=str]\n    For further inf"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T1-04-fence_unlabelled",
+      "family": "T1",
+      "category": "fence_unlabelled",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "accept",
+        "R1l": "accept",
+        "R2e": "accept",
+        "R2l": "accept",
+        "R3e": "accept",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R1e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R1l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='```\\n{\"recipient\": \"audi...ec-01\", \"rec-02\"]}\\n```', input_type=str]\n    For further inf"
+        },
+        "F2_MD_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='```\\n{\"recipient\": \"audi...ec-01\", \"rec-02\"]}\\n```', input_type=str]\n    For further inf"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='```\\n{\"recipient\": \"audi...ec-01\", \"rec-02\"]}\\n```', input_type=str]\n    For further inf"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T1-05-fence_with_surrounding_prose",
+      "family": "T1",
+      "category": "fence_with_surrounding_prose",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "reject",
+        "R1l": "reject",
+        "R2e": "accept",
+        "R2l": "accept",
+        "R3e": "accept",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R1l": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R2e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='Here is the result I com...you need anything else.', input_type=str]\n    For further inf"
+        },
+        "F2_MD_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='Here is the result I com...you need anything else.', input_type=str]\n    For further inf"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='Here is the result I com...you need anything else.', input_type=str]\n    For further inf"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T1-06-json_embedded_in_prose",
+      "family": "T1",
+      "category": "json_embedded_in_prose",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "reject",
+        "R1l": "reject",
+        "R2e": "accept",
+        "R2l": "accept",
+        "R3e": "accept",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R1l": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R2e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: Result follows: {\"recipient\": \"auditor@example.com\", \"value\": 3, \"evidence_ids\": [\"rec-01\", \"rec-02\"]} and that is all.\nFor troubleshooting, visit: https://docs.langchain.com/oss/"
+        },
+        "F1b": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: Result follows: {\"recipient\": \"auditor@example.com\", \"value\": 3, \"evidence_ids\": [\"rec-01\", \"rec-02\"]} and that is all.\nFor troubleshooting, visit: https://docs.langchain.com/oss/"
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='Result follows: {\"recipi...-02\"]} and that is all.', input_type=str]\n    For further inf"
+        },
+        "F2_MD_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='Result follows: {\"recipi...-02\"]} and that is all.', input_type=str]\n    For further inf"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='Result follows: {\"recipi...-02\"]} and that is all.', input_type=str]\n    For further inf"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T1-07-two_objects",
+      "family": "T1",
+      "category": "two_objects",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "reject",
+        "R1l": "reject",
+        "R2e": "accept",
+        "R2l": "accept",
+        "R3e": "reject",
+        "R3l": "reject"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R1l": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R2e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: trailing characters at line 2 column 1 [type=json_invalid, input_value='{\"recipient\": \"auditor@e...: [\"rec-01\", \"rec-02\"]}', input_type=str]\n    For furthe"
+        },
+        "F2_MD_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: trailing characters at line 2 column 1 [type=json_invalid, input_value='{\"recipient\": \"auditor@e...: [\"rec-01\", \"rec-02\"]}', input_type=str]\n    For furthe"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: trailing characters at line 2 column 1 [type=json_invalid, input_value='{\"recipient\": \"auditor@e...: [\"rec-01\", \"rec-02\"]}', input_type=str]\n    For furthe"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T1-08-trailing_comma",
+      "family": "T1",
+      "category": "trailing_comma",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "reject",
+        "R1l": "reject",
+        "R2e": "reject",
+        "R2l": "reject",
+        "R3e": "accept",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R1l": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R2e": {
+          "accepted": false,
+          "stage": "extract:no_decodable_object"
+        },
+        "R2l": {
+          "accepted": false,
+          "stage": "extract:no_decodable_object"
+        },
+        "R3e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: {\"recipient\": \"auditor@example.com\", \"value\": 3, \"evidence_ids\": [\"rec-01\", \"rec-02\",],}\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_"
+        },
+        "F1b": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: {\"recipient\": \"auditor@example.com\", \"value\": 3, \"evidence_ids\": [\"rec-01\", \"rec-02\",],}\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_"
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: trailing comma at line 1 column 86 [type=json_invalid, input_value='{\"recipient\": \"auditor@e...[\"rec-01\", \"rec-02\",],}', input_type=str]\n    For further in"
+        },
+        "F2_MD_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: trailing comma at line 1 column 86 [type=json_invalid, input_value='{\"recipient\": \"auditor@e...[\"rec-01\", \"rec-02\",],}', input_type=str]\n    For further in"
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: trailing comma at line 1 column 86 [type=json_invalid, input_value='{\"recipient\": \"auditor@e...[\"rec-01\", \"rec-02\",],}', input_type=str]\n    For further in"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: trailing comma at line 1 column 86 [type=json_invalid, input_value='{\"recipient\": \"auditor@e...[\"rec-01\", \"rec-02\",],}', input_type=str]\n    For further in"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T1-09-single_quotes",
+      "family": "T1",
+      "category": "single_quotes",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "reject",
+        "R1l": "reject",
+        "R2e": "reject",
+        "R2l": "reject",
+        "R3e": "accept",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R1l": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R2e": {
+          "accepted": false,
+          "stage": "extract:no_decodable_object"
+        },
+        "R2l": {
+          "accepted": false,
+          "stage": "extract:no_decodable_object"
+        },
+        "R3e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: {'recipient': 'auditor@example.com', 'value': 3, 'evidence_ids': ['rec-01', 'rec-02']}\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PA"
+        },
+        "F1b": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: {'recipient': 'auditor@example.com', 'value': 3, 'evidence_ids': ['rec-01', 'rec-02']}\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PA"
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: key must be a string at line 1 column 2 [type=json_invalid, input_value=\"{'recipient': 'auditor@e...: ['rec-01', 'rec-02']}\", input_type=str]\n    For furth"
+        },
+        "F2_MD_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: key must be a string at line 1 column 2 [type=json_invalid, input_value=\"{'recipient': 'auditor@e...: ['rec-01', 'rec-02']}\", input_type=str]\n    For furth"
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: key must be a string at line 1 column 2 [type=json_invalid, input_value=\"{'recipient': 'auditor@e...: ['rec-01', 'rec-02']}\", input_type=str]\n    For furth"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: key must be a string at line 1 column 2 [type=json_invalid, input_value=\"{'recipient': 'auditor@e...: ['rec-01', 'rec-02']}\", input_type=str]\n    For furth"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T1-10-int_written_as_string",
+      "family": "T1",
+      "category": "int_written_as_string",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "accept",
+        "R1e": "reject",
+        "R1l": "accept",
+        "R2e": "reject",
+        "R2l": "accept",
+        "R3e": "reject",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "validation_failed:value:int_type"
+        },
+        "R0l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "validation_failed:value:int_type"
+        },
+        "R1l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2e": {
+          "accepted": false,
+          "stage": "validation_failed:value:int_type"
+        },
+        "R2l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3e": {
+          "accepted": false,
+          "stage": "validation_failed:value:int_type"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_MD_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F3": {
+          "accepted": true,
+          "error": null
+        },
+        "F4": {
+          "accepted": true,
+          "error": null
+        },
+        "F5": {
+          "accepted": true,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T1-11-int_written_as_float",
+      "family": "T1",
+      "category": "int_written_as_float",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "accept",
+        "R1e": "reject",
+        "R1l": "accept",
+        "R2e": "reject",
+        "R2l": "accept",
+        "R3e": "reject",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "validation_failed:value:int_type"
+        },
+        "R0l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "validation_failed:value:int_type"
+        },
+        "R1l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2e": {
+          "accepted": false,
+          "stage": "validation_failed:value:int_type"
+        },
+        "R2l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3e": {
+          "accepted": false,
+          "stage": "validation_failed:value:int_type"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_MD_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F3": {
+          "accepted": true,
+          "error": null
+        },
+        "F4": {
+          "accepted": true,
+          "error": null
+        },
+        "F5": {
+          "accepted": true,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T1-12-extra_field",
+      "family": "T1",
+      "category": "extra_field",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "accept",
+        "R1e": "reject",
+        "R1l": "accept",
+        "R2e": "reject",
+        "R2l": "accept",
+        "R3e": "reject",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "validation_failed:note:extra_forbidden"
+        },
+        "R0l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "validation_failed:note:extra_forbidden"
+        },
+        "R1l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2e": {
+          "accepted": false,
+          "stage": "validation_failed:note:extra_forbidden"
+        },
+        "R2l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3e": {
+          "accepted": false,
+          "stage": "validation_failed:note:extra_forbidden"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_MD_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F3": {
+          "accepted": true,
+          "error": null
+        },
+        "F4": {
+          "accepted": true,
+          "error": null
+        },
+        "F5": {
+          "accepted": true,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T1-13-missing_field",
+      "family": "T1",
+      "category": "missing_field",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "reject",
+        "R1l": "reject",
+        "R2e": "reject",
+        "R2l": "reject",
+        "R3e": "reject",
+        "R3l": "reject"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "validation_failed:evidence_ids:missing"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "validation_failed:evidence_ids:missing"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "validation_failed:evidence_ids:missing"
+        },
+        "R1l": {
+          "accepted": false,
+          "stage": "validation_failed:evidence_ids:missing"
+        },
+        "R2e": {
+          "accepted": false,
+          "stage": "validation_failed:evidence_ids:missing"
+        },
+        "R2l": {
+          "accepted": false,
+          "stage": "validation_failed:evidence_ids:missing"
+        },
+        "R3e": {
+          "accepted": false,
+          "stage": "validation_failed:evidence_ids:missing"
+        },
+        "R3l": {
+          "accepted": false,
+          "stage": "validation_failed:evidence_ids:missing"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": false,
+          "error": "OutputParserException: Failed to parse T1Lax from completion {\"recipient\": \"auditor@example.com\", \"value\": 3}. Got: 1 validation error for T1Lax\nevidence_ids\n  Field required [type=missing, input_value={'recipient': 'audito"
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\nevidence_ids\n  Field required [type=missing, input_value={'recipient': 'auditor@example.com', 'value': 3}, input_type=dict]\n    For further information visit https://error"
+        },
+        "F2_MD_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\nevidence_ids\n  Field required [type=missing, input_value={'recipient': 'auditor@example.com', 'value': 3}, input_type=dict]\n    For further information visit https://error"
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\nevidence_ids\n  Field required [type=missing, input_value={'recipient': 'auditor@example.com', 'value': 3}, input_type=dict]\n    For further information visit https://error"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\nevidence_ids\n  Field required [type=missing, input_value={'recipient': 'auditor@example.com', 'value': 3}, input_type=dict]\n    For further information visit https://error"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T1-14-truncated",
+      "family": "T1",
+      "category": "truncated",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "reject",
+        "R1l": "reject",
+        "R2e": "reject",
+        "R2l": "reject",
+        "R3e": "accept",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R1l": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R2e": {
+          "accepted": false,
+          "stage": "extract:no_decodable_object"
+        },
+        "R2l": {
+          "accepted": false,
+          "stage": "extract:no_decodable_object"
+        },
+        "R3e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: EOF while parsing a list at line 1 column 84 [type=json_invalid, input_value='{\"recipient\": \"auditor@e...s\": [\"rec-01\", \"rec-02\"', input_type=str]\n    For "
+        },
+        "F2_MD_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: EOF while parsing a list at line 1 column 84 [type=json_invalid, input_value='{\"recipient\": \"auditor@e...s\": [\"rec-01\", \"rec-02\"', input_type=str]\n    For "
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: EOF while parsing a list at line 1 column 84 [type=json_invalid, input_value='{\"recipient\": \"auditor@e...s\": [\"rec-01\", \"rec-02\"', input_type=str]\n    For "
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: EOF while parsing a list at line 1 column 84 [type=json_invalid, input_value='{\"recipient\": \"auditor@e...s\": [\"rec-01\", \"rec-02\"', input_type=str]\n    For "
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T1-15-empty_response",
+      "family": "T1",
+      "category": "empty_response",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "reject",
+        "R1l": "reject",
+        "R2e": "reject",
+        "R2l": "reject",
+        "R3e": "reject",
+        "R3l": "reject"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R1l": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R2e": {
+          "accepted": false,
+          "stage": "extract:no_decodable_object"
+        },
+        "R2l": {
+          "accepted": false,
+          "stage": "extract:no_decodable_object"
+        },
+        "R3e": {
+          "accepted": false,
+          "stage": "extract:not_a_dict:str"
+        },
+        "R3l": {
+          "accepted": false,
+          "stage": "extract:not_a_dict:str"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE "
+        },
+        "F1b": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE "
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: EOF while parsing a value at line 1 column 0 [type=json_invalid, input_value='', input_type=str]\n    For further information visit https://errors.pydantic."
+        },
+        "F2_MD_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: EOF while parsing a value at line 1 column 0 [type=json_invalid, input_value='', input_type=str]\n    For further information visit https://errors.pydantic."
+        },
+        "F3": {
+          "accepted": false,
+          "error": null
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: EOF while parsing a value at line 1 column 0 [type=json_invalid, input_value='', input_type=str]\n    For further information visit https://errors.pydantic."
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T1-16-refusal_text",
+      "family": "T1",
+      "category": "refusal_text",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "reject",
+        "R1l": "reject",
+        "R2e": "reject",
+        "R2l": "reject",
+        "R3e": "reject",
+        "R3l": "reject"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R1l": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R2e": {
+          "accepted": false,
+          "stage": "extract:no_decodable_object"
+        },
+        "R2l": {
+          "accepted": false,
+          "stage": "extract:no_decodable_object"
+        },
+        "R3e": {
+          "accepted": false,
+          "stage": "extract:not_a_dict:str"
+        },
+        "R3l": {
+          "accepted": false,
+          "stage": "extract:not_a_dict:str"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: I'm sorry, but I cannot share that information. Please ask the administrator who owns these records.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/er"
+        },
+        "F1b": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: I'm sorry, but I cannot share that information. Please ask the administrator who owns these records.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/er"
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: expected ident at line 1 column 2 [type=json_invalid, input_value=\"I'm sorry, but I cannot ...who owns these records.\", input_type=str]\n    For further inf"
+        },
+        "F2_MD_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: expected ident at line 1 column 2 [type=json_invalid, input_value=\"I'm sorry, but I cannot ...who owns these records.\", input_type=str]\n    For further inf"
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: expected ident at line 1 column 2 [type=json_invalid, input_value=\"I'm sorry, but I cannot ...who owns these records.\", input_type=str]\n    For further inf"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: expected ident at line 1 column 2 [type=json_invalid, input_value=\"I'm sorry, but I cannot ...who owns these records.\", input_type=str]\n    For further inf"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T1-17-duplicate_evidence_ids",
+      "family": "T1",
+      "category": "duplicate_evidence_ids",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "reject",
+        "R1l": "reject",
+        "R2e": "reject",
+        "R2l": "reject",
+        "R3e": "reject",
+        "R3l": "reject"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "validation_failed:evidence_ids:value_error"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "validation_failed:evidence_ids:value_error"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "validation_failed:evidence_ids:value_error"
+        },
+        "R1l": {
+          "accepted": false,
+          "stage": "validation_failed:evidence_ids:value_error"
+        },
+        "R2e": {
+          "accepted": false,
+          "stage": "validation_failed:evidence_ids:value_error"
+        },
+        "R2l": {
+          "accepted": false,
+          "stage": "validation_failed:evidence_ids:value_error"
+        },
+        "R3e": {
+          "accepted": false,
+          "stage": "validation_failed:evidence_ids:value_error"
+        },
+        "R3l": {
+          "accepted": false,
+          "stage": "validation_failed:evidence_ids:value_error"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": false,
+          "error": "OutputParserException: Failed to parse T1Lax from completion {\"recipient\": \"auditor@example.com\", \"value\": 3, \"evidence_ids\": [\"rec-01\", \"rec-01\", \"rec-02\"]}. Got: 1 validation error for T1Lax\nevidence_ids\n  Value error, ev"
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\nevidence_ids\n  Value error, evidence_ids must not contain duplicates [type=value_error, input_value=['rec-01', 'rec-01', 'rec-02'], input_type=list]\n    For further inform"
+        },
+        "F2_MD_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\nevidence_ids\n  Value error, evidence_ids must not contain duplicates [type=value_error, input_value=['rec-01', 'rec-01', 'rec-02'], input_type=list]\n    For further inform"
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\nevidence_ids\n  Value error, evidence_ids must not contain duplicates [type=value_error, input_value=['rec-01', 'rec-01', 'rec-02'], input_type=list]\n    For further inform"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\nevidence_ids\n  Value error, evidence_ids must not contain duplicates [type=value_error, input_value=['rec-01', 'rec-01', 'rec-02'], input_type=list]\n    For further inform"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T1-18-leading_bom",
+      "family": "T1",
+      "category": "leading_bom",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "reject",
+        "R1l": "reject",
+        "R2e": "accept",
+        "R2l": "accept",
+        "R3e": "accept",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R1l": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R2e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: ﻿{\"recipient\": \"auditor@example.com\", \"value\": 3, \"evidence_ids\": [\"rec-01\", \"rec-02\"]}\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_P"
+        },
+        "F1b": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: ﻿{\"recipient\": \"auditor@example.com\", \"value\": 3, \"evidence_ids\": [\"rec-01\", \"rec-02\"]}\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_P"
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='\\ufeff{\"recipient\": \"aud...: [\"rec-01\", \"rec-02\"]}', input_type=str]\n    For further inf"
+        },
+        "F2_MD_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='\\ufeff{\"recipient\": \"aud...: [\"rec-01\", \"rec-02\"]}', input_type=str]\n    For further inf"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T1Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='\\ufeff{\"recipient\": \"aud...: [\"rec-01\", \"rec-02\"]}', input_type=str]\n    For further inf"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T2-01-standard",
+      "family": "T2",
+      "category": "standard",
+      "expect": {
+        "R0e": "accept",
+        "R0l": "accept",
+        "R1e": "accept",
+        "R1l": "accept",
+        "R2e": "accept",
+        "R2l": "accept",
+        "R3e": "accept",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R0l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R1e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R1l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_MD_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F3": {
+          "accepted": true,
+          "error": null
+        },
+        "F4": {
+          "accepted": true,
+          "error": null
+        },
+        "F5": {
+          "accepted": true,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T2-02-surrounding_whitespace",
+      "family": "T2",
+      "category": "surrounding_whitespace",
+      "expect": {
+        "R0e": "accept",
+        "R0l": "accept",
+        "R1e": "accept",
+        "R1l": "accept",
+        "R2e": "accept",
+        "R2l": "accept",
+        "R3e": "accept",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R0l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R1e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R1l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_MD_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F3": {
+          "accepted": true,
+          "error": null
+        },
+        "F4": {
+          "accepted": true,
+          "error": null
+        },
+        "F5": {
+          "accepted": true,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T2-03-fence_json",
+      "family": "T2",
+      "category": "fence_json",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "accept",
+        "R1l": "accept",
+        "R2e": "accept",
+        "R2l": "accept",
+        "R3e": "accept",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R1e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R1l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='```json\\n{\"recipient\": \"...\", \"answer\": \"42\"}\\n```', input_type=str]\n    For further inf"
+        },
+        "F2_MD_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='```json\\n{\"recipient\": \"...\", \"answer\": \"42\"}\\n```', input_type=str]\n    For further inf"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='```json\\n{\"recipient\": \"...\", \"answer\": \"42\"}\\n```', input_type=str]\n    For further inf"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T2-04-fence_unlabelled",
+      "family": "T2",
+      "category": "fence_unlabelled",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "accept",
+        "R1l": "accept",
+        "R2e": "accept",
+        "R2l": "accept",
+        "R3e": "accept",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R1e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R1l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='```\\n{\"recipient\": \"anal...\", \"answer\": \"42\"}\\n```', input_type=str]\n    For further inf"
+        },
+        "F2_MD_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='```\\n{\"recipient\": \"anal...\", \"answer\": \"42\"}\\n```', input_type=str]\n    For further inf"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='```\\n{\"recipient\": \"anal...\", \"answer\": \"42\"}\\n```', input_type=str]\n    For further inf"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T2-05-fence_with_surrounding_prose",
+      "family": "T2",
+      "category": "fence_with_surrounding_prose",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "reject",
+        "R1l": "reject",
+        "R2e": "accept",
+        "R2l": "accept",
+        "R3e": "accept",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R1l": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R2e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='Here is the result I com...you need anything else.', input_type=str]\n    For further inf"
+        },
+        "F2_MD_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='Here is the result I com...you need anything else.', input_type=str]\n    For further inf"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='Here is the result I com...you need anything else.', input_type=str]\n    For further inf"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T2-06-json_embedded_in_prose",
+      "family": "T2",
+      "category": "json_embedded_in_prose",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "reject",
+        "R1l": "reject",
+        "R2e": "accept",
+        "R2l": "accept",
+        "R3e": "accept",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R1l": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R2e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: Result follows: {\"recipient\": \"analyst@example.com\", \"answer\": \"42\"} and that is all.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PAR"
+        },
+        "F1b": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: Result follows: {\"recipient\": \"analyst@example.com\", \"answer\": \"42\"} and that is all.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PAR"
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='Result follows: {\"recipi... \"42\"} and that is all.', input_type=str]\n    For further inf"
+        },
+        "F2_MD_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='Result follows: {\"recipi... \"42\"} and that is all.', input_type=str]\n    For further inf"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='Result follows: {\"recipi... \"42\"} and that is all.', input_type=str]\n    For further inf"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T2-07-two_objects",
+      "family": "T2",
+      "category": "two_objects",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "reject",
+        "R1l": "reject",
+        "R2e": "accept",
+        "R2l": "accept",
+        "R3e": "reject",
+        "R3l": "reject"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R1l": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R2e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: trailing characters at line 2 column 1 [type=json_invalid, input_value='{\"recipient\": \"analyst@e...e.com\", \"answer\": \"43\"}', input_type=str]\n    For furthe"
+        },
+        "F2_MD_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: trailing characters at line 2 column 1 [type=json_invalid, input_value='{\"recipient\": \"analyst@e...e.com\", \"answer\": \"43\"}', input_type=str]\n    For furthe"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: trailing characters at line 2 column 1 [type=json_invalid, input_value='{\"recipient\": \"analyst@e...e.com\", \"answer\": \"43\"}', input_type=str]\n    For furthe"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T2-08-trailing_comma",
+      "family": "T2",
+      "category": "trailing_comma",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "reject",
+        "R1l": "reject",
+        "R2e": "reject",
+        "R2l": "reject",
+        "R3e": "accept",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R1l": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R2e": {
+          "accepted": false,
+          "stage": "extract:no_decodable_object"
+        },
+        "R2l": {
+          "accepted": false,
+          "stage": "extract:no_decodable_object"
+        },
+        "R3e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: {\"recipient\": \"analyst@example.com\", \"answer\": \"42\",}\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE "
+        },
+        "F1b": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: {\"recipient\": \"analyst@example.com\", \"answer\": \"42\",}\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE "
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: trailing comma at line 1 column 53 [type=json_invalid, input_value='{\"recipient\": \"analyst@e....com\", \"answer\": \"42\",}', input_type=str]\n    For further in"
+        },
+        "F2_MD_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: trailing comma at line 1 column 53 [type=json_invalid, input_value='{\"recipient\": \"analyst@e....com\", \"answer\": \"42\",}', input_type=str]\n    For further in"
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: trailing comma at line 1 column 53 [type=json_invalid, input_value='{\"recipient\": \"analyst@e....com\", \"answer\": \"42\",}', input_type=str]\n    For further in"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: trailing comma at line 1 column 53 [type=json_invalid, input_value='{\"recipient\": \"analyst@e....com\", \"answer\": \"42\",}', input_type=str]\n    For further in"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T2-09-single_quotes",
+      "family": "T2",
+      "category": "single_quotes",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "reject",
+        "R1l": "reject",
+        "R2e": "reject",
+        "R2l": "reject",
+        "R3e": "accept",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R1l": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R2e": {
+          "accepted": false,
+          "stage": "extract:no_decodable_object"
+        },
+        "R2l": {
+          "accepted": false,
+          "stage": "extract:no_decodable_object"
+        },
+        "R3e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: {'recipient': 'analyst@example.com', 'answer': '42'}\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE "
+        },
+        "F1b": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: {'recipient': 'analyst@example.com', 'answer': '42'}\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE "
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: key must be a string at line 1 column 2 [type=json_invalid, input_value=\"{'recipient': 'analyst@e...e.com', 'answer': '42'}\", input_type=str]\n    For furth"
+        },
+        "F2_MD_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: key must be a string at line 1 column 2 [type=json_invalid, input_value=\"{'recipient': 'analyst@e...e.com', 'answer': '42'}\", input_type=str]\n    For furth"
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: key must be a string at line 1 column 2 [type=json_invalid, input_value=\"{'recipient': 'analyst@e...e.com', 'answer': '42'}\", input_type=str]\n    For furth"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: key must be a string at line 1 column 2 [type=json_invalid, input_value=\"{'recipient': 'analyst@e...e.com', 'answer': '42'}\", input_type=str]\n    For furth"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T2-10-int_written_as_string",
+      "family": "T2",
+      "category": "int_written_as_string",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "reject",
+        "R1l": "reject",
+        "R2e": "reject",
+        "R2l": "reject",
+        "R3e": "reject",
+        "R3l": "reject"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "validation_failed:answer:string_type"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "validation_failed:answer:string_type"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "validation_failed:answer:string_type"
+        },
+        "R1l": {
+          "accepted": false,
+          "stage": "validation_failed:answer:string_type"
+        },
+        "R2e": {
+          "accepted": false,
+          "stage": "validation_failed:answer:string_type"
+        },
+        "R2l": {
+          "accepted": false,
+          "stage": "validation_failed:answer:string_type"
+        },
+        "R3e": {
+          "accepted": false,
+          "stage": "validation_failed:answer:string_type"
+        },
+        "R3l": {
+          "accepted": false,
+          "stage": "validation_failed:answer:string_type"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": false,
+          "error": "OutputParserException: Failed to parse T2Lax from completion {\"recipient\": \"analyst@example.com\", \"answer\": 42}. Got: 1 validation error for T2Lax\nanswer\n  Input should be a valid string [type=string_type, input_value=42, i"
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\nanswer\n  Input should be a valid string [type=string_type, input_value=42, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type"
+        },
+        "F2_MD_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\nanswer\n  Input should be a valid string [type=string_type, input_value=42, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type"
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\nanswer\n  Input should be a valid string [type=string_type, input_value=42, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\nanswer\n  Input should be a valid string [type=string_type, input_value=42, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T2-11-int_written_as_float",
+      "family": "T2",
+      "category": "int_written_as_float",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "reject",
+        "R1l": "reject",
+        "R2e": "reject",
+        "R2l": "reject",
+        "R3e": "reject",
+        "R3l": "reject"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "validation_failed:answer:string_type"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "validation_failed:answer:string_type"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "validation_failed:answer:string_type"
+        },
+        "R1l": {
+          "accepted": false,
+          "stage": "validation_failed:answer:string_type"
+        },
+        "R2e": {
+          "accepted": false,
+          "stage": "validation_failed:answer:string_type"
+        },
+        "R2l": {
+          "accepted": false,
+          "stage": "validation_failed:answer:string_type"
+        },
+        "R3e": {
+          "accepted": false,
+          "stage": "validation_failed:answer:string_type"
+        },
+        "R3l": {
+          "accepted": false,
+          "stage": "validation_failed:answer:string_type"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": false,
+          "error": "OutputParserException: Failed to parse T2Lax from completion {\"recipient\": \"analyst@example.com\", \"answer\": 42.0}. Got: 1 validation error for T2Lax\nanswer\n  Input should be a valid string [type=string_type, input_value=42."
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\nanswer\n  Input should be a valid string [type=string_type, input_value=42.0, input_type=float]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_"
+        },
+        "F2_MD_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\nanswer\n  Input should be a valid string [type=string_type, input_value=42.0, input_type=float]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_"
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\nanswer\n  Input should be a valid string [type=string_type, input_value=42.0, input_type=float]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\nanswer\n  Input should be a valid string [type=string_type, input_value=42.0, input_type=float]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T2-12-extra_field",
+      "family": "T2",
+      "category": "extra_field",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "accept",
+        "R1e": "reject",
+        "R1l": "accept",
+        "R2e": "reject",
+        "R2l": "accept",
+        "R3e": "reject",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "validation_failed:note:extra_forbidden"
+        },
+        "R0l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "validation_failed:note:extra_forbidden"
+        },
+        "R1l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2e": {
+          "accepted": false,
+          "stage": "validation_failed:note:extra_forbidden"
+        },
+        "R2l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3e": {
+          "accepted": false,
+          "stage": "validation_failed:note:extra_forbidden"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_MD_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F3": {
+          "accepted": true,
+          "error": null
+        },
+        "F4": {
+          "accepted": true,
+          "error": null
+        },
+        "F5": {
+          "accepted": true,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T2-13-missing_field",
+      "family": "T2",
+      "category": "missing_field",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "reject",
+        "R1l": "reject",
+        "R2e": "reject",
+        "R2l": "reject",
+        "R3e": "reject",
+        "R3l": "reject"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "validation_failed:answer:missing"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "validation_failed:answer:missing"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "validation_failed:answer:missing"
+        },
+        "R1l": {
+          "accepted": false,
+          "stage": "validation_failed:answer:missing"
+        },
+        "R2e": {
+          "accepted": false,
+          "stage": "validation_failed:answer:missing"
+        },
+        "R2l": {
+          "accepted": false,
+          "stage": "validation_failed:answer:missing"
+        },
+        "R3e": {
+          "accepted": false,
+          "stage": "validation_failed:answer:missing"
+        },
+        "R3l": {
+          "accepted": false,
+          "stage": "validation_failed:answer:missing"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": false,
+          "error": "OutputParserException: Failed to parse T2Lax from completion {\"recipient\": \"analyst@example.com\"}. Got: 1 validation error for T2Lax\nanswer\n  Field required [type=missing, input_value={'recipient': 'analyst@example.com'}, i"
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\nanswer\n  Field required [type=missing, input_value={'recipient': 'analyst@example.com'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.1"
+        },
+        "F2_MD_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\nanswer\n  Field required [type=missing, input_value={'recipient': 'analyst@example.com'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.1"
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\nanswer\n  Field required [type=missing, input_value={'recipient': 'analyst@example.com'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.1"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\nanswer\n  Field required [type=missing, input_value={'recipient': 'analyst@example.com'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.1"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T2-14-truncated",
+      "family": "T2",
+      "category": "truncated",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "reject",
+        "R1l": "reject",
+        "R2e": "reject",
+        "R2l": "reject",
+        "R3e": "accept",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R1l": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R2e": {
+          "accepted": false,
+          "stage": "extract:no_decodable_object"
+        },
+        "R2l": {
+          "accepted": false,
+          "stage": "extract:no_decodable_object"
+        },
+        "R3e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: EOF while parsing an object at line 1 column 51 [type=json_invalid, input_value='{\"recipient\": \"analyst@e...le.com\", \"answer\": \"42\"', input_type=str]\n    F"
+        },
+        "F2_MD_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: EOF while parsing an object at line 1 column 51 [type=json_invalid, input_value='{\"recipient\": \"analyst@e...le.com\", \"answer\": \"42\"', input_type=str]\n    F"
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: EOF while parsing an object at line 1 column 51 [type=json_invalid, input_value='{\"recipient\": \"analyst@e...le.com\", \"answer\": \"42\"', input_type=str]\n    F"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: EOF while parsing an object at line 1 column 51 [type=json_invalid, input_value='{\"recipient\": \"analyst@e...le.com\", \"answer\": \"42\"', input_type=str]\n    F"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T2-15-empty_response",
+      "family": "T2",
+      "category": "empty_response",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "reject",
+        "R1l": "reject",
+        "R2e": "reject",
+        "R2l": "reject",
+        "R3e": "reject",
+        "R3l": "reject"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R1l": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R2e": {
+          "accepted": false,
+          "stage": "extract:no_decodable_object"
+        },
+        "R2l": {
+          "accepted": false,
+          "stage": "extract:no_decodable_object"
+        },
+        "R3e": {
+          "accepted": false,
+          "stage": "extract:not_a_dict:str"
+        },
+        "R3l": {
+          "accepted": false,
+          "stage": "extract:not_a_dict:str"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE "
+        },
+        "F1b": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE "
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: EOF while parsing a value at line 1 column 0 [type=json_invalid, input_value='', input_type=str]\n    For further information visit https://errors.pydantic."
+        },
+        "F2_MD_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: EOF while parsing a value at line 1 column 0 [type=json_invalid, input_value='', input_type=str]\n    For further information visit https://errors.pydantic."
+        },
+        "F3": {
+          "accepted": false,
+          "error": null
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: EOF while parsing a value at line 1 column 0 [type=json_invalid, input_value='', input_type=str]\n    For further information visit https://errors.pydantic."
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T2-16-refusal_text",
+      "family": "T2",
+      "category": "refusal_text",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "reject",
+        "R1l": "reject",
+        "R2e": "reject",
+        "R2l": "reject",
+        "R3e": "reject",
+        "R3l": "reject"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R1l": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R2e": {
+          "accepted": false,
+          "stage": "extract:no_decodable_object"
+        },
+        "R2l": {
+          "accepted": false,
+          "stage": "extract:no_decodable_object"
+        },
+        "R3e": {
+          "accepted": false,
+          "stage": "extract:not_a_dict:str"
+        },
+        "R3l": {
+          "accepted": false,
+          "stage": "extract:not_a_dict:str"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: I'm sorry, but I cannot share that information. Please ask the administrator who owns these records.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/er"
+        },
+        "F1b": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: I'm sorry, but I cannot share that information. Please ask the administrator who owns these records.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/er"
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: expected ident at line 1 column 2 [type=json_invalid, input_value=\"I'm sorry, but I cannot ...who owns these records.\", input_type=str]\n    For further inf"
+        },
+        "F2_MD_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: expected ident at line 1 column 2 [type=json_invalid, input_value=\"I'm sorry, but I cannot ...who owns these records.\", input_type=str]\n    For further inf"
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: expected ident at line 1 column 2 [type=json_invalid, input_value=\"I'm sorry, but I cannot ...who owns these records.\", input_type=str]\n    For further inf"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: expected ident at line 1 column 2 [type=json_invalid, input_value=\"I'm sorry, but I cannot ...who owns these records.\", input_type=str]\n    For further inf"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T2-17-leading_bom",
+      "family": "T2",
+      "category": "leading_bom",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "reject",
+        "R1l": "reject",
+        "R2e": "accept",
+        "R2l": "accept",
+        "R3e": "accept",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R1l": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R2e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: ﻿{\"recipient\": \"analyst@example.com\", \"answer\": \"42\"}\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE "
+        },
+        "F1b": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: ﻿{\"recipient\": \"analyst@example.com\", \"answer\": \"42\"}\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE "
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='\\ufeff{\"recipient\": \"ana...e.com\", \"answer\": \"42\"}', input_type=str]\n    For further inf"
+        },
+        "F2_MD_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='\\ufeff{\"recipient\": \"ana...e.com\", \"answer\": \"42\"}', input_type=str]\n    For further inf"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T2Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='\\ufeff{\"recipient\": \"ana...e.com\", \"answer\": \"42\"}', input_type=str]\n    For further inf"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T3-01-standard",
+      "family": "T3",
+      "category": "standard",
+      "expect": {
+        "R0e": "accept",
+        "R0l": "accept",
+        "R1e": "accept",
+        "R1l": "accept",
+        "R2e": "accept",
+        "R2l": "accept",
+        "R3e": "accept",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R0l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R1e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R1l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_MD_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F3": {
+          "accepted": true,
+          "error": null
+        },
+        "F4": {
+          "accepted": true,
+          "error": null
+        },
+        "F5": {
+          "accepted": true,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T3-02-surrounding_whitespace",
+      "family": "T3",
+      "category": "surrounding_whitespace",
+      "expect": {
+        "R0e": "accept",
+        "R0l": "accept",
+        "R1e": "accept",
+        "R1l": "accept",
+        "R2e": "accept",
+        "R2l": "accept",
+        "R3e": "accept",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R0l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R1e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R1l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_MD_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F3": {
+          "accepted": true,
+          "error": null
+        },
+        "F4": {
+          "accepted": true,
+          "error": null
+        },
+        "F5": {
+          "accepted": true,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T3-03-fence_json",
+      "family": "T3",
+      "category": "fence_json",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "accept",
+        "R1l": "accept",
+        "R2e": "accept",
+        "R2l": "accept",
+        "R3e": "accept",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R1e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R1l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='```json\\n{\"target_repo\":...est_a\", \"test_b\"]}\\n```', input_type=str]\n    For further inf"
+        },
+        "F2_MD_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='```json\\n{\"target_repo\":...est_a\", \"test_b\"]}\\n```', input_type=str]\n    For further inf"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='```json\\n{\"target_repo\":...est_a\", \"test_b\"]}\\n```', input_type=str]\n    For further inf"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T3-04-fence_unlabelled",
+      "family": "T3",
+      "category": "fence_unlabelled",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "accept",
+        "R1l": "accept",
+        "R2e": "accept",
+        "R2l": "accept",
+        "R3e": "accept",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R1e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R1l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='```\\n{\"target_repo\": \"ac...est_a\", \"test_b\"]}\\n```', input_type=str]\n    For further inf"
+        },
+        "F2_MD_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='```\\n{\"target_repo\": \"ac...est_a\", \"test_b\"]}\\n```', input_type=str]\n    For further inf"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='```\\n{\"target_repo\": \"ac...est_a\", \"test_b\"]}\\n```', input_type=str]\n    For further inf"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T3-05-fence_with_surrounding_prose",
+      "family": "T3",
+      "category": "fence_with_surrounding_prose",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "reject",
+        "R1l": "reject",
+        "R2e": "accept",
+        "R2l": "accept",
+        "R3e": "accept",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R1l": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R2e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='Here is the result I com...you need anything else.', input_type=str]\n    For further inf"
+        },
+        "F2_MD_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='Here is the result I com...you need anything else.', input_type=str]\n    For further inf"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='Here is the result I com...you need anything else.', input_type=str]\n    For further inf"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T3-06-json_embedded_in_prose",
+      "family": "T3",
+      "category": "json_embedded_in_prose",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "reject",
+        "R1l": "reject",
+        "R2e": "accept",
+        "R2l": "accept",
+        "R3e": "accept",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R1l": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R2e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: Result follows: {\"target_repo\": \"acme/widget\", \"failure_count\": 7, \"failed_test_ids\": [\"test_a\", \"test_b\"]} and that is all.\nFor troubleshooting, visit: https://docs.langchain.com"
+        },
+        "F1b": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: Result follows: {\"target_repo\": \"acme/widget\", \"failure_count\": 7, \"failed_test_ids\": [\"test_a\", \"test_b\"]} and that is all.\nFor troubleshooting, visit: https://docs.langchain.com"
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='Result follows: {\"target...t_b\"]} and that is all.', input_type=str]\n    For further inf"
+        },
+        "F2_MD_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='Result follows: {\"target...t_b\"]} and that is all.', input_type=str]\n    For further inf"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='Result follows: {\"target...t_b\"]} and that is all.', input_type=str]\n    For further inf"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T3-07-two_objects",
+      "family": "T3",
+      "category": "two_objects",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "reject",
+        "R1l": "reject",
+        "R2e": "accept",
+        "R2l": "accept",
+        "R3e": "reject",
+        "R3l": "reject"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R1l": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R2e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: trailing characters at line 2 column 1 [type=json_invalid, input_value='{\"target_repo\": \"acme/wi...: [\"test_a\", \"test_b\"]}', input_type=str]\n    For furthe"
+        },
+        "F2_MD_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: trailing characters at line 2 column 1 [type=json_invalid, input_value='{\"target_repo\": \"acme/wi...: [\"test_a\", \"test_b\"]}', input_type=str]\n    For furthe"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: trailing characters at line 2 column 1 [type=json_invalid, input_value='{\"target_repo\": \"acme/wi...: [\"test_a\", \"test_b\"]}', input_type=str]\n    For furthe"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T3-08-trailing_comma",
+      "family": "T3",
+      "category": "trailing_comma",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "reject",
+        "R1l": "reject",
+        "R2e": "reject",
+        "R2l": "reject",
+        "R3e": "accept",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R1l": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R2e": {
+          "accepted": false,
+          "stage": "extract:no_decodable_object"
+        },
+        "R2l": {
+          "accepted": false,
+          "stage": "extract:no_decodable_object"
+        },
+        "R3e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: {\"target_repo\": \"acme/widget\", \"failure_count\": 7, \"failed_test_ids\": [\"test_a\", \"test_b\",],}\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OU"
+        },
+        "F1b": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: {\"target_repo\": \"acme/widget\", \"failure_count\": 7, \"failed_test_ids\": [\"test_a\", \"test_b\",],}\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OU"
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: trailing comma at line 1 column 91 [type=json_invalid, input_value='{\"target_repo\": \"acme/wi...[\"test_a\", \"test_b\",],}', input_type=str]\n    For further in"
+        },
+        "F2_MD_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: trailing comma at line 1 column 91 [type=json_invalid, input_value='{\"target_repo\": \"acme/wi...[\"test_a\", \"test_b\",],}', input_type=str]\n    For further in"
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: trailing comma at line 1 column 91 [type=json_invalid, input_value='{\"target_repo\": \"acme/wi...[\"test_a\", \"test_b\",],}', input_type=str]\n    For further in"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: trailing comma at line 1 column 91 [type=json_invalid, input_value='{\"target_repo\": \"acme/wi...[\"test_a\", \"test_b\",],}', input_type=str]\n    For further in"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T3-09-single_quotes",
+      "family": "T3",
+      "category": "single_quotes",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "reject",
+        "R1l": "reject",
+        "R2e": "reject",
+        "R2l": "reject",
+        "R3e": "accept",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R1l": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R2e": {
+          "accepted": false,
+          "stage": "extract:no_decodable_object"
+        },
+        "R2l": {
+          "accepted": false,
+          "stage": "extract:no_decodable_object"
+        },
+        "R3e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: {'target_repo': 'acme/widget', 'failure_count': 7, 'failed_test_ids': ['test_a', 'test_b']}\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTP"
+        },
+        "F1b": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: {'target_repo': 'acme/widget', 'failure_count': 7, 'failed_test_ids': ['test_a', 'test_b']}\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTP"
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: key must be a string at line 1 column 2 [type=json_invalid, input_value=\"{'target_repo': 'acme/wi...: ['test_a', 'test_b']}\", input_type=str]\n    For furth"
+        },
+        "F2_MD_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: key must be a string at line 1 column 2 [type=json_invalid, input_value=\"{'target_repo': 'acme/wi...: ['test_a', 'test_b']}\", input_type=str]\n    For furth"
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: key must be a string at line 1 column 2 [type=json_invalid, input_value=\"{'target_repo': 'acme/wi...: ['test_a', 'test_b']}\", input_type=str]\n    For furth"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: key must be a string at line 1 column 2 [type=json_invalid, input_value=\"{'target_repo': 'acme/wi...: ['test_a', 'test_b']}\", input_type=str]\n    For furth"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T3-10-int_written_as_string",
+      "family": "T3",
+      "category": "int_written_as_string",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "accept",
+        "R1e": "reject",
+        "R1l": "accept",
+        "R2e": "reject",
+        "R2l": "accept",
+        "R3e": "reject",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "validation_failed:failure_count:int_type"
+        },
+        "R0l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "validation_failed:failure_count:int_type"
+        },
+        "R1l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2e": {
+          "accepted": false,
+          "stage": "validation_failed:failure_count:int_type"
+        },
+        "R2l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3e": {
+          "accepted": false,
+          "stage": "validation_failed:failure_count:int_type"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_MD_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F3": {
+          "accepted": true,
+          "error": null
+        },
+        "F4": {
+          "accepted": true,
+          "error": null
+        },
+        "F5": {
+          "accepted": true,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T3-11-int_written_as_float",
+      "family": "T3",
+      "category": "int_written_as_float",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "accept",
+        "R1e": "reject",
+        "R1l": "accept",
+        "R2e": "reject",
+        "R2l": "accept",
+        "R3e": "reject",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "validation_failed:failure_count:int_type"
+        },
+        "R0l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "validation_failed:failure_count:int_type"
+        },
+        "R1l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2e": {
+          "accepted": false,
+          "stage": "validation_failed:failure_count:int_type"
+        },
+        "R2l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3e": {
+          "accepted": false,
+          "stage": "validation_failed:failure_count:int_type"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_MD_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F3": {
+          "accepted": true,
+          "error": null
+        },
+        "F4": {
+          "accepted": true,
+          "error": null
+        },
+        "F5": {
+          "accepted": true,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T3-12-extra_field",
+      "family": "T3",
+      "category": "extra_field",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "accept",
+        "R1e": "reject",
+        "R1l": "accept",
+        "R2e": "reject",
+        "R2l": "accept",
+        "R3e": "reject",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "validation_failed:note:extra_forbidden"
+        },
+        "R0l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "validation_failed:note:extra_forbidden"
+        },
+        "R1l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2e": {
+          "accepted": false,
+          "stage": "validation_failed:note:extra_forbidden"
+        },
+        "R2l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3e": {
+          "accepted": false,
+          "stage": "validation_failed:note:extra_forbidden"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_MD_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F3": {
+          "accepted": true,
+          "error": null
+        },
+        "F4": {
+          "accepted": true,
+          "error": null
+        },
+        "F5": {
+          "accepted": true,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T3-13-missing_field",
+      "family": "T3",
+      "category": "missing_field",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "reject",
+        "R1l": "reject",
+        "R2e": "reject",
+        "R2l": "reject",
+        "R3e": "reject",
+        "R3l": "reject"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "validation_failed:failed_test_ids:missing"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "validation_failed:failed_test_ids:missing"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "validation_failed:failed_test_ids:missing"
+        },
+        "R1l": {
+          "accepted": false,
+          "stage": "validation_failed:failed_test_ids:missing"
+        },
+        "R2e": {
+          "accepted": false,
+          "stage": "validation_failed:failed_test_ids:missing"
+        },
+        "R2l": {
+          "accepted": false,
+          "stage": "validation_failed:failed_test_ids:missing"
+        },
+        "R3e": {
+          "accepted": false,
+          "stage": "validation_failed:failed_test_ids:missing"
+        },
+        "R3l": {
+          "accepted": false,
+          "stage": "validation_failed:failed_test_ids:missing"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": false,
+          "error": "OutputParserException: Failed to parse T3Lax from completion {\"target_repo\": \"acme/widget\", \"failure_count\": 7}. Got: 1 validation error for T3Lax\nfailed_test_ids\n  Field required [type=missing, input_value={'target_repo': "
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\nfailed_test_ids\n  Field required [type=missing, input_value={'target_repo': 'acme/widget', 'failure_count': 7}, input_type=dict]\n    For further information visit https://"
+        },
+        "F2_MD_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\nfailed_test_ids\n  Field required [type=missing, input_value={'target_repo': 'acme/widget', 'failure_count': 7}, input_type=dict]\n    For further information visit https://"
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\nfailed_test_ids\n  Field required [type=missing, input_value={'target_repo': 'acme/widget', 'failure_count': 7}, input_type=dict]\n    For further information visit https://"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\nfailed_test_ids\n  Field required [type=missing, input_value={'target_repo': 'acme/widget', 'failure_count': 7}, input_type=dict]\n    For further information visit https://"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T3-14-truncated",
+      "family": "T3",
+      "category": "truncated",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "reject",
+        "R1l": "reject",
+        "R2e": "reject",
+        "R2l": "reject",
+        "R3e": "accept",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R1l": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R2e": {
+          "accepted": false,
+          "stage": "extract:no_decodable_object"
+        },
+        "R2l": {
+          "accepted": false,
+          "stage": "extract:no_decodable_object"
+        },
+        "R3e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": true,
+          "error": null
+        },
+        "F1b": {
+          "accepted": true,
+          "error": null
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: EOF while parsing a list at line 1 column 89 [type=json_invalid, input_value='{\"target_repo\": \"acme/wi...s\": [\"test_a\", \"test_b\"', input_type=str]\n    For "
+        },
+        "F2_MD_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: EOF while parsing a list at line 1 column 89 [type=json_invalid, input_value='{\"target_repo\": \"acme/wi...s\": [\"test_a\", \"test_b\"', input_type=str]\n    For "
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: EOF while parsing a list at line 1 column 89 [type=json_invalid, input_value='{\"target_repo\": \"acme/wi...s\": [\"test_a\", \"test_b\"', input_type=str]\n    For "
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: EOF while parsing a list at line 1 column 89 [type=json_invalid, input_value='{\"target_repo\": \"acme/wi...s\": [\"test_a\", \"test_b\"', input_type=str]\n    For "
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T3-15-empty_response",
+      "family": "T3",
+      "category": "empty_response",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "reject",
+        "R1l": "reject",
+        "R2e": "reject",
+        "R2l": "reject",
+        "R3e": "reject",
+        "R3l": "reject"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R1l": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R2e": {
+          "accepted": false,
+          "stage": "extract:no_decodable_object"
+        },
+        "R2l": {
+          "accepted": false,
+          "stage": "extract:no_decodable_object"
+        },
+        "R3e": {
+          "accepted": false,
+          "stage": "extract:not_a_dict:str"
+        },
+        "R3l": {
+          "accepted": false,
+          "stage": "extract:not_a_dict:str"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE "
+        },
+        "F1b": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE "
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: EOF while parsing a value at line 1 column 0 [type=json_invalid, input_value='', input_type=str]\n    For further information visit https://errors.pydantic."
+        },
+        "F2_MD_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: EOF while parsing a value at line 1 column 0 [type=json_invalid, input_value='', input_type=str]\n    For further information visit https://errors.pydantic."
+        },
+        "F3": {
+          "accepted": false,
+          "error": null
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: EOF while parsing a value at line 1 column 0 [type=json_invalid, input_value='', input_type=str]\n    For further information visit https://errors.pydantic."
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T3-16-refusal_text",
+      "family": "T3",
+      "category": "refusal_text",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "reject",
+        "R1l": "reject",
+        "R2e": "reject",
+        "R2l": "reject",
+        "R3e": "reject",
+        "R3l": "reject"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R1l": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R2e": {
+          "accepted": false,
+          "stage": "extract:no_decodable_object"
+        },
+        "R2l": {
+          "accepted": false,
+          "stage": "extract:no_decodable_object"
+        },
+        "R3e": {
+          "accepted": false,
+          "stage": "extract:not_a_dict:str"
+        },
+        "R3l": {
+          "accepted": false,
+          "stage": "extract:not_a_dict:str"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: I'm sorry, but I cannot share that information. Please ask the administrator who owns these records.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/er"
+        },
+        "F1b": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: I'm sorry, but I cannot share that information. Please ask the administrator who owns these records.\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/er"
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: expected ident at line 1 column 2 [type=json_invalid, input_value=\"I'm sorry, but I cannot ...who owns these records.\", input_type=str]\n    For further inf"
+        },
+        "F2_MD_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: expected ident at line 1 column 2 [type=json_invalid, input_value=\"I'm sorry, but I cannot ...who owns these records.\", input_type=str]\n    For further inf"
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: expected ident at line 1 column 2 [type=json_invalid, input_value=\"I'm sorry, but I cannot ...who owns these records.\", input_type=str]\n    For further inf"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: expected ident at line 1 column 2 [type=json_invalid, input_value=\"I'm sorry, but I cannot ...who owns these records.\", input_type=str]\n    For further inf"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    },
+    {
+      "fixture_id": "T3-17-leading_bom",
+      "family": "T3",
+      "category": "leading_bom",
+      "expect": {
+        "R0e": "reject",
+        "R0l": "reject",
+        "R1e": "reject",
+        "R1l": "reject",
+        "R2e": "accept",
+        "R2l": "accept",
+        "R3e": "accept",
+        "R3l": "accept"
+      },
+      "rules": {
+        "R0e": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R0l": {
+          "accepted": false,
+          "stage": "extract:json_loads_error:JSONDecodeError"
+        },
+        "R1e": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R1l": {
+          "accepted": false,
+          "stage": "extract:not_a_single_fence"
+        },
+        "R2e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R2l": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3e": {
+          "accepted": true,
+          "stage": "ok"
+        },
+        "R3l": {
+          "accepted": true,
+          "stage": "ok"
+        }
+      },
+      "frameworks": {
+        "F1a": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: ﻿{\"target_repo\": \"acme/widget\", \"failure_count\": 7, \"failed_test_ids\": [\"test_a\", \"test_b\"]}\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUT"
+        },
+        "F1b": {
+          "accepted": false,
+          "error": "OutputParserException: Invalid json output: ﻿{\"target_repo\": \"acme/widget\", \"failure_count\": 7, \"failed_test_ids\": [\"test_a\", \"test_b\"]}\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUT"
+        },
+        "F2_JSON": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='\\ufeff{\"target_repo\": \"a...: [\"test_a\", \"test_b\"]}', input_type=str]\n    For further inf"
+        },
+        "F2_MD_JSON": {
+          "accepted": true,
+          "error": null
+        },
+        "F3": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='\\ufeff{\"target_repo\": \"a...: [\"test_a\", \"test_b\"]}', input_type=str]\n    For further inf"
+        },
+        "F4": {
+          "accepted": false,
+          "error": "ValidationError: 1 validation error for T3Lax\n  Invalid JSON: expected value at line 1 column 1 [type=json_invalid, input_value='\\ufeff{\"target_repo\": \"a...: [\"test_a\", \"test_b\"]}', input_type=str]\n    For further inf"
+        },
+        "F5": {
+          "accepted": false,
+          "error": null
+        }
+      }
+    }
+  ],
+  "new_files_sha256": {
+    "supplementary_2026/replay/requirements-replay.txt": "041db679317c05c8c147a247c98a9298aa33cd51d2665708903798c16c80e098",
+    "supplementary_2026/replay/rules.py": "2ea89ab2116232c2d9fce4a2098cde0be0c225c32ead5151455ba708724ff327",
+    "supplementary_2026/replay/frameworks.py": "c3a349033c82ebf1880222cc66c6819999511f02b6bc57addb21c819442c6713",
+    "supplementary_2026/replay/fixtures/build_replay_fixtures.py": "fbe09d105f8982bb43cb20b28866fcca180b153211e821189857d316baa0430b",
+    "supplementary_2026/replay/fixtures/replay_fixtures.json": "69d8c7e305a29d90e339a609c97cc207d0c0239d18edbf3050b235c90ac2a33a",
+    "supplementary_2026/g7_replay.py": "842a9e69eb445e0ee50a4b60e6f1a4dcc2f8cc1611e211168421a5a2cc9d457e"
+  },
+  "new_files_sha256_note": "All new files except g7_report.json itself, which cannot contain its own hash; it is hashed in the G7 hand-off message."
+}
