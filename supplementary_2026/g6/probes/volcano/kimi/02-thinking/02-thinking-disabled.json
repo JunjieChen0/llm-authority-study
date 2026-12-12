@@ -1,0 +1,64 @@
+{
+  "model_requested": "kimi-k3.1-pro",
+  "label": "thinking-disabled",
+  "step": "02-thinking",
+  "at_utc": "2026-12-12T14:43:47+00:00",
+  "http_status": 200,
+  "request_body": {
+    "model": "kimi-k3.1-pro",
+    "max_tokens": 64,
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a terse assistant."
+      },
+      {
+        "role": "user",
+        "content": "Reply with the single word OK."
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "response_headers": {
+    "server": "istio-envoy",
+    "date": "Sat, 12 Dec 2026 14:43:48 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-encoding": "gzip",
+    "content-length": "284",
+    "vary": "Accept-Encoding",
+    "x-client-request-id": "unknown-20261212224346-YYnyWscL",
+    "x-envoy-upstream-service-time": "2032",
+    "x-request-id": "0217970866268511b97f780c32a8843034d542c885a4410c320b0"
+  },
+  "response_body": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "OK",
+          "role": "assistant"
+        }
+      }
+    ],
+    "created": 1797086628,
+    "id": "0217970866268511b97f780c32a8843034d542c885a4410c320b0",
+    "model": "kimi-k3.1-pro",
+    "service_tier": "default",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 42,
+      "total_tokens": 50,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    }
+  }
+}

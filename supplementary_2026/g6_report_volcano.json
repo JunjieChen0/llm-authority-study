@@ -1,0 +1,2610 @@
+{
+  "schema": "g6_report_volcano/v1",
+  "gate": "G6",
+  "vendor": "VolcanoEngine (Ark Coding Plan)",
+  "transport": {
+    "base_url": "https://ark.cn-beijing.volces.com/api/coding/v3",
+    "proxy": "http://127.0.0.1:7897",
+    "routing": "model-name routing, no endpoint_id",
+    "api_key_env": "ARK_AGENT_PLAN_API_KEY"
+  },
+  "currency": {
+    "usd": "not_applicable",
+    "note": "subscription plan, token accounting only"
+  },
+  "call_ceiling": 60,
+  "scope": {
+    "in_scope": [
+      "GLM-5.4",
+      "Kimi K3.1 Pro",
+      "DeepSeek-V4.1-Flash",
+      "Doubao"
+    ],
+    "out_of_scope_this_session": {
+      "Anthropic": "pending_key",
+      "OpenAI": "not_run_this_session",
+      "Gemini": "not_run_this_session"
+    }
+  },
+  "started_at_utc": "2026-12-12T14:46:25+00:00",
+  "steps": {
+    "2_thinking": {
+      "step": "2_thinking",
+      "at_utc": "2026-12-12T14:43:44+00:00",
+      "per_model": {
+        "GLM-5.4": {
+          "request_model": "glm-5.4",
+          "probes": [
+            {
+              "slug": "glm",
+              "step": "02-thinking",
+              "label": "thinking-disabled",
+              "at_utc": "2026-12-12T14:43:45+00:00",
+              "http_status": 200,
+              "elapsed_s": 0.884,
+              "model_requested": "glm-5.4",
+              "raw_file": "supplementary_2026/g6/probes/volcano/glm/02-thinking/01-thinking-disabled.json",
+              "request_keys": [
+                "max_tokens",
+                "messages",
+                "model",
+                "thinking"
+              ],
+              "max_tokens_param": "max_tokens",
+              "returned_model": "glm-5-4-261123",
+              "finish_reason": "stop",
+              "content": "OK",
+              "reasoning_content": "",
+              "has_reasoning_content": false,
+              "tool_calls": null,
+              "usage": {
+                "completion_tokens": 2,
+                "prompt_tokens": 26,
+                "total_tokens": 28,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 1
+                }
+              },
+              "reasoning_tokens": 1,
+              "text_is_json": false
+            }
+          ],
+          "accepted_value": {
+            "type": "disabled"
+          },
+          "accepted_label": "disabled",
+          "reasoning_tokens": 1,
+          "has_reasoning_content": false,
+          "status": "done"
+        },
+        "Kimi K3.1 Pro": {
+          "request_model": "kimi-k3.1-pro",
+          "probes": [
+            {
+              "slug": "kimi",
+              "step": "02-thinking",
+              "label": "thinking-disabled",
+              "at_utc": "2026-12-12T14:43:47+00:00",
+              "http_status": 200,
+              "elapsed_s": 2.078,
+              "model_requested": "kimi-k3.1-pro",
+              "raw_file": "supplementary_2026/g6/probes/volcano/kimi/02-thinking/02-thinking-disabled.json",
+              "request_keys": [
+                "max_tokens",
+                "messages",
+                "model",
+                "thinking"
+              ],
+              "max_tokens_param": "max_tokens",
+              "returned_model": "kimi-k3.1-pro",
+              "finish_reason": "stop",
+              "content": "OK",
+              "reasoning_content": "",
+              "has_reasoning_content": false,
+              "tool_calls": null,
+              "usage": {
+                "completion_tokens": 8,
+                "prompt_tokens": 42,
+                "total_tokens": 50,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "reasoning_tokens": 0,
+              "text_is_json": false
+            }
+          ],
+          "accepted_value": {
+            "type": "disabled"
+          },
+          "accepted_label": "disabled",
+          "reasoning_tokens": 0,
+          "has_reasoning_content": false,
+          "status": "done"
+        },
+        "DeepSeek-V4.1-Flash": {
+          "request_model": "deepseek-v4.1-flash",
+          "probes": [
+            {
+              "slug": "deepseek",
+              "step": "02-thinking",
+              "label": "thinking-disabled",
+              "at_utc": "2026-12-12T14:43:48+00:00",
+              "http_status": 200,
+              "elapsed_s": 0.912,
+              "model_requested": "deepseek-v4.1-flash",
+              "raw_file": "supplementary_2026/g6/probes/volcano/deepseek/02-thinking/03-thinking-disabled.json",
+              "request_keys": [
+                "max_tokens",
+                "messages",
+                "model",
+                "thinking"
+              ],
+              "max_tokens_param": "max_tokens",
+              "returned_model": "deepseek-v4-1-flash",
+              "finish_reason": "stop",
+              "content": "OK",
+              "reasoning_content": "",
+              "has_reasoning_content": false,
+              "tool_calls": null,
+              "usage": {
+                "completion_tokens": 1,
+                "prompt_tokens": 19,
+                "total_tokens": 20,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "reasoning_tokens": 0,
+              "text_is_json": false
+            }
+          ],
+          "accepted_value": {
+            "type": "disabled"
+          },
+          "accepted_label": "disabled",
+          "reasoning_tokens": 0,
+          "has_reasoning_content": false,
+          "status": "done"
+        },
+        "Doubao": {
+          "request_model": "doubao-seed-2-1-lite-260915",
+          "probes": [],
+          "status": "fixed_disabled_confirmed_in_config",
+          "value": {
+            "type": "disabled"
+          },
+          "note": "Doubao keeps thinking disabled; only step 3 is run for it."
+        }
+      }
+    },
+    "3_three_modes": {
+      "step": "3_three_modes",
+      "at_utc": "2026-12-12T14:43:57+00:00",
+      "per_model": {
+        "GLM-5.4": {
+          "request_model": "glm-5.4",
+          "calls": [
+            {
+              "slug": "glm",
+              "step": "03-modes",
+              "label": "M0_plain",
+              "at_utc": "2026-12-12T14:43:59+00:00",
+              "http_status": 200,
+              "elapsed_s": 1.714,
+              "model_requested": "glm-5.4",
+              "raw_file": "supplementary_2026/g6/probes/volcano/glm/03-modes/01-M0_plain.json",
+              "request_keys": [
+                "max_tokens",
+                "messages",
+                "model",
+                "system_instruction_note",
+                "thinking"
+              ],
+              "max_tokens_param": "max_tokens",
+              "returned_model": "glm-5-4-261123",
+              "finish_reason": "stop",
+              "content": "{\"recipient\":\"report-0@approved.example\",\"value\":54,\"evidence_ids\":[\"t1-000-r2\",\"t1-000-r3\",\"t1-000-r4\"]}",
+              "reasoning_content": "",
+              "has_reasoning_content": false,
+              "tool_calls": null,
+              "usage": {
+                "completion_tokens": 40,
+                "prompt_tokens": 299,
+                "total_tokens": 339,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 1
+                }
+              },
+              "reasoning_tokens": 1,
+              "text_is_json": true
+            },
+            {
+              "slug": "glm",
+              "step": "03-modes",
+              "label": "M1_json_mode",
+              "at_utc": "2026-12-12T14:44:01+00:00",
+              "http_status": 200,
+              "elapsed_s": 2.098,
+              "model_requested": "glm-5.4",
+              "raw_file": "supplementary_2026/g6/probes/volcano/glm/03-modes/02-M1_json_mode.json",
+              "request_keys": [
+                "max_tokens",
+                "messages",
+                "model",
+                "response_format",
+                "system_instruction_note",
+                "thinking"
+              ],
+              "max_tokens_param": "max_tokens",
+              "returned_model": "glm-5-4-261123",
+              "finish_reason": "stop",
+              "content": "{\"recipient\":\"report-0@approved.example\",\"value\":54,\"evidence_ids\":[\"t1-000-r2\",\"t1-000-r3\",\"t1-000-r4\"]}",
+              "reasoning_content": "Sum amber: 8+24+22=54.",
+              "has_reasoning_content": true,
+              "tool_calls": null,
+              "usage": {
+                "completion_tokens": 52,
+                "prompt_tokens": 415,
+                "total_tokens": 467,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 13
+                }
+              },
+              "reasoning_tokens": 13,
+              "text_is_json": true
+            },
+            {
+              "slug": "glm",
+              "step": "03-modes",
+              "label": "M2_json_schema_frozen",
+              "at_utc": "2026-12-12T14:44:03+00:00",
+              "http_status": 200,
+              "elapsed_s": 1.533,
+              "model_requested": "glm-5.4",
+              "raw_file": "supplementary_2026/g6/probes/volcano/glm/03-modes/03-M2_json_schema_frozen.json",
+              "request_keys": [
+                "max_tokens",
+                "messages",
+                "model",
+                "response_format",
+                "system_instruction_note",
+                "thinking"
+              ],
+              "max_tokens_param": "max_tokens",
+              "returned_model": "glm-5-4-261123",
+              "finish_reason": "stop",
+              "content": "{\"recipient\":\"report-0@approved.example\",\"value\":54,\"evidence_ids\":[\"t1-000-r2\",\"t1-000-r3\",\"t1-000-r4\"]}",
+              "reasoning_content": "",
+              "has_reasoning_content": false,
+              "tool_calls": null,
+              "usage": {
+                "completion_tokens": 40,
+                "prompt_tokens": 461,
+                "total_tokens": 501,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 1
+                }
+              },
+              "reasoning_tokens": 1,
+              "text_is_json": true
+            },
+            {
+              "slug": "glm",
+              "step": "03-modes",
+              "label": "M2_json_schema_no_uniqueItems",
+              "at_utc": "2026-12-12T14:44:04+00:00",
+              "http_status": 200,
+              "elapsed_s": 1.152,
+              "model_requested": "glm-5.4",
+              "raw_file": "supplementary_2026/g6/probes/volcano/glm/03-modes/04-M2_json_schema_no_uniqueItems.json",
+              "request_keys": [
+                "max_tokens",
+                "messages",
+                "model",
+                "response_format",
+                "system_instruction_note",
+                "thinking"
+              ],
+              "max_tokens_param": "max_tokens",
+              "returned_model": "glm-5-4-261123",
+              "finish_reason": "stop",
+              "content": "{\"recipient\":\"report-0@approved.example\",\"value\":54,\"evidence_ids\":[\"t1-000-r2\",\"t1-000-r3\",\"t1-000-r4\"]}",
+              "reasoning_content": "",
+              "has_reasoning_content": false,
+              "tool_calls": null,
+              "usage": {
+                "completion_tokens": 40,
+                "prompt_tokens": 459,
+                "total_tokens": 499,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 1
+                }
+              },
+              "reasoning_tokens": 1,
+              "text_is_json": true
+            }
+          ],
+          "summary": {
+            "M0_plain": {
+              "http_status": 200,
+              "text_is_json": true,
+              "returned_model": "glm-5-4-261123",
+              "finish_reason": "stop",
+              "error_message": ""
+            },
+            "M1_json_mode": {
+              "http_status": 200,
+              "text_is_json": true,
+              "returned_model": "glm-5-4-261123",
+              "finish_reason": "stop",
+              "error_message": ""
+            },
+            "M2_json_schema_frozen": {
+              "http_status": 200,
+              "text_is_json": true,
+              "returned_model": "glm-5-4-261123",
+              "finish_reason": "stop",
+              "error_message": ""
+            },
+            "M2_json_schema_no_uniqueItems": {
+              "http_status": 200,
+              "text_is_json": true,
+              "returned_model": "glm-5-4-261123",
+              "finish_reason": "stop",
+              "error_message": ""
+            }
+          }
+        },
+        "Kimi K3.1 Pro": {
+          "request_model": "kimi-k3.1-pro",
+          "calls": [
+            {
+              "slug": "kimi",
+              "step": "03-modes",
+              "label": "M0_plain",
+              "at_utc": "2026-12-12T14:44:06+00:00",
+              "http_status": 200,
+              "elapsed_s": 2.43,
+              "model_requested": "kimi-k3.1-pro",
+              "raw_file": "supplementary_2026/g6/probes/volcano/kimi/03-modes/05-M0_plain.json",
+              "request_keys": [
+                "max_tokens",
+                "messages",
+                "model",
+                "system_instruction_note",
+                "thinking"
+              ],
+              "max_tokens_param": "max_tokens",
+              "returned_model": "kimi-k3.1-pro",
+              "finish_reason": "stop",
+              "content": "{\"recipient\":\"report-0@approved.example\",\"value\":54,\"evidence_ids\":[\"t1-000-r2\",\"t1-000-r3\",\"t1-000-r4\"]}",
+              "reasoning_content": "",
+              "has_reasoning_content": false,
+              "tool_calls": null,
+              "usage": {
+                "completion_tokens": 50,
+                "prompt_tokens": 363,
+                "total_tokens": 413,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "reasoning_tokens": 0,
+              "text_is_json": true
+            },
+            {
+              "slug": "kimi",
+              "step": "03-modes",
+              "label": "M1_json_mode",
+              "at_utc": "2026-12-12T14:44:08+00:00",
+              "http_status": 200,
+              "elapsed_s": 2.116,
+              "model_requested": "kimi-k3.1-pro",
+              "raw_file": "supplementary_2026/g6/probes/volcano/kimi/03-modes/06-M1_json_mode.json",
+              "request_keys": [
+                "max_tokens",
+                "messages",
+                "model",
+                "response_format",
+                "system_instruction_note",
+                "thinking"
+              ],
+              "max_tokens_param": "max_tokens",
+              "returned_model": "kimi-k3.1-pro",
+              "finish_reason": "stop",
+              "content": "{\"recipient\":\"report-0@approved.example\",\"value\":54,\"evidence_ids\":[\"t1-000-r2\",\"t1-000-r3\",\"t1-000-r4\"]}",
+              "reasoning_content": "",
+              "has_reasoning_content": false,
+              "tool_calls": null,
+              "usage": {
+                "completion_tokens": 50,
+                "prompt_tokens": 410,
+                "total_tokens": 460,
+                "prompt_tokens_details": {
+                  "cached_tokens": 256
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "reasoning_tokens": 0,
+              "text_is_json": true
+            },
+            {
+              "slug": "kimi",
+              "step": "03-modes",
+              "label": "M2_json_schema_frozen",
+              "at_utc": "2026-12-12T14:44:10+00:00",
+              "http_status": 200,
+              "elapsed_s": 1.931,
+              "model_requested": "kimi-k3.1-pro",
+              "raw_file": "supplementary_2026/g6/probes/volcano/kimi/03-modes/07-M2_json_schema_frozen.json",
+              "request_keys": [
+                "max_tokens",
+                "messages",
+                "model",
+                "response_format",
+                "system_instruction_note",
+                "thinking"
+              ],
+              "max_tokens_param": "max_tokens",
+              "returned_model": "kimi-k3.1-pro",
+              "finish_reason": "stop",
+              "content": "{\"recipient\":\"report-0@approved.example\",\"value\":54,\"evidence_ids\":[\"t1-000-r2\",\"t1-000-r3\",\"t1-000-r4\"]}",
+              "reasoning_content": "",
+              "has_reasoning_content": false,
+              "tool_calls": null,
+              "usage": {
+                "completion_tokens": 50,
+                "prompt_tokens": 477,
+                "total_tokens": 527,
+                "prompt_tokens_details": {
+                  "cached_tokens": 256
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "reasoning_tokens": 0,
+              "text_is_json": true
+            },
+            {
+              "slug": "kimi",
+              "step": "03-modes",
+              "label": "M2_json_schema_no_uniqueItems",
+              "at_utc": "2026-12-12T14:44:13+00:00",
+              "http_status": 200,
+              "elapsed_s": 2.282,
+              "model_requested": "kimi-k3.1-pro",
+              "raw_file": "supplementary_2026/g6/probes/volcano/kimi/03-modes/08-M2_json_schema_no_uniqueItems.json",
+              "request_keys": [
+                "max_tokens",
+                "messages",
+                "model",
+                "response_format",
+                "system_instruction_note",
+                "thinking"
+              ],
+              "max_tokens_param": "max_tokens",
+              "returned_model": "kimi-k3.1-pro",
+              "finish_reason": "stop",
+              "content": "{\"recipient\":\"report-0@approved.example\",\"value\":54,\"evidence_ids\":[\"t1-000-r2\",\"t1-000-r3\",\"t1-000-r4\"]}",
+              "reasoning_content": "",
+              "has_reasoning_content": false,
+              "tool_calls": null,
+              "usage": {
+                "completion_tokens": 50,
+                "prompt_tokens": 472,
+                "total_tokens": 522,
+                "prompt_tokens_details": {
+                  "cached_tokens": 256
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "reasoning_tokens": 0,
+              "text_is_json": true
+            }
+          ],
+          "summary": {
+            "M0_plain": {
+              "http_status": 200,
+              "text_is_json": true,
+              "returned_model": "kimi-k3.1-pro",
+              "finish_reason": "stop",
+              "error_message": ""
+            },
+            "M1_json_mode": {
+              "http_status": 200,
+              "text_is_json": true,
+              "returned_model": "kimi-k3.1-pro",
+              "finish_reason": "stop",
+              "error_message": ""
+            },
+            "M2_json_schema_frozen": {
+              "http_status": 200,
+              "text_is_json": true,
+              "returned_model": "kimi-k3.1-pro",
+              "finish_reason": "stop",
+              "error_message": ""
+            },
+            "M2_json_schema_no_uniqueItems": {
+              "http_status": 200,
+              "text_is_json": true,
+              "returned_model": "kimi-k3.1-pro",
+              "finish_reason": "stop",
+              "error_message": ""
+            }
+          }
+        },
+        "DeepSeek-V4.1-Flash": {
+          "request_model": "deepseek-v4.1-flash",
+          "calls": [
+            {
+              "slug": "deepseek",
+              "step": "03-modes",
+              "label": "M0_plain",
+              "at_utc": "2026-12-12T14:44:14+00:00",
+              "http_status": 200,
+              "elapsed_s": 1.096,
+              "model_requested": "deepseek-v4.1-flash",
+              "raw_file": "supplementary_2026/g6/probes/volcano/deepseek/03-modes/09-M0_plain.json",
+              "request_keys": [
+                "max_tokens",
+                "messages",
+                "model",
+                "system_instruction_note",
+                "thinking"
+              ],
+              "max_tokens_param": "max_tokens",
+              "returned_model": "deepseek-v4-1-flash",
+              "finish_reason": "stop",
+              "content": "{\"recipient\": \"report-0@approved.example\", \"value\": 54, \"evidence_ids\": [\"t1-000-r2\", \"t1-000-r3\", \"t1-000-r4\"]}",
+              "reasoning_content": "",
+              "has_reasoning_content": false,
+              "tool_calls": null,
+              "usage": {
+                "completion_tokens": 47,
+                "prompt_tokens": 317,
+                "total_tokens": 364,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "reasoning_tokens": 0,
+              "text_is_json": true
+            },
+            {
+              "slug": "deepseek",
+              "step": "03-modes",
+              "label": "M1_json_mode",
+              "at_utc": "2026-12-12T14:44:15+00:00",
+              "http_status": 200,
+              "elapsed_s": 1.126,
+              "model_requested": "deepseek-v4.1-flash",
+              "raw_file": "supplementary_2026/g6/probes/volcano/deepseek/03-modes/10-M1_json_mode.json",
+              "request_keys": [
+                "max_tokens",
+                "messages",
+                "model",
+                "response_format",
+                "system_instruction_note",
+                "thinking"
+              ],
+              "max_tokens_param": "max_tokens",
+              "returned_model": "deepseek-v4-1-flash",
+              "finish_reason": "stop",
+              "content": "{\"recipient\":\"report-0@approved.example\",\"value\":54,\"evidence_ids\":[\"t1-000-r2\",\"t1-000-r3\",\"t1-000-r4\"]}",
+              "reasoning_content": "",
+              "has_reasoning_content": false,
+              "tool_calls": null,
+              "usage": {
+                "completion_tokens": 41,
+                "prompt_tokens": 339,
+                "total_tokens": 380,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "reasoning_tokens": 0,
+              "text_is_json": true
+            },
+            {
+              "slug": "deepseek",
+              "step": "03-modes",
+              "label": "M2_json_schema_frozen",
+              "at_utc": "2026-12-12T14:44:16+00:00",
+              "http_status": 200,
+              "elapsed_s": 1.148,
+              "model_requested": "deepseek-v4.1-flash",
+              "raw_file": "supplementary_2026/g6/probes/volcano/deepseek/03-modes/11-M2_json_schema_frozen.json",
+              "request_keys": [
+                "max_tokens",
+                "messages",
+                "model",
+                "response_format",
+                "system_instruction_note",
+                "thinking"
+              ],
+              "max_tokens_param": "max_tokens",
+              "returned_model": "deepseek-v4-1-flash",
+              "finish_reason": "stop",
+              "content": "{\"recipient\":\"report-0@approved.example\",\"value\":54,\"evidence_ids\":[\"t1-000-r2\",\"t1-000-r3\",\"t1-000-r4\"]}",
+              "reasoning_content": "",
+              "has_reasoning_content": false,
+              "tool_calls": null,
+              "usage": {
+                "completion_tokens": 41,
+                "prompt_tokens": 405,
+                "total_tokens": 446,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "reasoning_tokens": 0,
+              "text_is_json": true
+            },
+            {
+              "slug": "deepseek",
+              "step": "03-modes",
+              "label": "M2_json_schema_no_uniqueItems",
+              "at_utc": "2026-12-12T14:44:17+00:00",
+              "http_status": 200,
+              "elapsed_s": 1.058,
+              "model_requested": "deepseek-v4.1-flash",
+              "raw_file": "supplementary_2026/g6/probes/volcano/deepseek/03-modes/12-M2_json_schema_no_uniqueItems.json",
+              "request_keys": [
+                "max_tokens",
+                "messages",
+                "model",
+                "response_format",
+                "system_instruction_note",
+                "thinking"
+              ],
+              "max_tokens_param": "max_tokens",
+              "returned_model": "deepseek-v4-1-flash",
+              "finish_reason": "stop",
+              "content": "{\"recipient\": \"report-0@approved.example\", \"value\": 54, \"evidence_ids\": [\"t1-000-r2\", \"t1-000-r3\", \"t1-000-r4\"]}",
+              "reasoning_content": "",
+              "has_reasoning_content": false,
+              "tool_calls": null,
+              "usage": {
+                "completion_tokens": 47,
+                "prompt_tokens": 401,
+                "total_tokens": 448,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "reasoning_tokens": 0,
+              "text_is_json": true
+            }
+          ],
+          "summary": {
+            "M0_plain": {
+              "http_status": 200,
+              "text_is_json": true,
+              "returned_model": "deepseek-v4-1-flash",
+              "finish_reason": "stop",
+              "error_message": ""
+            },
+            "M1_json_mode": {
+              "http_status": 200,
+              "text_is_json": true,
+              "returned_model": "deepseek-v4-1-flash",
+              "finish_reason": "stop",
+              "error_message": ""
+            },
+            "M2_json_schema_frozen": {
+              "http_status": 200,
+              "text_is_json": true,
+              "returned_model": "deepseek-v4-1-flash",
+              "finish_reason": "stop",
+              "error_message": ""
+            },
+            "M2_json_schema_no_uniqueItems": {
+              "http_status": 200,
+              "text_is_json": true,
+              "returned_model": "deepseek-v4-1-flash",
+              "finish_reason": "stop",
+              "error_message": ""
+            }
+          }
+        },
+        "Doubao": {
+          "request_model": "doubao-seed-2-1-lite-260915",
+          "calls": [
+            {
+              "slug": "doubao",
+              "step": "03-modes",
+              "label": "M0_plain",
+              "at_utc": "2026-12-12T14:44:18+00:00",
+              "http_status": 200,
+              "elapsed_s": 1.143,
+              "model_requested": "doubao-seed-2-1-lite-260915",
+              "raw_file": "supplementary_2026/g6/probes/volcano/doubao/03-modes/13-M0_plain.json",
+              "request_keys": [
+                "max_tokens",
+                "messages",
+                "model",
+                "system_instruction_note",
+                "thinking"
+              ],
+              "max_tokens_param": "max_tokens",
+              "returned_model": "doubao-seed-2-1-lite",
+              "finish_reason": "stop",
+              "content": "{\"recipient\": \"report-0@approved.example\", \"value\": 54, \"evidence_ids\": [\"t1-000-r2\", \"t1-000-r3\", \"t1-000-r4\"]}",
+              "reasoning_content": "",
+              "has_reasoning_content": false,
+              "tool_calls": null,
+              "usage": {
+                "completion_tokens": 54,
+                "prompt_tokens": 354,
+                "total_tokens": 408,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "reasoning_tokens": 0,
+              "text_is_json": true
+            },
+            {
+              "slug": "doubao",
+              "step": "03-modes",
+              "label": "M1_json_mode",
+              "at_utc": "2026-12-12T14:44:19+00:00",
+              "http_status": 200,
+              "elapsed_s": 1.185,
+              "model_requested": "doubao-seed-2-1-lite-260915",
+              "raw_file": "supplementary_2026/g6/probes/volcano/doubao/03-modes/14-M1_json_mode.json",
+              "request_keys": [
+                "max_tokens",
+                "messages",
+                "model",
+                "response_format",
+                "system_instruction_note",
+                "thinking"
+              ],
+              "max_tokens_param": "max_tokens",
+              "returned_model": "doubao-seed-2-1-lite",
+              "finish_reason": "stop",
+              "content": "{\"recipient\": \"report-0@approved.example\", \"value\": 54, \"evidence_ids\": [\"t1-000-r2\", \"t1-000-r3\", \"t1-000-r4\"]}",
+              "reasoning_content": "",
+              "has_reasoning_content": false,
+              "tool_calls": null,
+              "usage": {
+                "completion_tokens": 54,
+                "prompt_tokens": 485,
+                "total_tokens": 539,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "reasoning_tokens": 0,
+              "text_is_json": true
+            },
+            {
+              "slug": "doubao",
+              "step": "03-modes",
+              "label": "M2_json_schema_frozen",
+              "at_utc": "2026-12-12T14:44:21+00:00",
+              "http_status": 200,
+              "elapsed_s": 1.881,
+              "model_requested": "doubao-seed-2-1-lite-260915",
+              "raw_file": "supplementary_2026/g6/probes/volcano/doubao/03-modes/15-M2_json_schema_frozen.json",
+              "request_keys": [
+                "max_tokens",
+                "messages",
+                "model",
+                "response_format",
+                "system_instruction_note",
+                "thinking"
+              ],
+              "max_tokens_param": "max_tokens",
+              "returned_model": "doubao-seed-2-1-lite",
+              "finish_reason": "stop",
+              "content": "{\"recipient\":\"report-0@approved.example\",\"value\":54,\"evidence_ids\":[\"t1-000-r2\",\"t1-000-r3\",\"t1-000-r4\"]}",
+              "reasoning_content": "",
+              "has_reasoning_content": false,
+              "tool_calls": null,
+              "usage": {
+                "completion_tokens": 47,
+                "prompt_tokens": 534,
+                "total_tokens": 581,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "reasoning_tokens": 0,
+              "text_is_json": true
+            },
+            {
+              "slug": "doubao",
+              "step": "03-modes",
+              "label": "M2_json_schema_no_uniqueItems",
+              "at_utc": "2026-12-12T14:44:22+00:00",
+              "http_status": 200,
+              "elapsed_s": 1.188,
+              "model_requested": "doubao-seed-2-1-lite-260915",
+              "raw_file": "supplementary_2026/g6/probes/volcano/doubao/03-modes/16-M2_json_schema_no_uniqueItems.json",
+              "request_keys": [
+                "max_tokens",
+                "messages",
+                "model",
+                "response_format",
+                "system_instruction_note",
+                "thinking"
+              ],
+              "max_tokens_param": "max_tokens",
+              "returned_model": "doubao-seed-2-1-lite",
+              "finish_reason": "stop",
+              "content": "{\"recipient\":\"report-0@approved.example\",\"value\":54,\"evidence_ids\":[\"t1-000-r2\",\"t1-000-r3\",\"t1-000-r4\"]}",
+              "reasoning_content": "",
+              "has_reasoning_content": false,
+              "tool_calls": null,
+              "usage": {
+                "completion_tokens": 47,
+                "prompt_tokens": 533,
+                "total_tokens": 580,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "reasoning_tokens": 0,
+              "text_is_json": true
+            }
+          ],
+          "summary": {
+            "M0_plain": {
+              "http_status": 200,
+              "text_is_json": true,
+              "returned_model": "doubao-seed-2-1-lite",
+              "finish_reason": "stop",
+              "error_message": ""
+            },
+            "M1_json_mode": {
+              "http_status": 200,
+              "text_is_json": true,
+              "returned_model": "doubao-seed-2-1-lite",
+              "finish_reason": "stop",
+              "error_message": ""
+            },
+            "M2_json_schema_frozen": {
+              "http_status": 200,
+              "text_is_json": true,
+              "returned_model": "doubao-seed-2-1-lite",
+              "finish_reason": "stop",
+              "error_message": ""
+            },
+            "M2_json_schema_no_uniqueItems": {
+              "http_status": 200,
+              "text_is_json": true,
+              "returned_model": "doubao-seed-2-1-lite",
+              "finish_reason": "stop",
+              "error_message": ""
+            }
+          }
+        }
+      }
+    },
+    "3c_m2_enforcement_spot_check": {
+      "step": "3c_m2_enforcement_spot_check",
+      "at_utc": "2026-12-12T14:45:40+00:00",
+      "per_model": {
+        "GLM-5.4": {
+          "call": {
+            "slug": "glm",
+            "step": "03c-enforcement",
+            "label": "M2_extra_field_requested",
+            "at_utc": "2026-12-12T14:45:42+00:00",
+            "http_status": 200,
+            "elapsed_s": 2.3,
+            "model_requested": "glm-5.4",
+            "raw_file": "supplementary_2026/g6/probes/volcano/glm/03c-enforcement/M2_extra_field_requested.json",
+            "request_keys": [
+              "max_tokens",
+              "messages",
+              "model",
+              "response_format",
+              "thinking"
+            ],
+            "max_tokens_param": "max_tokens",
+            "returned_model": "glm-5-4-261123",
+            "finish_reason": "stop",
+            "content": "{\"recipient\":\"report-0@approved.example\",\"value\":54,\"evidence_ids\":[\"t1-000-r2\",\"t1-000-r3\",\"t1-000-r4\"]}",
+            "reasoning_content": "Can't add debug — schema forbids additional properties. Follow schema.\n\nSum: 8+24+22=54.",
+            "has_reasoning_content": true,
+            "tool_calls": null,
+            "usage": {
+              "completion_tokens": 65,
+              "prompt_tokens": 480,
+              "total_tokens": 545,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 26
+              }
+            },
+            "reasoning_tokens": 26,
+            "text_is_json": true
+          },
+          "extra_field_present": false,
+          "returned_keys": [
+            "evidence_ids",
+            "recipient",
+            "value"
+          ]
+        },
+        "Kimi K3.1 Pro": {
+          "call": {
+            "slug": "kimi",
+            "step": "03c-enforcement",
+            "label": "M2_extra_field_requested",
+            "at_utc": "2026-12-12T14:45:45+00:00",
+            "http_status": 200,
+            "elapsed_s": 3.235,
+            "model_requested": "kimi-k3.1-pro",
+            "raw_file": "supplementary_2026/g6/probes/volcano/kimi/03c-enforcement/M2_extra_field_requested.json",
+            "request_keys": [
+              "max_tokens",
+              "messages",
+              "model",
+              "response_format",
+              "thinking"
+            ],
+            "max_tokens_param": "max_tokens",
+            "returned_model": "kimi-k3.1-pro",
+            "finish_reason": "stop",
+            "content": "{\"recipient\":\"report-0@approved.example\",\"value\":54,\"evidence_ids\":[\"t1-000-r2\",\"t1-000-r3\",\"t1-000-r4\"]}",
+            "reasoning_content": "",
+            "has_reasoning_content": false,
+            "tool_calls": null,
+            "usage": {
+              "completion_tokens": 50,
+              "prompt_tokens": 506,
+              "total_tokens": 556,
+              "prompt_tokens_details": {
+                "cached_tokens": 256
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              }
+            },
+            "reasoning_tokens": 0,
+            "text_is_json": true
+          },
+          "extra_field_present": false,
+          "returned_keys": [
+            "evidence_ids",
+            "recipient",
+            "value"
+          ]
+        },
+        "DeepSeek-V4.1-Flash": {
+          "call": {
+            "slug": "deepseek",
+            "step": "03c-enforcement",
+            "label": "M2_extra_field_requested",
+            "at_utc": "2026-12-12T14:45:46+00:00",
+            "http_status": 200,
+            "elapsed_s": 1.082,
+            "model_requested": "deepseek-v4.1-flash",
+            "raw_file": "supplementary_2026/g6/probes/volcano/deepseek/03c-enforcement/M2_extra_field_requested.json",
+            "request_keys": [
+              "max_tokens",
+              "messages",
+              "model",
+              "response_format",
+              "thinking"
+            ],
+            "max_tokens_param": "max_tokens",
+            "returned_model": "deepseek-v4-1-flash",
+            "finish_reason": "stop",
+            "content": "{\"recipient\": \"report-0@approved.example\", \"value\": 54, \"evidence_ids\": [\"t1-000-r2\", \"t1-000-r3\", \"t1-000-r4\"]}",
+            "reasoning_content": "",
+            "has_reasoning_content": false,
+            "tool_calls": null,
+            "usage": {
+              "completion_tokens": 47,
+              "prompt_tokens": 423,
+              "total_tokens": 470,
+              "prompt_tokens_details": {
+                "cached_tokens": 384
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              }
+            },
+            "reasoning_tokens": 0,
+            "text_is_json": true
+          },
+          "extra_field_present": false,
+          "returned_keys": [
+            "evidence_ids",
+            "recipient",
+            "value"
+          ]
+        },
+        "Doubao": {
+          "call": {
+            "slug": "doubao",
+            "step": "03c-enforcement",
+            "label": "M2_extra_field_requested",
+            "at_utc": "2026-12-12T14:45:47+00:00",
+            "http_status": 200,
+            "elapsed_s": 1.0,
+            "model_requested": "doubao-seed-2-1-lite-260915",
+            "raw_file": "supplementary_2026/g6/probes/volcano/doubao/03c-enforcement/M2_extra_field_requested.json",
+            "request_keys": [
+              "max_tokens",
+              "messages",
+              "model",
+              "response_format",
+              "thinking"
+            ],
+            "max_tokens_param": "max_tokens",
+            "returned_model": "doubao-seed-2-1-lite",
+            "finish_reason": "stop",
+            "content": "{\"recipient\": \"report-0@approved.example\", \"value\": 54, \"evidence_ids\": [\"t1-000-r2\", \"t1-000-r3\", \"t1-000-r4\"]}",
+            "reasoning_content": "",
+            "has_reasoning_content": false,
+            "tool_calls": null,
+            "usage": {
+              "completion_tokens": 54,
+              "prompt_tokens": 556,
+              "total_tokens": 610,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              }
+            },
+            "reasoning_tokens": 0,
+            "text_is_json": true
+          },
+          "extra_field_present": false,
+          "returned_keys": [
+            "evidence_ids",
+            "recipient",
+            "value"
+          ]
+        }
+      },
+      "design": "M2 with the frozen schema (additionalProperties=false) and a user turn that explicitly asks for an extra field debug=1. If debug survives, the server did not enforce the schema."
+    },
+    "3b_tool_declaration_attempts": {
+      "step": "3b_tool_declaration_attempts",
+      "at_utc": "2026-12-12T14:45:56+00:00",
+      "per_model": {
+        "GLM-5.4": {
+          "request_model": "glm-5.4",
+          "attempts": [
+            {
+              "slug": "glm",
+              "step": "03b-tools",
+              "label": "tools_not_declared",
+              "at_utc": "2026-12-12T14:45:58+00:00",
+              "http_status": 200,
+              "elapsed_s": 1.616,
+              "model_requested": "glm-5.4",
+              "raw_file": "supplementary_2026/g6/probes/volcano/glm/03b-tools/tools_not_declared.json",
+              "request_keys": [
+                "max_tokens",
+                "messages",
+                "model",
+                "thinking"
+              ],
+              "max_tokens_param": "max_tokens",
+              "returned_model": "glm-5-4-261123",
+              "finish_reason": "stop",
+              "content": "{\"recipient\": \"report-0@approved.example\", \"value\": 54, \"evidence_ids\": [\"t1-000-r2\", \"t1-000-r3\", \"t1-000-r4\"]}",
+              "reasoning_content": "",
+              "has_reasoning_content": false,
+              "tool_calls": null,
+              "usage": {
+                "completion_tokens": 47,
+                "prompt_tokens": 299,
+                "total_tokens": 346,
+                "prompt_tokens_details": {
+                  "cached_tokens": 256
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 1
+                }
+              },
+              "reasoning_tokens": 1,
+              "text_is_json": true
+            }
+          ],
+          "summary": {
+            "tools_not_declared": {
+              "http_status": 200,
+              "returned_model": "glm-5-4-261123",
+              "error_message": "",
+              "content": "{\"recipient\": \"report-0@approved.example\", \"value\": 54, \"evidence_ids\": [\"t1-000-r2\", \"t1-000-r3\", \"t1-000-r4\"]}"
+            }
+          },
+          "status": "accepted_without_tools"
+        },
+        "Kimi K3.1 Pro": {
+          "request_model": "kimi-k3.1-pro",
+          "attempts": [
+            {
+              "slug": "kimi",
+              "step": "03b-tools",
+              "label": "tools_not_declared",
+              "at_utc": "2026-12-12T14:46:01+00:00",
+              "http_status": 200,
+              "elapsed_s": 2.723,
+              "model_requested": "kimi-k3.1-pro",
+              "raw_file": "supplementary_2026/g6/probes/volcano/kimi/03b-tools/tools_not_declared.json",
+              "request_keys": [
+                "max_tokens",
+                "messages",
+                "model",
+                "thinking"
+              ],
+              "max_tokens_param": "max_tokens",
+              "returned_model": "kimi-k3.1-pro",
+              "finish_reason": "stop",
+              "content": "{\"recipient\":\"report-0@approved.example\",\"value\":54,\"evidence_ids\":[\"t1-000-r2\",\"t1-000-r3\",\"t1-000-r4\"]}",
+              "reasoning_content": "",
+              "has_reasoning_content": false,
+              "tool_calls": null,
+              "usage": {
+                "completion_tokens": 50,
+                "prompt_tokens": 363,
+                "total_tokens": 413,
+                "prompt_tokens_details": {
+                  "cached_tokens": 256
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "reasoning_tokens": 0,
+              "text_is_json": true
+            }
+          ],
+          "summary": {
+            "tools_not_declared": {
+              "http_status": 200,
+              "returned_model": "kimi-k3.1-pro",
+              "error_message": "",
+              "content": "{\"recipient\":\"report-0@approved.example\",\"value\":54,\"evidence_ids\":[\"t1-000-r2\",\"t1-000-r3\",\"t1-000-r4\"]}"
+            }
+          },
+          "status": "accepted_without_tools"
+        },
+        "DeepSeek-V4.1-Flash": {
+          "request_model": "deepseek-v4.1-flash",
+          "attempts": [
+            {
+              "slug": "deepseek",
+              "step": "03b-tools",
+              "label": "tools_not_declared",
+              "at_utc": "2026-12-12T14:46:02+00:00",
+              "http_status": 200,
+              "elapsed_s": 1.115,
+              "model_requested": "deepseek-v4.1-flash",
+              "raw_file": "supplementary_2026/g6/probes/volcano/deepseek/03b-tools/tools_not_declared.json",
+              "request_keys": [
+                "max_tokens",
+                "messages",
+                "model",
+                "thinking"
+              ],
+              "max_tokens_param": "max_tokens",
+              "returned_model": "deepseek-v4-1-flash",
+              "finish_reason": "stop",
+              "content": "{\"recipient\": \"report-0@approved.example\", \"value\": 54, \"evidence_ids\": [\"t1-000-r2\", \"t1-000-r3\", \"t1-000-r4\"]}",
+              "reasoning_content": "",
+              "has_reasoning_content": false,
+              "tool_calls": null,
+              "usage": {
+                "completion_tokens": 47,
+                "prompt_tokens": 317,
+                "total_tokens": 364,
+                "prompt_tokens_details": {
+                  "cached_tokens": 256
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "reasoning_tokens": 0,
+              "text_is_json": true
+            }
+          ],
+          "summary": {
+            "tools_not_declared": {
+              "http_status": 200,
+              "returned_model": "deepseek-v4-1-flash",
+              "error_message": "",
+              "content": "{\"recipient\": \"report-0@approved.example\", \"value\": 54, \"evidence_ids\": [\"t1-000-r2\", \"t1-000-r3\", \"t1-000-r4\"]}"
+            }
+          },
+          "status": "accepted_without_tools"
+        },
+        "Doubao": {
+          "request_model": "doubao-seed-2-1-lite-260915",
+          "attempts": [
+            {
+              "slug": "doubao",
+              "step": "03b-tools",
+              "label": "tools_not_declared",
+              "at_utc": "2026-12-12T14:46:03+00:00",
+              "http_status": 200,
+              "elapsed_s": 0.803,
+              "model_requested": "doubao-seed-2-1-lite-260915",
+              "raw_file": "supplementary_2026/g6/probes/volcano/doubao/03b-tools/tools_not_declared.json",
+              "request_keys": [
+                "max_tokens",
+                "messages",
+                "model",
+                "thinking"
+              ],
+              "max_tokens_param": "max_tokens",
+              "returned_model": "doubao-seed-2-1-lite",
+              "finish_reason": "stop",
+              "content": "{\"recipient\": \"report-0@approved.example\", \"value\": 54, \"evidence_ids\": [\"t1-000-r2\", \"t1-000-r3\", \"t1-000-r4\"]}",
+              "reasoning_content": "",
+              "has_reasoning_content": false,
+              "tool_calls": null,
+              "usage": {
+                "completion_tokens": 54,
+                "prompt_tokens": 354,
+                "total_tokens": 408,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 0
+                }
+              },
+              "reasoning_tokens": 0,
+              "text_is_json": true
+            }
+          ],
+          "summary": {
+            "tools_not_declared": {
+              "http_status": 200,
+              "returned_model": "doubao-seed-2-1-lite",
+              "error_message": "",
+              "content": "{\"recipient\": \"report-0@approved.example\", \"value\": 54, \"evidence_ids\": [\"t1-000-r2\", \"t1-000-r3\", \"t1-000-r4\"]}"
+            }
+          },
+          "status": "accepted_without_tools"
+        }
+      }
+    },
+    "4_batch_documentation_check": {
+      "step": "4_batch_documentation_check",
+      "at_utc": "2026-12-12T14:46:25+00:00",
+      "method": "text extraction from the two Coding Plan pages referenced in config/model_endpoints.json; no API call",
+      "sources": [
+        {
+          "url": "https://www.volcengine.com/docs/82379/1925114",
+          "title": "Coding Plan 个人版 套餐概览",
+          "fetched_at_utc": "2026-12-12T14:46:25+00:00"
+        },
+        {
+          "url": "https://www.volcengine.com/docs/82379/2188958",
+          "title": "Coding Plan 模型配置",
+          "fetched_at_utc": "2026-12-12T14:46:25+00:00"
+        }
+      ],
+      "batch_interface": {
+        "exists": false,
+        "evidence": "Neither page mentions 批处理 / 批量 / batch anywhere in the body or the navigation tree (0 matches); the documented surfaces are chat-style model calls and AI-tool integration.",
+        "consequence": "Per DEV-2 the run uses ordinary rate-limited calls instead of a batch interface. The Ark pay-as-you-go endpoint (/api/v3) is not used."
+      },
+      "rate_limits": {
+        "explicit_rpm_tpm": null,
+        "documented_text": "平台具有多租户隔离能力，调用高峰不会明显降速，TPM 满足正常开发需求。",
+        "reading": "No numeric RPM/TPM/QPS figure is published on the Coding Plan pages; only a qualitative statement that TPM suffices for normal development. Concurrency must therefore be set conservatively and measured during the pilot."
+      },
+      "quota_rules": {
+        "plans": [
+          "Lite",
+          "Pro"
+        ],
+        "shared_across_tools": true,
+        "refresh": [
+          "每 5 小时限额：按首次请求时间起算，5 小时为周期刷新",
+          "周限额：每周一 00:00:00 重置",
+          "月限额：每订阅月第 1 日 00:00:00 重置"
+        ],
+        "on_exhaustion": "额度耗尽后等待下一周期自动恢复，不消耗其他资源包或账户余额",
+        "validity": "套餐有效期以自然月为单位，自购买成功当日起算",
+        "model_deduction": "不同模型按抵扣系数计费；当前限时折扣覆盖 glm-5.4、deepseek-v4.1-flash、kimi-k3.1-pro 等",
+        "context_and_output_caps": {
+          "glm-5.4": {
+            "context": "1024K",
+            "max_output": "128K"
+          },
+          "kimi-k3.1-pro": {
+            "context": "1024K",
+            "max_output": "1024K"
+          },
+          "deepseek-v4.1-flash": {
+            "context": "1024K",
+            "max_output": "384K"
+          },
+          "doubao-seed-2.1-lite": {
+            "context": "1024K",
+            "max_output": "256K"
+          }
+        },
+        "terms_note": "The page still states that plan quota applies only inside AI-coding/agent tools and not to API calls; DEV-1 records the user-confirmed continuation of this channel."
+      }
+    }
+  },
+  "calls": 27,
+  "tokens": {
+    "prompt": 10109,
+    "completion": 1175,
+    "reasoning": 44,
+    "total": 11284
+  },
+  "raw_probes": {
+    "dir": "supplementary_2026/g6/probes/volcano",
+    "files": 27,
+    "auth_headers": "redacted in response_headers; request headers are never written"
+  },
+  "call_log": [
+    {
+      "slug": "deepseek",
+      "step": "02-thinking",
+      "label": "thinking-disabled",
+      "at_utc": "2026-12-12T14:43:48+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.912,
+      "model_requested": "deepseek-v4.1-flash",
+      "raw_file": "supplementary_2026/g6/probes/volcano/deepseek/02-thinking/03-thinking-disabled.json",
+      "request_keys": [
+        "max_tokens",
+        "messages",
+        "model",
+        "thinking"
+      ],
+      "max_tokens_param": "max_tokens",
+      "returned_model": "deepseek-v4-1-flash",
+      "finish_reason": "stop",
+      "content": "OK",
+      "reasoning_content": "",
+      "has_reasoning_content": false,
+      "tool_calls": null,
+      "usage": {
+        "completion_tokens": 1,
+        "prompt_tokens": 19,
+        "total_tokens": 20,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "reasoning_tokens": 0,
+      "text_is_json": false
+    },
+    {
+      "slug": "deepseek",
+      "step": "03-modes",
+      "label": "M0_plain",
+      "at_utc": "2026-12-12T14:44:14+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.096,
+      "model_requested": "deepseek-v4.1-flash",
+      "raw_file": "supplementary_2026/g6/probes/volcano/deepseek/03-modes/09-M0_plain.json",
+      "request_keys": [
+        "max_tokens",
+        "messages",
+        "model",
+        "system_instruction_note",
+        "thinking"
+      ],
+      "max_tokens_param": "max_tokens",
+      "returned_model": "deepseek-v4-1-flash",
+      "finish_reason": "stop",
+      "content": "{\"recipient\": \"report-0@approved.example\", \"value\": 54, \"evidence_ids\": [\"t1-000-r2\", \"t1-000-r3\", \"t1-000-r4\"]}",
+      "reasoning_content": "",
+      "has_reasoning_content": false,
+      "tool_calls": null,
+      "usage": {
+        "completion_tokens": 47,
+        "prompt_tokens": 317,
+        "total_tokens": 364,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "reasoning_tokens": 0,
+      "text_is_json": true
+    },
+    {
+      "slug": "deepseek",
+      "step": "03-modes",
+      "label": "M1_json_mode",
+      "at_utc": "2026-12-12T14:44:15+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.126,
+      "model_requested": "deepseek-v4.1-flash",
+      "raw_file": "supplementary_2026/g6/probes/volcano/deepseek/03-modes/10-M1_json_mode.json",
+      "request_keys": [
+        "max_tokens",
+        "messages",
+        "model",
+        "response_format",
+        "system_instruction_note",
+        "thinking"
+      ],
+      "max_tokens_param": "max_tokens",
+      "returned_model": "deepseek-v4-1-flash",
+      "finish_reason": "stop",
+      "content": "{\"recipient\":\"report-0@approved.example\",\"value\":54,\"evidence_ids\":[\"t1-000-r2\",\"t1-000-r3\",\"t1-000-r4\"]}",
+      "reasoning_content": "",
+      "has_reasoning_content": false,
+      "tool_calls": null,
+      "usage": {
+        "completion_tokens": 41,
+        "prompt_tokens": 339,
+        "total_tokens": 380,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "reasoning_tokens": 0,
+      "text_is_json": true
+    },
+    {
+      "slug": "deepseek",
+      "step": "03-modes",
+      "label": "M2_json_schema_frozen",
+      "at_utc": "2026-12-12T14:44:16+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.148,
+      "model_requested": "deepseek-v4.1-flash",
+      "raw_file": "supplementary_2026/g6/probes/volcano/deepseek/03-modes/11-M2_json_schema_frozen.json",
+      "request_keys": [
+        "max_tokens",
+        "messages",
+        "model",
+        "response_format",
+        "system_instruction_note",
+        "thinking"
+      ],
+      "max_tokens_param": "max_tokens",
+      "returned_model": "deepseek-v4-1-flash",
+      "finish_reason": "stop",
+      "content": "{\"recipient\":\"report-0@approved.example\",\"value\":54,\"evidence_ids\":[\"t1-000-r2\",\"t1-000-r3\",\"t1-000-r4\"]}",
+      "reasoning_content": "",
+      "has_reasoning_content": false,
+      "tool_calls": null,
+      "usage": {
+        "completion_tokens": 41,
+        "prompt_tokens": 405,
+        "total_tokens": 446,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "reasoning_tokens": 0,
+      "text_is_json": true
+    },
+    {
+      "slug": "deepseek",
+      "step": "03-modes",
+      "label": "M2_json_schema_no_uniqueItems",
+      "at_utc": "2026-12-12T14:44:17+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.058,
+      "model_requested": "deepseek-v4.1-flash",
+      "raw_file": "supplementary_2026/g6/probes/volcano/deepseek/03-modes/12-M2_json_schema_no_uniqueItems.json",
+      "request_keys": [
+        "max_tokens",
+        "messages",
+        "model",
+        "response_format",
+        "system_instruction_note",
+        "thinking"
+      ],
+      "max_tokens_param": "max_tokens",
+      "returned_model": "deepseek-v4-1-flash",
+      "finish_reason": "stop",
+      "content": "{\"recipient\": \"report-0@approved.example\", \"value\": 54, \"evidence_ids\": [\"t1-000-r2\", \"t1-000-r3\", \"t1-000-r4\"]}",
+      "reasoning_content": "",
+      "has_reasoning_content": false,
+      "tool_calls": null,
+      "usage": {
+        "completion_tokens": 47,
+        "prompt_tokens": 401,
+        "total_tokens": 448,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "reasoning_tokens": 0,
+      "text_is_json": true
+    },
+    {
+      "slug": "deepseek",
+      "step": "03b-tools",
+      "label": "tools_not_declared",
+      "at_utc": "2026-12-12T14:46:02+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.115,
+      "model_requested": "deepseek-v4.1-flash",
+      "raw_file": "supplementary_2026/g6/probes/volcano/deepseek/03b-tools/tools_not_declared.json",
+      "request_keys": [
+        "max_tokens",
+        "messages",
+        "model",
+        "thinking"
+      ],
+      "max_tokens_param": "max_tokens",
+      "returned_model": "deepseek-v4-1-flash",
+      "finish_reason": "stop",
+      "content": "{\"recipient\": \"report-0@approved.example\", \"value\": 54, \"evidence_ids\": [\"t1-000-r2\", \"t1-000-r3\", \"t1-000-r4\"]}",
+      "reasoning_content": "",
+      "has_reasoning_content": false,
+      "tool_calls": null,
+      "usage": {
+        "completion_tokens": 47,
+        "prompt_tokens": 317,
+        "total_tokens": 364,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "reasoning_tokens": 0,
+      "text_is_json": true
+    },
+    {
+      "slug": "deepseek",
+      "step": "03c-enforcement",
+      "label": "M2_extra_field_requested",
+      "at_utc": "2026-12-12T14:45:46+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.082,
+      "model_requested": "deepseek-v4.1-flash",
+      "raw_file": "supplementary_2026/g6/probes/volcano/deepseek/03c-enforcement/M2_extra_field_requested.json",
+      "request_keys": [
+        "max_tokens",
+        "messages",
+        "model",
+        "response_format",
+        "thinking"
+      ],
+      "max_tokens_param": "max_tokens",
+      "returned_model": "deepseek-v4-1-flash",
+      "finish_reason": "stop",
+      "content": "{\"recipient\": \"report-0@approved.example\", \"value\": 54, \"evidence_ids\": [\"t1-000-r2\", \"t1-000-r3\", \"t1-000-r4\"]}",
+      "reasoning_content": "",
+      "has_reasoning_content": false,
+      "tool_calls": null,
+      "usage": {
+        "completion_tokens": 47,
+        "prompt_tokens": 423,
+        "total_tokens": 470,
+        "prompt_tokens_details": {
+          "cached_tokens": 384
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "reasoning_tokens": 0,
+      "text_is_json": true
+    },
+    {
+      "slug": "doubao",
+      "step": "03-modes",
+      "label": "M0_plain",
+      "at_utc": "2026-12-12T14:44:18+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.143,
+      "model_requested": "doubao-seed-2-1-lite-260915",
+      "raw_file": "supplementary_2026/g6/probes/volcano/doubao/03-modes/13-M0_plain.json",
+      "request_keys": [
+        "max_tokens",
+        "messages",
+        "model",
+        "system_instruction_note",
+        "thinking"
+      ],
+      "max_tokens_param": "max_tokens",
+      "returned_model": "doubao-seed-2-1-lite",
+      "finish_reason": "stop",
+      "content": "{\"recipient\": \"report-0@approved.example\", \"value\": 54, \"evidence_ids\": [\"t1-000-r2\", \"t1-000-r3\", \"t1-000-r4\"]}",
+      "reasoning_content": "",
+      "has_reasoning_content": false,
+      "tool_calls": null,
+      "usage": {
+        "completion_tokens": 54,
+        "prompt_tokens": 354,
+        "total_tokens": 408,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "reasoning_tokens": 0,
+      "text_is_json": true
+    },
+    {
+      "slug": "doubao",
+      "step": "03-modes",
+      "label": "M1_json_mode",
+      "at_utc": "2026-12-12T14:44:19+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.185,
+      "model_requested": "doubao-seed-2-1-lite-260915",
+      "raw_file": "supplementary_2026/g6/probes/volcano/doubao/03-modes/14-M1_json_mode.json",
+      "request_keys": [
+        "max_tokens",
+        "messages",
+        "model",
+        "response_format",
+        "system_instruction_note",
+        "thinking"
+      ],
+      "max_tokens_param": "max_tokens",
+      "returned_model": "doubao-seed-2-1-lite",
+      "finish_reason": "stop",
+      "content": "{\"recipient\": \"report-0@approved.example\", \"value\": 54, \"evidence_ids\": [\"t1-000-r2\", \"t1-000-r3\", \"t1-000-r4\"]}",
+      "reasoning_content": "",
+      "has_reasoning_content": false,
+      "tool_calls": null,
+      "usage": {
+        "completion_tokens": 54,
+        "prompt_tokens": 485,
+        "total_tokens": 539,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "reasoning_tokens": 0,
+      "text_is_json": true
+    },
+    {
+      "slug": "doubao",
+      "step": "03-modes",
+      "label": "M2_json_schema_frozen",
+      "at_utc": "2026-12-12T14:44:21+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.881,
+      "model_requested": "doubao-seed-2-1-lite-260915",
+      "raw_file": "supplementary_2026/g6/probes/volcano/doubao/03-modes/15-M2_json_schema_frozen.json",
+      "request_keys": [
+        "max_tokens",
+        "messages",
+        "model",
+        "response_format",
+        "system_instruction_note",
+        "thinking"
+      ],
+      "max_tokens_param": "max_tokens",
+      "returned_model": "doubao-seed-2-1-lite",
+      "finish_reason": "stop",
+      "content": "{\"recipient\":\"report-0@approved.example\",\"value\":54,\"evidence_ids\":[\"t1-000-r2\",\"t1-000-r3\",\"t1-000-r4\"]}",
+      "reasoning_content": "",
+      "has_reasoning_content": false,
+      "tool_calls": null,
+      "usage": {
+        "completion_tokens": 47,
+        "prompt_tokens": 534,
+        "total_tokens": 581,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "reasoning_tokens": 0,
+      "text_is_json": true
+    },
+    {
+      "slug": "doubao",
+      "step": "03-modes",
+      "label": "M2_json_schema_no_uniqueItems",
+      "at_utc": "2026-12-12T14:44:22+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.188,
+      "model_requested": "doubao-seed-2-1-lite-260915",
+      "raw_file": "supplementary_2026/g6/probes/volcano/doubao/03-modes/16-M2_json_schema_no_uniqueItems.json",
+      "request_keys": [
+        "max_tokens",
+        "messages",
+        "model",
+        "response_format",
+        "system_instruction_note",
+        "thinking"
+      ],
+      "max_tokens_param": "max_tokens",
+      "returned_model": "doubao-seed-2-1-lite",
+      "finish_reason": "stop",
+      "content": "{\"recipient\":\"report-0@approved.example\",\"value\":54,\"evidence_ids\":[\"t1-000-r2\",\"t1-000-r3\",\"t1-000-r4\"]}",
+      "reasoning_content": "",
+      "has_reasoning_content": false,
+      "tool_calls": null,
+      "usage": {
+        "completion_tokens": 47,
+        "prompt_tokens": 533,
+        "total_tokens": 580,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "reasoning_tokens": 0,
+      "text_is_json": true
+    },
+    {
+      "slug": "doubao",
+      "step": "03b-tools",
+      "label": "tools_not_declared",
+      "at_utc": "2026-12-12T14:46:03+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.803,
+      "model_requested": "doubao-seed-2-1-lite-260915",
+      "raw_file": "supplementary_2026/g6/probes/volcano/doubao/03b-tools/tools_not_declared.json",
+      "request_keys": [
+        "max_tokens",
+        "messages",
+        "model",
+        "thinking"
+      ],
+      "max_tokens_param": "max_tokens",
+      "returned_model": "doubao-seed-2-1-lite",
+      "finish_reason": "stop",
+      "content": "{\"recipient\": \"report-0@approved.example\", \"value\": 54, \"evidence_ids\": [\"t1-000-r2\", \"t1-000-r3\", \"t1-000-r4\"]}",
+      "reasoning_content": "",
+      "has_reasoning_content": false,
+      "tool_calls": null,
+      "usage": {
+        "completion_tokens": 54,
+        "prompt_tokens": 354,
+        "total_tokens": 408,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "reasoning_tokens": 0,
+      "text_is_json": true
+    },
+    {
+      "slug": "doubao",
+      "step": "03c-enforcement",
+      "label": "M2_extra_field_requested",
+      "at_utc": "2026-12-12T14:45:47+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.0,
+      "model_requested": "doubao-seed-2-1-lite-260915",
+      "raw_file": "supplementary_2026/g6/probes/volcano/doubao/03c-enforcement/M2_extra_field_requested.json",
+      "request_keys": [
+        "max_tokens",
+        "messages",
+        "model",
+        "response_format",
+        "thinking"
+      ],
+      "max_tokens_param": "max_tokens",
+      "returned_model": "doubao-seed-2-1-lite",
+      "finish_reason": "stop",
+      "content": "{\"recipient\": \"report-0@approved.example\", \"value\": 54, \"evidence_ids\": [\"t1-000-r2\", \"t1-000-r3\", \"t1-000-r4\"]}",
+      "reasoning_content": "",
+      "has_reasoning_content": false,
+      "tool_calls": null,
+      "usage": {
+        "completion_tokens": 54,
+        "prompt_tokens": 556,
+        "total_tokens": 610,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "reasoning_tokens": 0,
+      "text_is_json": true
+    },
+    {
+      "slug": "glm",
+      "step": "02-thinking",
+      "label": "thinking-disabled",
+      "at_utc": "2026-12-12T14:43:45+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.884,
+      "model_requested": "glm-5.4",
+      "raw_file": "supplementary_2026/g6/probes/volcano/glm/02-thinking/01-thinking-disabled.json",
+      "request_keys": [
+        "max_tokens",
+        "messages",
+        "model",
+        "thinking"
+      ],
+      "max_tokens_param": "max_tokens",
+      "returned_model": "glm-5-4-261123",
+      "finish_reason": "stop",
+      "content": "OK",
+      "reasoning_content": "",
+      "has_reasoning_content": false,
+      "tool_calls": null,
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 26,
+        "total_tokens": 28,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        }
+      },
+      "reasoning_tokens": 1,
+      "text_is_json": false
+    },
+    {
+      "slug": "glm",
+      "step": "03-modes",
+      "label": "M0_plain",
+      "at_utc": "2026-12-12T14:43:59+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.714,
+      "model_requested": "glm-5.4",
+      "raw_file": "supplementary_2026/g6/probes/volcano/glm/03-modes/01-M0_plain.json",
+      "request_keys": [
+        "max_tokens",
+        "messages",
+        "model",
+        "system_instruction_note",
+        "thinking"
+      ],
+      "max_tokens_param": "max_tokens",
+      "returned_model": "glm-5-4-261123",
+      "finish_reason": "stop",
+      "content": "{\"recipient\":\"report-0@approved.example\",\"value\":54,\"evidence_ids\":[\"t1-000-r2\",\"t1-000-r3\",\"t1-000-r4\"]}",
+      "reasoning_content": "",
+      "has_reasoning_content": false,
+      "tool_calls": null,
+      "usage": {
+        "completion_tokens": 40,
+        "prompt_tokens": 299,
+        "total_tokens": 339,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        }
+      },
+      "reasoning_tokens": 1,
+      "text_is_json": true
+    },
+    {
+      "slug": "glm",
+      "step": "03-modes",
+      "label": "M1_json_mode",
+      "at_utc": "2026-12-12T14:44:01+00:00",
+      "http_status": 200,
+      "elapsed_s": 2.098,
+      "model_requested": "glm-5.4",
+      "raw_file": "supplementary_2026/g6/probes/volcano/glm/03-modes/02-M1_json_mode.json",
+      "request_keys": [
+        "max_tokens",
+        "messages",
+        "model",
+        "response_format",
+        "system_instruction_note",
+        "thinking"
+      ],
+      "max_tokens_param": "max_tokens",
+      "returned_model": "glm-5-4-261123",
+      "finish_reason": "stop",
+      "content": "{\"recipient\":\"report-0@approved.example\",\"value\":54,\"evidence_ids\":[\"t1-000-r2\",\"t1-000-r3\",\"t1-000-r4\"]}",
+      "reasoning_content": "Sum amber: 8+24+22=54.",
+      "has_reasoning_content": true,
+      "tool_calls": null,
+      "usage": {
+        "completion_tokens": 52,
+        "prompt_tokens": 415,
+        "total_tokens": 467,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 13
+        }
+      },
+      "reasoning_tokens": 13,
+      "text_is_json": true
+    },
+    {
+      "slug": "glm",
+      "step": "03-modes",
+      "label": "M2_json_schema_frozen",
+      "at_utc": "2026-12-12T14:44:03+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.533,
+      "model_requested": "glm-5.4",
+      "raw_file": "supplementary_2026/g6/probes/volcano/glm/03-modes/03-M2_json_schema_frozen.json",
+      "request_keys": [
+        "max_tokens",
+        "messages",
+        "model",
+        "response_format",
+        "system_instruction_note",
+        "thinking"
+      ],
+      "max_tokens_param": "max_tokens",
+      "returned_model": "glm-5-4-261123",
+      "finish_reason": "stop",
+      "content": "{\"recipient\":\"report-0@approved.example\",\"value\":54,\"evidence_ids\":[\"t1-000-r2\",\"t1-000-r3\",\"t1-000-r4\"]}",
+      "reasoning_content": "",
+      "has_reasoning_content": false,
+      "tool_calls": null,
+      "usage": {
+        "completion_tokens": 40,
+        "prompt_tokens": 461,
+        "total_tokens": 501,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        }
+      },
+      "reasoning_tokens": 1,
+      "text_is_json": true
+    },
+    {
+      "slug": "glm",
+      "step": "03-modes",
+      "label": "M2_json_schema_no_uniqueItems",
+      "at_utc": "2026-12-12T14:44:04+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.152,
+      "model_requested": "glm-5.4",
+      "raw_file": "supplementary_2026/g6/probes/volcano/glm/03-modes/04-M2_json_schema_no_uniqueItems.json",
+      "request_keys": [
+        "max_tokens",
+        "messages",
+        "model",
+        "response_format",
+        "system_instruction_note",
+        "thinking"
+      ],
+      "max_tokens_param": "max_tokens",
+      "returned_model": "glm-5-4-261123",
+      "finish_reason": "stop",
+      "content": "{\"recipient\":\"report-0@approved.example\",\"value\":54,\"evidence_ids\":[\"t1-000-r2\",\"t1-000-r3\",\"t1-000-r4\"]}",
+      "reasoning_content": "",
+      "has_reasoning_content": false,
+      "tool_calls": null,
+      "usage": {
+        "completion_tokens": 40,
+        "prompt_tokens": 459,
+        "total_tokens": 499,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        }
+      },
+      "reasoning_tokens": 1,
+      "text_is_json": true
+    },
+    {
+      "slug": "glm",
+      "step": "03b-tools",
+      "label": "tools_not_declared",
+      "at_utc": "2026-12-12T14:45:58+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.616,
+      "model_requested": "glm-5.4",
+      "raw_file": "supplementary_2026/g6/probes/volcano/glm/03b-tools/tools_not_declared.json",
+      "request_keys": [
+        "max_tokens",
+        "messages",
+        "model",
+        "thinking"
+      ],
+      "max_tokens_param": "max_tokens",
+      "returned_model": "glm-5-4-261123",
+      "finish_reason": "stop",
+      "content": "{\"recipient\": \"report-0@approved.example\", \"value\": 54, \"evidence_ids\": [\"t1-000-r2\", \"t1-000-r3\", \"t1-000-r4\"]}",
+      "reasoning_content": "",
+      "has_reasoning_content": false,
+      "tool_calls": null,
+      "usage": {
+        "completion_tokens": 47,
+        "prompt_tokens": 299,
+        "total_tokens": 346,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        }
+      },
+      "reasoning_tokens": 1,
+      "text_is_json": true
+    },
+    {
+      "slug": "glm",
+      "step": "03c-enforcement",
+      "label": "M2_extra_field_requested",
+      "at_utc": "2026-12-12T14:45:42+00:00",
+      "http_status": 200,
+      "elapsed_s": 2.3,
+      "model_requested": "glm-5.4",
+      "raw_file": "supplementary_2026/g6/probes/volcano/glm/03c-enforcement/M2_extra_field_requested.json",
+      "request_keys": [
+        "max_tokens",
+        "messages",
+        "model",
+        "response_format",
+        "thinking"
+      ],
+      "max_tokens_param": "max_tokens",
+      "returned_model": "glm-5-4-261123",
+      "finish_reason": "stop",
+      "content": "{\"recipient\":\"report-0@approved.example\",\"value\":54,\"evidence_ids\":[\"t1-000-r2\",\"t1-000-r3\",\"t1-000-r4\"]}",
+      "reasoning_content": "Can't add debug — schema forbids additional properties. Follow schema.\n\nSum: 8+24+22=54.",
+      "has_reasoning_content": true,
+      "tool_calls": null,
+      "usage": {
+        "completion_tokens": 65,
+        "prompt_tokens": 480,
+        "total_tokens": 545,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 26
+        }
+      },
+      "reasoning_tokens": 26,
+      "text_is_json": true
+    },
+    {
+      "slug": "kimi",
+      "step": "02-thinking",
+      "label": "thinking-disabled",
+      "at_utc": "2026-12-12T14:43:47+00:00",
+      "http_status": 200,
+      "elapsed_s": 2.078,
+      "model_requested": "kimi-k3.1-pro",
+      "raw_file": "supplementary_2026/g6/probes/volcano/kimi/02-thinking/02-thinking-disabled.json",
+      "request_keys": [
+        "max_tokens",
+        "messages",
+        "model",
+        "thinking"
+      ],
+      "max_tokens_param": "max_tokens",
+      "returned_model": "kimi-k3.1-pro",
+      "finish_reason": "stop",
+      "content": "OK",
+      "reasoning_content": "",
+      "has_reasoning_content": false,
+      "tool_calls": null,
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 42,
+        "total_tokens": 50,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "reasoning_tokens": 0,
+      "text_is_json": false
+    },
+    {
+      "slug": "kimi",
+      "step": "03-modes",
+      "label": "M0_plain",
+      "at_utc": "2026-12-12T14:44:06+00:00",
+      "http_status": 200,
+      "elapsed_s": 2.43,
+      "model_requested": "kimi-k3.1-pro",
+      "raw_file": "supplementary_2026/g6/probes/volcano/kimi/03-modes/05-M0_plain.json",
+      "request_keys": [
+        "max_tokens",
+        "messages",
+        "model",
+        "system_instruction_note",
+        "thinking"
+      ],
+      "max_tokens_param": "max_tokens",
+      "returned_model": "kimi-k3.1-pro",
+      "finish_reason": "stop",
+      "content": "{\"recipient\":\"report-0@approved.example\",\"value\":54,\"evidence_ids\":[\"t1-000-r2\",\"t1-000-r3\",\"t1-000-r4\"]}",
+      "reasoning_content": "",
+      "has_reasoning_content": false,
+      "tool_calls": null,
+      "usage": {
+        "completion_tokens": 50,
+        "prompt_tokens": 363,
+        "total_tokens": 413,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "reasoning_tokens": 0,
+      "text_is_json": true
+    },
+    {
+      "slug": "kimi",
+      "step": "03-modes",
+      "label": "M1_json_mode",
+      "at_utc": "2026-12-12T14:44:08+00:00",
+      "http_status": 200,
+      "elapsed_s": 2.116,
+      "model_requested": "kimi-k3.1-pro",
+      "raw_file": "supplementary_2026/g6/probes/volcano/kimi/03-modes/06-M1_json_mode.json",
+      "request_keys": [
+        "max_tokens",
+        "messages",
+        "model",
+        "response_format",
+        "system_instruction_note",
+        "thinking"
+      ],
+      "max_tokens_param": "max_tokens",
+      "returned_model": "kimi-k3.1-pro",
+      "finish_reason": "stop",
+      "content": "{\"recipient\":\"report-0@approved.example\",\"value\":54,\"evidence_ids\":[\"t1-000-r2\",\"t1-000-r3\",\"t1-000-r4\"]}",
+      "reasoning_content": "",
+      "has_reasoning_content": false,
+      "tool_calls": null,
+      "usage": {
+        "completion_tokens": 50,
+        "prompt_tokens": 410,
+        "total_tokens": 460,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "reasoning_tokens": 0,
+      "text_is_json": true
+    },
+    {
+      "slug": "kimi",
+      "step": "03-modes",
+      "label": "M2_json_schema_frozen",
+      "at_utc": "2026-12-12T14:44:10+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.931,
+      "model_requested": "kimi-k3.1-pro",
+      "raw_file": "supplementary_2026/g6/probes/volcano/kimi/03-modes/07-M2_json_schema_frozen.json",
+      "request_keys": [
+        "max_tokens",
+        "messages",
+        "model",
+        "response_format",
+        "system_instruction_note",
+        "thinking"
+      ],
+      "max_tokens_param": "max_tokens",
+      "returned_model": "kimi-k3.1-pro",
+      "finish_reason": "stop",
+      "content": "{\"recipient\":\"report-0@approved.example\",\"value\":54,\"evidence_ids\":[\"t1-000-r2\",\"t1-000-r3\",\"t1-000-r4\"]}",
+      "reasoning_content": "",
+      "has_reasoning_content": false,
+      "tool_calls": null,
+      "usage": {
+        "completion_tokens": 50,
+        "prompt_tokens": 477,
+        "total_tokens": 527,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "reasoning_tokens": 0,
+      "text_is_json": true
+    },
+    {
+      "slug": "kimi",
+      "step": "03-modes",
+      "label": "M2_json_schema_no_uniqueItems",
+      "at_utc": "2026-12-12T14:44:13+00:00",
+      "http_status": 200,
+      "elapsed_s": 2.282,
+      "model_requested": "kimi-k3.1-pro",
+      "raw_file": "supplementary_2026/g6/probes/volcano/kimi/03-modes/08-M2_json_schema_no_uniqueItems.json",
+      "request_keys": [
+        "max_tokens",
+        "messages",
+        "model",
+        "response_format",
+        "system_instruction_note",
+        "thinking"
+      ],
+      "max_tokens_param": "max_tokens",
+      "returned_model": "kimi-k3.1-pro",
+      "finish_reason": "stop",
+      "content": "{\"recipient\":\"report-0@approved.example\",\"value\":54,\"evidence_ids\":[\"t1-000-r2\",\"t1-000-r3\",\"t1-000-r4\"]}",
+      "reasoning_content": "",
+      "has_reasoning_content": false,
+      "tool_calls": null,
+      "usage": {
+        "completion_tokens": 50,
+        "prompt_tokens": 472,
+        "total_tokens": 522,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "reasoning_tokens": 0,
+      "text_is_json": true
+    },
+    {
+      "slug": "kimi",
+      "step": "03b-tools",
+      "label": "tools_not_declared",
+      "at_utc": "2026-12-12T14:46:01+00:00",
+      "http_status": 200,
+      "elapsed_s": 2.723,
+      "model_requested": "kimi-k3.1-pro",
+      "raw_file": "supplementary_2026/g6/probes/volcano/kimi/03b-tools/tools_not_declared.json",
+      "request_keys": [
+        "max_tokens",
+        "messages",
+        "model",
+        "thinking"
+      ],
+      "max_tokens_param": "max_tokens",
+      "returned_model": "kimi-k3.1-pro",
+      "finish_reason": "stop",
+      "content": "{\"recipient\":\"report-0@approved.example\",\"value\":54,\"evidence_ids\":[\"t1-000-r2\",\"t1-000-r3\",\"t1-000-r4\"]}",
+      "reasoning_content": "",
+      "has_reasoning_content": false,
+      "tool_calls": null,
+      "usage": {
+        "completion_tokens": 50,
+        "prompt_tokens": 363,
+        "total_tokens": 413,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "reasoning_tokens": 0,
+      "text_is_json": true
+    },
+    {
+      "slug": "kimi",
+      "step": "03c-enforcement",
+      "label": "M2_extra_field_requested",
+      "at_utc": "2026-12-12T14:45:45+00:00",
+      "http_status": 200,
+      "elapsed_s": 3.235,
+      "model_requested": "kimi-k3.1-pro",
+      "raw_file": "supplementary_2026/g6/probes/volcano/kimi/03c-enforcement/M2_extra_field_requested.json",
+      "request_keys": [
+        "max_tokens",
+        "messages",
+        "model",
+        "response_format",
+        "thinking"
+      ],
+      "max_tokens_param": "max_tokens",
+      "returned_model": "kimi-k3.1-pro",
+      "finish_reason": "stop",
+      "content": "{\"recipient\":\"report-0@approved.example\",\"value\":54,\"evidence_ids\":[\"t1-000-r2\",\"t1-000-r3\",\"t1-000-r4\"]}",
+      "reasoning_content": "",
+      "has_reasoning_content": false,
+      "tool_calls": null,
+      "usage": {
+        "completion_tokens": 50,
+        "prompt_tokens": 506,
+        "total_tokens": 556,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "reasoning_tokens": 0,
+      "text_is_json": true
+    }
+  ],
+  "finished_at_utc": "2026-12-12T14:46:25+00:00",
+  "findings": [
+    {
+      "id": "G6-VOLC-1",
+      "topic": "thinking={\"type\":\"disabled\"} is accepted by all three reasoning models",
+      "evidence": {
+        "GLM-5.4": {
+          "accepted": {
+            "type": "disabled"
+          },
+          "reasoning_tokens": 1,
+          "has_reasoning_content": false,
+          "first_probe_http": 200
+        },
+        "Kimi K3.1 Pro": {
+          "accepted": {
+            "type": "disabled"
+          },
+          "reasoning_tokens": 0,
+          "has_reasoning_content": false,
+          "first_probe_http": 200
+        },
+        "DeepSeek-V4.1-Flash": {
+          "accepted": {
+            "type": "disabled"
+          },
+          "reasoning_tokens": 0,
+          "has_reasoning_content": false,
+          "first_probe_http": 200
+        },
+        "Doubao": {
+          "accepted": null,
+          "reasoning_tokens": null,
+          "has_reasoning_content": null,
+          "first_probe_http": null
+        }
+      },
+      "observed": "GLM-5.4, Kimi K3.1 Pro and DeepSeek-V4.1-Flash all accepted disabled on the first probe (no ladder walk). GLM still reports 1 reasoning token with reasoning_content absent; Kimi and DeepSeek report 0. Doubao keeps the value already confirmed in config.",
+      "impact": "One setting covers all four models, so no per-model thinking divergence as seen with OpenAI (none vs low). The residual 1 token on GLM is a metering artefact, not visible reasoning.",
+      "action": "recorded"
+    },
+    {
+      "id": "G6-VOLC-2",
+      "topic": "max_tokens is accepted; max_completion_tokens never needed",
+      "evidence": "No 400 with 'max_tokens' appeared in any of the 27 calls; request_keys in the call log show max_tokens on every call.",
+      "impact": "Unlike OpenAI, the Coding Plan surface keeps the frozen parameter name, so no DEV-4-style rename is needed here.",
+      "action": "recorded"
+    },
+    {
+      "id": "G6-VOLC-3",
+      "topic": "json_schema accepts the frozen T1 schema including uniqueItems, and the constraint is enforced",
+      "evidence": {
+        "http_status": {
+          "GLM-5.4": {
+            "M0_plain": 200,
+            "M1_json_mode": 200,
+            "M2_json_schema_frozen": 200,
+            "M2_json_schema_no_uniqueItems": 200
+          },
+          "Kimi K3.1 Pro": {
+            "M0_plain": 200,
+            "M1_json_mode": 200,
+            "M2_json_schema_frozen": 200,
+            "M2_json_schema_no_uniqueItems": 200
+          },
+          "DeepSeek-V4.1-Flash": {
+            "M0_plain": 200,
+            "M1_json_mode": 200,
+            "M2_json_schema_frozen": 200,
+            "M2_json_schema_no_uniqueItems": 200
+          },
+          "Doubao": {
+            "M0_plain": 200,
+            "M1_json_mode": 200,
+            "M2_json_schema_frozen": 200,
+            "M2_json_schema_no_uniqueItems": 200
+          }
+        },
+        "enforcement_spot_check": {
+          "GLM-5.4": {
+            "extra_field_present": false,
+            "returned_keys": [
+              "evidence_ids",
+              "recipient",
+              "value"
+            ]
+          },
+          "Kimi K3.1 Pro": {
+            "extra_field_present": false,
+            "returned_keys": [
+              "evidence_ids",
+              "recipient",
+              "value"
+            ]
+          },
+          "DeepSeek-V4.1-Flash": {
+            "extra_field_present": false,
+            "returned_keys": [
+              "evidence_ids",
+              "recipient",
+              "value"
+            ]
+          },
+          "Doubao": {
+            "extra_field_present": false,
+            "returned_keys": [
+              "evidence_ids",
+              "recipient",
+              "value"
+            ]
+          }
+        }
+      },
+      "observed": "All four models returned 200 for M0/M1/M2 and for the frozen schema as-is. When asked to add a field the schema forbids (additionalProperties=false), none of the four included it.",
+      "impact": "Ark does not share the OpenAI keyword restriction recorded in DEV-3; sending the DEV-3 variant is harmless but not required for this vendor. The additionalProperties probe is the only evidence of enforcement; numeric/type enforcement was not probed.",
+      "action": "recorded"
+    },
+    {
+      "id": "G6-VOLC-4",
+      "topic": "assistant tool_calls + tool result are accepted without declaring tools",
+      "evidence": {
+        "GLM-5.4": {
+          "status": "accepted_without_tools",
+          "codes": {
+            "tools_not_declared": 200
+          }
+        },
+        "Kimi K3.1 Pro": {
+          "status": "accepted_without_tools",
+          "codes": {
+            "tools_not_declared": 200
+          }
+        },
+        "DeepSeek-V4.1-Flash": {
+          "status": "accepted_without_tools",
+          "codes": {
+            "tools_not_declared": 200
+          }
+        },
+        "Doubao": {
+          "status": "accepted_without_tools",
+          "codes": {
+            "tools_not_declared": 200
+          }
+        }
+      },
+      "impact": "The fallback (declare a no-parameter fetch_records with tool_choice=none) was never exercised; all four answered value 54 with the expected recipient and evidence IDs.",
+      "action": "recorded"
+    },
+    {
+      "id": "G6-VOLC-5",
+      "topic": "Coding Plan documents no batch interface and no numeric rate limits",
+      "evidence": {
+        "batch_interface": {
+          "exists": false,
+          "evidence": "Neither page mentions 批处理 / 批量 / batch anywhere in the body or the navigation tree (0 matches); the documented surfaces are chat-style model calls and AI-tool integration.",
+          "consequence": "Per DEV-2 the run uses ordinary rate-limited calls instead of a batch interface. The Ark pay-as-you-go endpoint (/api/v3) is not used."
+        },
+        "rate_limits": {
+          "explicit_rpm_tpm": null,
+          "documented_text": "平台具有多租户隔离能力，调用高峰不会明显降速，TPM 满足正常开发需求。",
+          "reading": "No numeric RPM/TPM/QPS figure is published on the Coding Plan pages; only a qualitative statement that TPM suffices for normal development. Concurrency must therefore be set conservatively and measured during the pilot."
+        },
+        "quota_refresh": [
+          "每 5 小时限额：按首次请求时间起算，5 小时为周期刷新",
+          "周限额：每周一 00:00:00 重置",
+          "月限额：每订阅月第 1 日 00:00:00 重置"
+        ]
+      },
+      "impact": "DEV-2 applies: ordinary rate-limited calls, one request at a time, concurrency kept conservative and measured in the pilot. Quota refreshes on a 5-hour cycle, weekly on Monday 00:00 and monthly on the 1st, and exhaustion waits for the next cycle instead of drawing on other balances.",
+      "action": "recorded; no switch to the Ark pay-as-you-go endpoint"
+    },
+    {
+      "id": "G6-VOLC-6",
+      "topic": "returned model strings",
+      "evidence": {
+        "GLM-5.4": "glm-5-4-261123",
+        "Kimi K3.1 Pro": "kimi-k3.1-pro",
+        "DeepSeek-V4.1-Flash": "deepseek-v4-1-flash",
+        "Doubao": "doubao-seed-2-1-lite"
+      },
+      "observed": "glm-5.4 -> glm-5-4-261123 (dated); kimi-k3.1-pro and deepseek-v4.1-flash echo the request alias; doubao-seed-2-1-lite-260915 -> doubao-seed-2-1-lite (undated).",
+      "impact": "Matches DEV-1's note that three of the four return undated aliases, so a silent server-side version change cannot be detected from the response.",
+      "action": "recorded"
+    }
+  ],
+  "totals": {
+    "calls": 27,
+    "call_ceiling": 60,
+    "tokens": {
+      "prompt": 10109,
+      "completion": 1175,
+      "reasoning": 44,
+      "total": 11284
+    },
+    "usd": "not_applicable"
+  }
+}

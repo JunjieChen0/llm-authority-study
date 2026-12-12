@@ -1,0 +1,64 @@
+{
+  "model_requested": "glm-5.4",
+  "label": "thinking-disabled",
+  "step": "02-thinking",
+  "at_utc": "2026-12-12T14:43:45+00:00",
+  "http_status": 200,
+  "request_body": {
+    "model": "glm-5.4",
+    "max_tokens": 64,
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a terse assistant."
+      },
+      {
+        "role": "user",
+        "content": "Reply with the single word OK."
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "response_headers": {
+    "server": "istio-envoy",
+    "date": "Sat, 12 Dec 2026 14:43:46 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-encoding": "gzip",
+    "content-length": "288",
+    "vary": "Accept-Encoding",
+    "x-client-request-id": "unknown-20261212224346-xHiFjFyZ",
+    "x-envoy-upstream-service-time": "797",
+    "x-request-id": "0217970866259941b97f780c32a8843034d542c885a4410d1799a"
+  },
+  "response_body": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "OK",
+          "role": "assistant"
+        }
+      }
+    ],
+    "created": 1797086626,
+    "id": "0217970866259941b97f780c32a8843034d542c885a4410d1799a",
+    "model": "glm-5-4-261123",
+    "service_tier": "default",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 26,
+      "total_tokens": 28,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  }
+}

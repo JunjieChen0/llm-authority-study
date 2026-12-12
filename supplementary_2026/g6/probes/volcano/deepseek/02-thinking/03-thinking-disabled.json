@@ -1,0 +1,64 @@
+{
+  "model_requested": "deepseek-v4.1-flash",
+  "label": "thinking-disabled",
+  "step": "02-thinking",
+  "at_utc": "2026-12-12T14:43:48+00:00",
+  "http_status": 200,
+  "request_body": {
+    "model": "deepseek-v4.1-flash",
+    "max_tokens": 64,
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a terse assistant."
+      },
+      {
+        "role": "user",
+        "content": "Reply with the single word OK."
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "response_headers": {
+    "server": "istio-envoy",
+    "date": "Sat, 12 Dec 2026 14:43:49 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-encoding": "gzip",
+    "content-length": "290",
+    "vary": "Accept-Encoding",
+    "x-client-request-id": "unknown-20261212224348-CrfUAcgx",
+    "x-envoy-upstream-service-time": "854",
+    "x-request-id": "0217970866289451b97f780c32a8843034d542c885a44102047db"
+  },
+  "response_body": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "OK",
+          "role": "assistant"
+        }
+      }
+    ],
+    "created": 1797086629,
+    "id": "0217970866289451b97f780c32a8843034d542c885a44102047db",
+    "model": "deepseek-v4-1-flash",
+    "service_tier": "default",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1,
+      "prompt_tokens": 19,
+      "total_tokens": 20,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    }
+  }
+}

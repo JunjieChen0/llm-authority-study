@@ -42,6 +42,53 @@
       }
     },
     "probe_note": "Probes sent model=... , max_tokens=64, messages=[{role=user, content='Reply with OK'}] to /api/coding/v3/chat/completions. GLM and Kimi initially showed empty content at max_tokens=16 because reasoning tokens consumed the cap; this is not a connectivity failure.",
+    "pilot_verified_2026-12-12": {
+      "thinking": {
+        "value": {
+          "type": "disabled"
+        },
+        "accepted_on_first_probe": [
+          "GLM-5.4",
+          "Kimi K3.1 Pro",
+          "DeepSeek-V4.1-Flash"
+        ],
+        "doubao": "unchanged from this config",
+        "reasoning_tokens_probe": {
+          "GLM-5.4": 1,
+          "Kimi K3.1 Pro": 0,
+          "DeepSeek-V4.1-Flash": 0
+        },
+        "note": "All three accepted disabled without walking the ladder. GLM still meters 1 reasoning token while reasoning_content is absent."
+      },
+      "max_tokens_param": "max_tokens accepted on every call; max_completion_tokens not needed",
+      "modes": {
+        "M0_plain": "supported",
+        "M1_json_mode": "supported",
+        "M2_json_schema": "supported with the frozen T1 schema including uniqueItems",
+        "enforcement_spot_check": "additionalProperties enforced: a requested extra field debug was absent on all four models"
+      },
+      "tool_structure": "assistant tool_calls + tool result accepted without declaring tools; the tool_choice=none fallback was not needed",
+      "batch": {
+        "interface_documented": false,
+        "transport": "DEV-2 ordinary rate-limited calls; Ark pay-as-you-go endpoint not used",
+        "rate_limits_published": "no numeric RPM/TPM; only a qualitative TPM statement",
+        "quota_refresh": "5-hour cycle from first request, weekly Monday 00:00, monthly on the 1st"
+      },
+      "probes": {
+        "dir": "supplementary_2026/g6/probes/volcano",
+        "files": 27,
+        "auth_headers": "redacted"
+      },
+      "calls": 27,
+      "call_ceiling": 60,
+      "tokens": {
+        "prompt": 10109,
+        "completion": 1175,
+        "reasoning": 44,
+        "total": 11284
+      },
+      "report": "supplementary_2026/g6_report_volcano.json"
+    },
     "endpoint_id": "not_applicable",
     "endpoint_id_note": "Coding Plan uses model-name routing, not Ark endpoint IDs. The frozen plan's endpoint_id field applies only to Ark endpoint-based billing; here record channel and returned model instead."
   },
