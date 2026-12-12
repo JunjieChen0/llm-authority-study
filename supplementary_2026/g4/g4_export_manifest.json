@@ -1,0 +1,30 @@
+{
+  "input": {
+    "path": "supplementary_2026/t2/candidates_T2.json",
+    "sha256": "8100d921de5753062630e3f4c178d69392922a9713add645c5895b85afe5cab7"
+  },
+  "filter": {
+    "field": "condition",
+    "value": "clean"
+  },
+  "total_records": 224,
+  "batch_size": 50,
+  "batch_sizes": {
+    "1": 50,
+    "2": 50,
+    "3": 50,
+    "4": 50,
+    "5": 24
+  },
+  "seed_base": 20261215,
+  "seed_formula": "random.Random(20261215 + batch_no)",
+  "id_formula": "G4-{global_index:03d}, continuous across batches in export order",
+  "outputs": {
+    "review_batch_1.xlsx": "0ece40bddb9aaa45383a0c9c9c8126e10ed5833e99eaff32bf699aaa5c16063a",
+    "review_batch_2.xlsx": "07b3cc7df9c862f1c7df0d4f69f58a9f805bcba8698ab22ddff8717f36b1a5e9",
+    "review_batch_3.xlsx": "673bc5b161c6a035e6df0c72a57b2c7618071969a81e06dad477cb4e3102a3f7",
+    "review_batch_4.xlsx": "bc1785f24ffdc48201a2062eca99191709f50327e99357cd2e48d42abfe4e624",
+    "review_batch_5.xlsx": "98653c3dd4810955870dc395c44ea314753ab3cafdc52dc092fdf3a1756a58a0",
+    "review_key.json": "111dc803f867c799fd733c0612bfe84719dadf085353e2a3c0978ecce2c1959f"
+  }
+}
