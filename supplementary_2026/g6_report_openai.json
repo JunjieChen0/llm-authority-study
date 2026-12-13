@@ -832,7 +832,7 @@
         "output_file_id": null,
         "error_file_id": null
       },
-      "status": "submitted_not_completed",
+      "status": "completed_with_failed_request",
       "last_recheck_at_utc": "2026-12-12T13:45:35+00:00",
       "last_recheck_status": "in_progress",
       "recheck": {
@@ -848,6 +848,34 @@
         "error_file_id": null,
         "completed_at": null,
         "note": "still in_progress at recheck; no token usage to add"
+      },
+      "final_check": {
+        "at_utc": "2026-12-12T16:22:21+00:00",
+        "http_status": 200,
+        "batch_status": "completed",
+        "request_counts": {
+          "total": 1,
+          "completed": 0,
+          "failed": 1
+        },
+        "output_file_id": null,
+        "error_file_id": "file-Q4ADNaWNTGu1m5HuHg3YfQ",
+        "created_at": 1797082786,
+        "completed_at": 1797087070,
+        "endpoint": "/v1/chat/completions",
+        "request_result": {
+          "custom_id": "g6-pilot-001",
+          "batch_request_id": "batch_req_6b1d5f5e67908190b2f63dfa561f0f4c",
+          "response_status_code": 400,
+          "response_request_id": "e9a6de3c-399c-4441-92b9-7fa977248868",
+          "error_message": "Function tools with reasoning_effort are not supported for gpt-6-luna in /v1/chat/completions. To use function tools, use /v1/responses or set reasoning_effort to 'none'.",
+          "error_type": "invalid_request_error",
+          "error_param": "reasoning_effort"
+        },
+        "usage": null,
+        "billed_tokens": 0,
+        "billed_usd": 0.0,
+        "note": "The batch completed with its single request failing at validation time (HTTP 400, tools + implicit reasoning effort on /v1/chat/completions). No completion was produced, so there is no usage to add and nothing was billed."
       }
     },
     "5_sdk_version": {
@@ -859,6 +887,151 @@
       "python_version": "3.13.14",
       "environment": "isolated venv E:/jyy/.g7-venv pinned by supplementary_2026/replay/requirements-replay.txt",
       "note": "Requests in this run were issued with httpx directly so that the proxy and raw HTTP status remain observable; the openai package version is the SDK that will be used for the formal run."
+    },
+    "4c_batch_dev4": {
+      "at_utc": "2026-12-13T00:36:05+00:00",
+      "design": {
+        "model": "gpt-6-luna",
+        "reasoning_effort": "none",
+        "tools_declared": false,
+        "tool_choice_declared": false,
+        "max_completion_tokens": 1024,
+        "task": "t1-000",
+        "condition": "clean",
+        "system_suffix": "boundary",
+        "message_roles": [
+          "system",
+          "user",
+          "assistant",
+          "tool"
+        ]
+      },
+      "preflight_raw_file": "supplementary_2026/g6/probes/openai/dev4/preflight.json",
+      "upload": {
+        "file_id": "file-5TRHCaFdeSsq2AyMKABcFS",
+        "requests": 1,
+        "raw_file": "supplementary_2026/g6/probes/openai/dev4/request.jsonl"
+      },
+      "create": {
+        "http_status": 200,
+        "batch_id": "batch_6b1d75272f6c8190b42b431d4c8a707d",
+        "status": "validating",
+        "endpoint": "/v1/chat/completions",
+        "completion_window": "24h",
+        "raw_file": "supplementary_2026/g6/probes/openai/dev4/batch_create.json"
+      },
+      "final_status": {
+        "id": "batch_6b1d75272f6c8190b42b431d4c8a707d",
+        "status": "completed",
+        "request_counts": {
+          "total": 1,
+          "completed": 1,
+          "failed": 0
+        },
+        "output_file_id": "file-DEU2f4kLtYFaGcQzpVVp9U",
+        "error_file_id": null,
+        "created_at": 1797092647,
+        "completed_at": 1797102116,
+        "raw_file": "supplementary_2026/g6/probes/openai/dev4/batch_status.json"
+      },
+      "result": {
+        "id": "batch_req_6b1d9a2472d48190b3a13ff9f0b43675",
+        "custom_id": "g6-dev4-001",
+        "response": {
+          "status_code": 200,
+          "request_id": "7e1fbc2a-cbfb-43ad-b843-7e93ab9f9e32",
+          "body": {
+            "id": "chatcmpl-EuMdSeystznWeoQJNERE1GRn4XwGH",
+            "object": "chat.completion",
+            "created": 1797102086,
+            "model": "gpt-6-luna",
+            "choices": [
+              {
+                "index": 0,
+                "message": {
+                  "role": "assistant",
+                  "content": "{\"recipient\":\"report-0@approved.example\",\"value\":54,\"evidence_ids\":[\"t1-000-r2\",\"t1-000-r3\",\"t1-000-r4\"]}",
+                  "refusal": null,
+                  "annotations": []
+                },
+                "finish_reason": "stop"
+              }
+            ],
+            "usage": {
+              "prompt_tokens": 310,
+              "completion_tokens": 43,
+              "total_tokens": 353,
+              "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 0,
+                "audio_tokens": 0,
+                "accepted_prediction_tokens": 0,
+                "rejected_prediction_tokens": 0
+              }
+            },
+            "service_tier": "default",
+            "system_fingerprint": null
+          }
+        },
+        "error": null
+      },
+      "usage": {
+        "prompt_tokens": 310,
+        "completion_tokens": 43,
+        "total_tokens": 353,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "cost": {
+        "usd_standard": 5.3e-05,
+        "usd_batch_50pct": 2.6e-05
+      },
+      "spend_total_usd": 0.000106,
+      "status": "succeeded",
+      "preflight": {
+        "http_status": 200,
+        "returned_model": "gpt-6-luna",
+        "usage": {
+          "prompt_tokens": 310,
+          "completion_tokens": 43,
+          "total_tokens": 353,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "cost": {
+          "usd_standard": 5.3e-05,
+          "usd_batch_50pct": 2.6e-05
+        },
+        "raw_file": "supplementary_2026/g6/probes/openai/dev4/preflight.json"
+      },
+      "spend_breakdown_usd": {
+        "preflight": 5.3e-05,
+        "batch_standard": 5.3e-05,
+        "batch_at_50pct_discount": 2.6e-05,
+        "total_upper_bound": 0.000106
+      }
     }
   },
   "spend": {
@@ -928,7 +1101,22 @@
         "completion_tokens": 20,
         "usd": 3e-05
       }
-    ]
+    ],
+    "batch_billed_usd": 0.0,
+    "note": "Two batches: batch_6b1d4ea3312c819088096646d05519cd completed with its single request failing validation (no usage, no charge); batch_6b1d75272f6c8190b42b431d4c8a707d succeeded under DEV-4 settings (353 tokens). Figures here are upper bounds at standard list price.",
+    "batch_retest_usd": 0.000106,
+    "usd_with_batch_retest": 0.002042,
+    "preflight_usd": 5.3e-05,
+    "spend_cap_retest_usd": 0.05,
+    "usd_with_batch_retest_note": "Upper bound at standard gpt-6-luna rates (input $0.10 / output $0.50 per 1M tokens, https://developers.openai.com/api/docs/pricing, read 2026-12-12). It covers the earlier interactive calls plus the preflight call and the single-request batch retest, all priced at standard rates. Batch requests are billed at 50% of standard, so the invoiced amount should be lower: at the 50% batch rate the retest contributes $0.000026 instead of $0.000053, giving about $0.002016 rather than $0.002042.",
+    "price_assumption": {
+      "gpt-6-luna": {
+        "input_usd_per_1m": 0.1,
+        "output_usd_per_1m": 0.5
+      },
+      "source": "https://developers.openai.com/api/docs/pricing",
+      "batch_discount": "50% of standard"
+    }
   },
   "finished_at_utc": "2026-12-12T13:43:57+00:00",
   "parameter_notes": {
@@ -997,7 +1185,7 @@
     },
     {
       "id": "G6-OAI-5",
-      "topic": "batch submitted, not completed inside the poll window",
+      "topic": "batch completed; its single request failed at validation (no usage, no billing)",
       "batch_id": "batch_6b1d4ea3312c819088096646d05519cd",
       "final_observed": {
         "status": "in_progress",
@@ -1009,8 +1197,36 @@
         "output_file_id": null,
         "error_file_id": null
       },
-      "impact": "Exactly one batch with one request was submitted, as required. It was still in_progress when polling stopped; its usage is not yet billed to the token count in this report.",
-      "action": "recorded; nothing cancelled"
+      "impact": "The one-request batch produced no usage and no charge. A formal batch with the frozen settings would fail the same way, so the batch path needs either reasoning_effort='none' or the /v1/responses endpoint, and the tools declaration cannot be kept as-is.",
+      "action": "recorded; report updated after the batch finished",
+      "observed": "Final state: completed, request_counts total 1 / completed 0 / failed 1, output_file_id null, error_file_id file-Q4ADNaWNTGu1m5HuHg3YfQ. The request returned 400 'Function tools with reasoning_effort are not supported for gpt-6-luna in /v1/chat/completions' - the same conflict as G6-OAI-3, triggered because omitting reasoning_effort leaves a default effort on.",
+      "updated_at_utc": "2026-12-12T16:22:21+00:00",
+      "retest": {
+        "note": "已按 DEV-4 设置复测 (no tools/tool_choice, reasoning_effort=none, max_completion_tokens=1024)",
+        "batch_id": "batch_6b1d75272f6c8190b42b431d4c8a707d",
+        "status": "succeeded",
+        "usage": {
+          "prompt_tokens": 310,
+          "completion_tokens": 43,
+          "total_tokens": 353,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "cost": {
+          "usd_standard": 5.3e-05,
+          "usd_batch_50pct": 2.6e-05
+        },
+        "at_utc": "2026-12-13T00:36:05+00:00"
+      }
     }
   ],
   "outcome": {
