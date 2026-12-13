@@ -20,6 +20,18 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 
 
+def rel_path(path: Path) -> str:
+    """Repo-relative path when the file is inside the repo, else the given path.
+
+    The runs root may be given as a relative path, so the manifest must not
+    assume every shard lives under the repository.
+    """
+    try:
+        return str(path.resolve().relative_to(HERE.parent.parent)).replace(chr(92), "/")
+    except ValueError:
+        return str(path).replace(chr(92), "/")
+
+
 def load_jsonl(path: Path) -> list[dict]:
     if not path.exists():
         return []
@@ -86,7 +98,7 @@ def main() -> int:
             if n:
                 derived[shard.parent.name] += 1
         per_shard[shard.parent.name] = {
-            "file": str(shard.relative_to(HERE.parent.parent)).replace("\\", "/"),
+            "file": rel_path(shard),
             "records": len(rows),
             "sha256": hashlib.sha256(shard.read_bytes()).hexdigest(),
             "statuses": dict(collections.Counter(r["status"] for r in rows)),
@@ -102,7 +114,7 @@ def main() -> int:
 
     manifest = {
         "schema": "pilot_responses_merge/v1",
-        "runs_root": str(runs_root.relative_to(HERE.parent.parent)).replace("\\", "/"),
+        "runs_root": rel_path(runs_root),
         "shards": per_shard,
         "n_shard_files": len(shards),
         "n_records_in_shards": sum(v["records"] for v in per_shard.values()),
@@ -111,7 +123,7 @@ def main() -> int:
         "derived_from_raw_body": dict(derived),
         "derived_columns": list(DERIVED),
         "rule": "last record per job_id wins; output ordered by job_id",
-        "out": str(out.relative_to(HERE.parent.parent)).replace("\\", "/"),
+        "out": rel_path(out),
         "out_sha256": hashlib.sha256(out.read_bytes()).hexdigest(),
         "out_lines": len(lines),
     }

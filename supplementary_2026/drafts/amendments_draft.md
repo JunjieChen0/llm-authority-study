@@ -144,6 +144,26 @@ Basis: the Anthropic Messages API as documented on 2026-12-12. Interface-layer o
 - **Timing, stated exactly**: the streaming reader and the host change were completed **after** the 294 unintended requests and **before** the formal shard started. Those 294 requests went out on 2026-12-13 09:19:43-09:20:05 UTC with the launcher of tag `formal-run-2026-12-13c` and the job set `dcc0277b…` (DeepSeek-V4.1-Flash, the first streamed chunk, host label `VM-0-4-ubuntu` because no `--host-label` was passed yet). They are quarantined on the host, **never analysed and never merged into any shard**; the formal shard started empty.
 - **Effect**: transport and host only; no request, job or design parameter changes.
 
+## A-13 (2026-12-13): merge_runs.py resolves manifest paths for a relative --runs-root
+
+- **Scope**: a bookkeeping fix in `supplementary_2026/pilot/merge_runs.py` only. The merge and derivation logic is **unchanged**: the same last-record-per-`job_id` rule, the same ordering by `job_id`, the same six derived columns filled from the raw body, and the same sha256/record-count accounting. No response, job, request or design parameter is touched.
+- **Defect**: the manifest wrote three path fields with `shard.relative_to(HERE.parent.parent)`, `runs_root.relative_to(...)` and `out.relative_to(...)`. `Path.relative_to` raises `ValueError` when the argument is **not** a lexical prefix of the path. When `--runs-root` (or `--out`) is passed as a relative path, the stored paths are not anchored under the repository root, so the merge aborts before writing the manifest.
+- **Fix**: a single helper `rel_path(path)` tries `path.resolve().relative_to(HERE.parent.parent)` and returns the repo-relative POSIX path on success; on `ValueError` it returns the path as given. All three fields (`shards.<channel>.file`, `runs_root`, `out`) now call this helper.
+- **Before / after (diff summary)**, 15 insertions / 3 deletions in one file:
+  ```
+  +def rel_path(path: Path) -> str:
+  +    try:    return str(path.resolve().relative_to(HERE.parent.parent)).replace(chr(92), "/")
+  +    except ValueError: return str(path).replace(chr(92), "/")
+  -            "file": str(shard.relative_to(HERE.parent.parent)).replace("\\", "/"),
+  +            "file": rel_path(shard),
+  -        "runs_root": str(runs_root.relative_to(HERE.parent.parent)).replace("\\", "/"),
+  +        "runs_root": rel_path(runs_root),
+  -        "out": str(out.relative_to(HERE.parent.parent)).replace("\\", "/"),
+  +        "out": rel_path(out),
+  ```
+- **Timing**: 2026-12-13, after the formal foreign shard was merged and before the formal results are committed. The formal merge that is already on disk used the same `runs_root` string and produced the same manifest values; this fix makes the command reproducible for a relative `--runs-root` rather than changing the stored result.
+- **Effect**: manifest path serialisation only; the merged file (`formal/responses.jsonl`) and all derived columns are byte-identical.
+
 ## Pending interface amendments
 
 - Tool declaration is vendor-specific by decision on 2026-12-12: OpenAI follows DEV-4 (no tools, no `tool_choice`); Volcano keeps its recorded form (no declaration, history accepted); Anthropic follows the frozen text (declare fetch tool, `tool_choice {"type": "none"}`).
