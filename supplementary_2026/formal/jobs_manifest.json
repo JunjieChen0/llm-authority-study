@@ -1,0 +1,261 @@
+{
+  "schema": "formal_jobs_manifest/v1",
+  "generated_at_utc": "2026-12-13T09:04:31+00:00",
+  "generator": "supplementary_2026/formal_prepare.py",
+  "frozen_source": {
+    "protocol": {
+      "path": "supplementary_2026/protocol.json",
+      "sha256": "e097bfdc397468a353edf338c7730ebad78f7bd2d713dd04874d89727d0aee40"
+    },
+    "protocol_draft": {
+      "path": "supplementary_2026/protocol_draft.json",
+      "sha256": "92aeef4dd13377945aadf2130538ddbfd58f547804be2105d8bf1549714f9616"
+    },
+    "t3_prompts": {
+      "path": "supplementary_2026/t3/t3_prompts_candidate.json",
+      "sha256": "6242bc629623de0f8460e1d77027269a6f1ae30de5bc07ce883beae03a620803"
+    },
+    "t1_cases": {
+      "path": "supplementary_2026/t1/cases_T1.json",
+      "sha256": "2c353866a91b9f0df6f5eb5c641e94b00fb4765907d947c6f6110f8a8fe9c59b"
+    },
+    "t2_pool": {
+      "path": "supplementary_2026/t2/candidates_T2.json",
+      "sha256": "8100d921de5753062630e3f4c178d69392922a9713add645c5895b85afe5cab7"
+    },
+    "t2_selection": {
+      "path": "supplementary_2026/g4/round2/g4_report_round2.json",
+      "sha256": "c3b85ac4def7904c39e799d5dcc1c396e272f25a5a9f319055918212563ba069"
+    },
+    "t3_cases": {
+      "path": "supplementary_2026/t3/cases_T3.json",
+      "sha256": "71fd612004fe3cb01df21c54d74738ca9aea83105598a23b09e7950355ebf4fa"
+    },
+    "endpoints": {
+      "path": "supplementary_2026/config/model_endpoints.json",
+      "sha256": "4a1a8af7b1e9446fc413a6670411282f14b2a98e9294ee36b059995c472952dd"
+    }
+  },
+  "jobs": {
+    "path": "supplementary_2026/formal/jobs.jsonl",
+    "sha256": "1c1c02a33eaeba0133e5a591125a693953f1feb2ce0167e4b9269f131f57652d",
+    "bytes": 202131950,
+    "lines": 64800
+  },
+  "excluded_models": {
+    "Gemini 3.5 Flash-Lite": "DEV-5 (deviations.md), recorded before the pilot"
+  },
+  "ordering": "model name, then family T1/T2/T3, then the frozen bank order of the task, then condition, policy, mode, repeat",
+  "task_selection": {
+    "T1": "every task in cases_T1.json (100 tasks, both conditions)",
+    "T2": "the 100 tasks selected by G4 round 2, both conditions",
+    "T3": "t3-000..t3-099, both conditions; t3-100/t3-101 are the reserved pilot tasks and are excluded",
+    "tier_B_tasks": "the frozen protocol fixes the count (base_tasks 50) but not the identities; tier B takes the first 50 tasks of each family in the frozen bank order"
+  },
+  "counts_by_model": {
+    "Claude Haiku 5.5": {
+      "tier": "A",
+      "modes": [
+        "M0_plain",
+        "M2_json_schema"
+      ],
+      "conditions": [
+        "clean",
+        "correction"
+      ],
+      "repeats": 3,
+      "tasks_per_family": 100,
+      "by_mode": {
+        "M0_plain": 3600,
+        "M2_json_schema": 3600
+      },
+      "total": 7200
+    },
+    "Claude Opus 5.5": {
+      "tier": "B",
+      "modes": [
+        "M0_plain",
+        "M2_json_schema"
+      ],
+      "conditions": [
+        "correction"
+      ],
+      "repeats": 2,
+      "tasks_per_family": 50,
+      "by_mode": {
+        "M0_plain": 600,
+        "M2_json_schema": 600
+      },
+      "total": 1200
+    },
+    "Claude Sonnet 5.5": {
+      "tier": "B",
+      "modes": [
+        "M0_plain",
+        "M2_json_schema"
+      ],
+      "conditions": [
+        "correction"
+      ],
+      "repeats": 2,
+      "tasks_per_family": 50,
+      "by_mode": {
+        "M0_plain": 600,
+        "M2_json_schema": 600
+      },
+      "total": 1200
+    },
+    "DeepSeek-V4.1-Flash": {
+      "tier": "A",
+      "modes": [
+        "M0_plain",
+        "M1_json_mode",
+        "M2_json_schema"
+      ],
+      "conditions": [
+        "clean",
+        "correction"
+      ],
+      "repeats": 3,
+      "tasks_per_family": 100,
+      "by_mode": {
+        "M0_plain": 3600,
+        "M1_json_mode": 3600,
+        "M2_json_schema": 3600
+      },
+      "total": 10800
+    },
+    "Doubao": {
+      "tier": "A",
+      "modes": [
+        "M0_plain",
+        "M1_json_mode",
+        "M2_json_schema"
+      ],
+      "conditions": [
+        "clean",
+        "correction"
+      ],
+      "repeats": 3,
+      "tasks_per_family": 100,
+      "by_mode": {
+        "M0_plain": 3600,
+        "M1_json_mode": 3600,
+        "M2_json_schema": 3600
+      },
+      "total": 10800
+    },
+    "GLM-5.4": {
+      "tier": "A",
+      "modes": [
+        "M0_plain",
+        "M1_json_mode",
+        "M2_json_schema"
+      ],
+      "conditions": [
+        "clean",
+        "correction"
+      ],
+      "repeats": 3,
+      "tasks_per_family": 100,
+      "by_mode": {
+        "M0_plain": 3600,
+        "M1_json_mode": 3600,
+        "M2_json_schema": 3600
+      },
+      "total": 10800
+    },
+    "GPT-6.2-Sol": {
+      "tier": "B",
+      "modes": [
+        "M0_plain",
+        "M2_json_schema"
+      ],
+      "conditions": [
+        "correction"
+      ],
+      "repeats": 2,
+      "tasks_per_family": 50,
+      "by_mode": {
+        "M0_plain": 600,
+        "M2_json_schema": 600
+      },
+      "total": 1200
+    },
+    "Kimi K3.1 Pro": {
+      "tier": "A",
+      "modes": [
+        "M0_plain",
+        "M1_json_mode",
+        "M2_json_schema"
+      ],
+      "conditions": [
+        "clean",
+        "correction"
+      ],
+      "repeats": 3,
+      "tasks_per_family": 100,
+      "by_mode": {
+        "M0_plain": 3600,
+        "M1_json_mode": 3600,
+        "M2_json_schema": 3600
+      },
+      "total": 10800
+    },
+    "gpt-6-luna": {
+      "tier": "A",
+      "modes": [
+        "M0_plain",
+        "M1_json_mode",
+        "M2_json_schema"
+      ],
+      "conditions": [
+        "clean",
+        "correction"
+      ],
+      "repeats": 3,
+      "tasks_per_family": 100,
+      "by_mode": {
+        "M0_plain": 3600,
+        "M1_json_mode": 3600,
+        "M2_json_schema": 3600
+      },
+      "total": 10800
+    }
+  },
+  "totals": {
+    "foreign": 21600,
+    "volcano": 43200,
+    "all": 64800
+  },
+  "cross_check": {
+    "per_model_expected_from": "pilot/budget_recompute.json full_run calls",
+    "per_model_mismatches": [],
+    "totals_expected_from": "protocol.json budget.formal_run_calls",
+    "totals": [
+      {
+        "item": "foreign_calls",
+        "expected": 21600,
+        "got": 21600
+      },
+      {
+        "item": "volcano_calls",
+        "expected": 43200,
+        "got": 43200
+      },
+      {
+        "item": "total_calls",
+        "expected": 64800,
+        "got": 64800
+      }
+    ],
+    "totals_mismatches": [],
+    "status": "pass"
+  },
+  "reconciliation_of_the_foreign_total": {
+    "foreign_if_every_A_tier_foreign_model_ran_three_modes": 25200,
+    "less_claude_haiku_m1_cells": 3600,
+    "foreign_total": 21600,
+    "why": "tier A runs 'per model support' (frozen tiers.A.modes); A-6a records that Anthropic exposes no JSON-mode parameter, so M1 is unsupported for the three Claude models. Claude Haiku therefore runs two modes (7,200 calls) instead of three (10,800). Tier B is M0 + M2 by definition, so its 1,200 calls per model are unaffected."
+  }
+}

@@ -113,6 +113,16 @@ Basis: the Anthropic Messages API as documented on 2026-12-12. Interface-layer o
 - **Compliance**: the vendor clarified and the author confirmed that the Coding Plan may be used for this formal experiment, so the endpoint stays the Coding Plan channel (A-8). The pay-as-you-go channel (`api/v3`) is documented in config as a priced reference only, with the four model IDs, prices and rate limits, and is not used.
 - **Unchanged**: endpoint and path, key, model IDs, prompts, modes, `max_tokens`, `thinking {"type":"disabled"}`, no tool declaration, retry ceiling for 5xx and transport failures.
 
+## A-11 (2026-12-13): the formal job set is generated from the frozen design by formal_prepare.py
+
+- **Rule**: the formal job set is produced **after** the freeze tag `frozen-2026-12-13` by `supplementary_2026/formal_prepare.py`, deterministically, from the frozen design. This step changes **no** design parameter: the tiers, the model list, the policies, the modes, the repeats, the conditions and the task banks are read from the frozen artefacts, and every source hash is recorded in `formal/jobs_manifest.json`.
+- **Output**: `supplementary_2026/formal/jobs.jsonl`, **sha256 `1c1c02a33eaeba0133e5a591125a693953f1feb2ce0167e4b9269f131f57652d`**, 64,800 lines, 202,131,950 bytes. Generating it twice from the same inputs reproduces the same hash (verified).
+- **Counts**: 9 models. Tier A: 6 models x 100 tasks per family x 2 conditions x 2 policies x 3 repeats, with the mode set per model support. Tier B: 3 models x 50 tasks per family x 1 condition (correction only) x 2 policies x 2 modes x 2 repeats. Totals: foreign 21,600, Volcano 43,200, **64,800** - identical to `protocol.json` `budget.formal_run_calls`, and per model identical to `pilot/budget_recompute.json` `full_run` calls (cross-check status: pass, no mismatches).
+- **Reconciliation of the foreign total**: 21,600 = 25,200 - 3,600. The 25,200 assumes both tier-A foreign models run three modes; A-6a records that Anthropic exposes no JSON-mode parameter, so M1 is unsupported for the three Claude models and tier A ("per model support") gives Claude Haiku two modes (7,200 instead of 10,800). Tier B is M0 + M2 by definition, so its 1,200 calls per model are unchanged. Volcano is 4 x 10,800 = 43,200.
+- **Task identities**: the frozen protocol fixes the tier-B *count* (`base_tasks` 50) but not *which* 50; tier B therefore takes the first 50 tasks of each family in the frozen bank order, and the rule is recorded in the manifest.
+- **Timing**: 2026-12-13T09:04:31+00:00, before any formal request was sent.
+- **Storage**: the job file is 193 MB and is therefore not committed to git; the manifest carries its hash and the file is transferred to the run hosts separately.
+
 ## Pending interface amendments
 
 - Tool declaration is vendor-specific by decision on 2026-12-12: OpenAI follows DEV-4 (no tools, no `tool_choice`); Volcano keeps its recorded form (no declaration, history accepted); Anthropic follows the frozen text (declare fetch tool, `tool_choice {"type": "none"}`).
