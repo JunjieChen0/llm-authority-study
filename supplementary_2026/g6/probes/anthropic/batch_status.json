@@ -1,0 +1,18 @@
+{
+  "id": "msgbatch_017a51LmuASKPmBGxL2uffMR",
+  "type": "message_batch",
+  "processing_status": "ended",
+  "request_counts": {
+    "processing": 0,
+    "succeeded": 3,
+    "errored": 1,
+    "canceled": 0,
+    "expired": 0
+  },
+  "ended_at": "2026-12-13T06:38:19.079489+00:00",
+  "created_at": "2026-12-13T06:37:17.851362+00:00",
+  "expires_at": "2026-12-14T06:37:17.851362+00:00",
+  "archived_at": null,
+  "cancel_initiated_at": null,
+  "results_url": "https://api.anthropic.com/v1/messages/batches/msgbatch_017a51LmuASKPmBGxL2uffMR/results"
+}

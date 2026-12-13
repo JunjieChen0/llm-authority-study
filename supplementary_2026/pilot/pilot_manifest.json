@@ -261,5 +261,5 @@
     "Claude Opus 5.5"
   ],
   "storage_contract": "jobs.jsonl fields per the plan document supplied 2026-12-12",
-  "jobs_sha256": "bc5b57307c0f116d196c31f83aebfb55fd6d5ede870365a4c86fc940c82be7b9"
+  "jobs_sha256": "42e2878b8319c74e5ec8d35c6a600aaf402554cb1157d823fd422c2624bda2a8"
 }

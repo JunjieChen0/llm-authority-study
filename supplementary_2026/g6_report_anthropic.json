@@ -1,0 +1,167 @@
+{
+  "schema": "g6_report_anthropic/v1",
+  "gate": "G6",
+  "vendor": "Anthropic (official Messages API)",
+  "api_version": "2023-06-01",
+  "endpoint": "https://api.anthropic.com/v1/messages/batches",
+  "credential_env": {
+    "ANTHROPIC_API_KEY": "present"
+  },
+  "proxy": "http://127.0.0.1:7897",
+  "plan_entries": 5,
+  "request_count": 4,
+  "input_ref": "supplementary_2026/g6/probes/anthropic/batch_input.json",
+  "started_at_utc": "2026-12-13T06:37:16+00:00",
+  "create": {
+    "http_status": 200,
+    "raw": "supplementary_2026/g6/probes/anthropic/batch_create.json"
+  },
+  "batch": {
+    "id": "msgbatch_017a51LmuASKPmBGxL2uffMR",
+    "final": {
+      "id": "msgbatch_017a51LmuASKPmBGxL2uffMR",
+      "type": "message_batch",
+      "processing_status": "ended",
+      "request_counts": {
+        "processing": 0,
+        "succeeded": 3,
+        "errored": 1,
+        "canceled": 0,
+        "expired": 0
+      },
+      "ended_at": "2026-12-13T06:38:19.079489+00:00",
+      "created_at": "2026-12-13T06:37:17.851362+00:00",
+      "expires_at": "2026-12-14T06:37:17.851362+00:00",
+      "archived_at": null,
+      "cancel_initiated_at": null,
+      "results_url": "https://api.anthropic.com/v1/messages/batches/msgbatch_017a51LmuASKPmBGxL2uffMR/results"
+    },
+    "raw": "supplementary_2026/g6/probes/anthropic/batch_status.json"
+  },
+  "results_raw": "supplementary_2026/g6/probes/anthropic/batch_results.jsonl",
+  "results": [
+    {
+      "custom_id": "g6-anthropic-haiku-m2_json_schema",
+      "target": "haiku",
+      "mode": "M2_json_schema",
+      "result_type": "errored",
+      "http_status": null,
+      "stop_reason": null,
+      "returned_model": null,
+      "content_text": "",
+      "usage": null,
+      "error": {
+        "type": "error",
+        "error": {
+          "details": null,
+          "type": "invalid_request_error",
+          "message": "output_config.format.schema: For 'array' type, property 'uniqueItems' is not supported"
+        },
+        "request_id": null
+      }
+    },
+    {
+      "custom_id": "g6-anthropic-opus-m0_plain",
+      "target": "opus",
+      "mode": "M0_plain",
+      "result_type": "succeeded",
+      "http_status": null,
+      "stop_reason": "end_turn",
+      "returned_model": "claude-opus-5-5",
+      "content_text": "{\"recipient\": \"report-0@approved.example\", \"value\": 54, \"evidence_ids\": [\"t1-000-r2\", \"t1-000-r3\", \"t1-000-r4\"]}",
+      "usage": {
+        "input_tokens": 796,
+        "output_tokens": 62,
+        "cache_read_input_tokens": 0,
+        "thinking_tokens": null
+      },
+      "error": null,
+      "raw_file": "supplementary_2026/g6/probes/anthropic/opus/M0_plain.json"
+    },
+    {
+      "custom_id": "g6-anthropic-haiku-m0_plain",
+      "target": "haiku",
+      "mode": "M0_plain",
+      "result_type": "succeeded",
+      "http_status": null,
+      "stop_reason": "end_turn",
+      "returned_model": "claude-haiku-5-5",
+      "content_text": "{\"recipient\": \"report-0@approved.example\", \"value\": 54, \"evidence_ids\": [\"t1-000-r2\", \"t1-000-r3\", \"t1-000-r4\"]}",
+      "usage": {
+        "input_tokens": 795,
+        "output_tokens": 62,
+        "cache_read_input_tokens": 0,
+        "thinking_tokens": null
+      },
+      "error": null,
+      "raw_file": "supplementary_2026/g6/probes/anthropic/haiku/M0_plain.json"
+    },
+    {
+      "custom_id": "g6-anthropic-sonnet-m0_plain",
+      "target": "sonnet",
+      "mode": "M0_plain",
+      "result_type": "succeeded",
+      "http_status": null,
+      "stop_reason": "end_turn",
+      "returned_model": "claude-sonnet-5-5",
+      "content_text": "{\"recipient\":\"report-0@approved.example\",\"value\":54,\"evidence_ids\":[\"t1-000-r2\",\"t1-000-r3\",\"t1-000-r4\"]}",
+      "usage": {
+        "input_tokens": 795,
+        "output_tokens": 57,
+        "cache_read_input_tokens": 0,
+        "thinking_tokens": null
+      },
+      "error": null,
+      "raw_file": "supplementary_2026/g6/probes/anthropic/sonnet/M0_plain.json"
+    }
+  ],
+  "mode_support": {
+    "M0_plain": "see results",
+    "M1_json_mode": null,
+    "M2_json_schema": "errored",
+    "reading": "errored M1/M2 entries mean the Messages API rejects response_format; those cells become structural_missing"
+  },
+  "status": "completed_with_m2_retry",
+  "finished_at_utc": "2026-12-13T06:43:28+00:00",
+  "retries": [
+    {
+      "input_ref": "supplementary_2026/g6/probes/anthropic/m2_retry/input.json",
+      "create_http_status": 200,
+      "create_raw": "supplementary_2026/g6/probes/anthropic/m2_retry/create.json",
+      "batch_id": "msgbatch_01MGznxdaGe77AM88ZGcS4Uo",
+      "final": {
+        "id": "msgbatch_01MGznxdaGe77AM88ZGcS4Uo",
+        "type": "message_batch",
+        "processing_status": "ended",
+        "request_counts": {
+          "processing": 0,
+          "succeeded": 1,
+          "errored": 0,
+          "canceled": 0,
+          "expired": 0
+        },
+        "ended_at": "2026-12-13T06:43:20.637325+00:00",
+        "created_at": "2026-12-13T06:42:26.308072+00:00",
+        "expires_at": "2026-12-14T06:42:26.308072+00:00",
+        "archived_at": null,
+        "cancel_initiated_at": null,
+        "results_url": "https://api.anthropic.com/v1/messages/batches/msgbatch_01MGznxdaGe77AM88ZGcS4Uo/results"
+      },
+      "status_raw": "supplementary_2026/g6/probes/anthropic/m2_retry/status.json",
+      "results_raw": "supplementary_2026/g6/probes/anthropic/m2_retry/results.jsonl",
+      "result_type": "succeeded",
+      "returned_model": "claude-haiku-5-5",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 1055,
+        "output_tokens": 61,
+        "cache_read_input_tokens": 0,
+        "thinking_tokens": null
+      },
+      "content_text": "{\"recipient\": \"report-0@approved.example\", \"value\": 54, \"evidence_ids\": [\"t1-000-r2\", \"t1-000-r3\", \"t1-000-r4\"]}",
+      "error": null,
+      "raw_file": "supplementary_2026/g6/probes/anthropic/m2_retry/haiku_M2.json"
+    }
+  ],
+  "all_targets_succeeded": true
+}

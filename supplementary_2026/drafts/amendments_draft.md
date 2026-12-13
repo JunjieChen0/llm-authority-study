@@ -60,6 +60,18 @@ Basis: the Anthropic Messages API as documented on 2026-12-12. Interface-layer o
 - **Timing**: 2026-12-12, before any pilot response existed.
 - **Effect**: request bodies only; Claude M1 cells are `structural_missing` (12 of the 36 Claude jobs per model).
 
+## A-7 (2026-12-12): Claude M2 sends the T1 schema without uniqueItems (as DEV-3)
+
+- **Observed** (G6 Anthropic batch `msgbatch_017a51LmuASKPmBGxL2uffMR`, Haiku M2):
+  ```
+  invalid_request_error: output_config.format.schema: For 'array' type, property 'uniqueItems' is not supported
+  ```
+- **Change**: Claude M2 sends the T1 schema with `uniqueItems` removed from `evidence_ids`; the field set and every type are unchanged. This mirrors DEV-3 for OpenAI's strict `json_schema`.
+- **Scope check**: only `schemas/T1.json` carries `uniqueItems`; `T2.json` and `T3.json` have no array-level uniqueness keyword, so nothing else changes.
+- **Enforcement**: duplicate `evidence_ids` are still blocked offline - the R0e/R0l validator (`replay/rules.py`) keeps its unique checker, so a duplicate reply is rejected exactly as before. The server-side constraint is one keyword weaker for Claude M2 only.
+- **Timing**: 2026-12-12, before any pilot response existed; verified with a single-request retry batch.
+- **Effect**: request bodies only.
+
 ## Pending interface amendments
 
 - Tool declaration is vendor-specific by decision on 2026-12-12: OpenAI follows DEV-4 (no tools, no `tool_choice`); Volcano keeps its recorded form (no declaration, history accepted); Anthropic follows the frozen text (declare fetch tool, `tool_choice {"type": "none"}`).

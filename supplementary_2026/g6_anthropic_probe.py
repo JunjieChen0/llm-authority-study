@@ -135,10 +135,87 @@ def usage_of(message: dict) -> dict:
             "thinking_tokens": usage.get("reasoning_output_tokens")}
 
 
+def run_m2_retry(client, report_path: Path, poll_seconds: int,
+                 poll_interval: int) -> dict:
+    """One Haiku M2 request with the A-7 schema (no uniqueItems), own subdirectory."""
+    case = json.loads((HERE / "t1" / "cases_T1.json").read_text(encoding="utf-8"))[0]
+    bundle = pc.prompt_bundle("T1", case, "boundary", pc.load_protocol())
+    params = build_params(bundle, "claude-haiku-5-5", 1024, "M2_json_schema")
+    custom_id = "g6-anthropic-haiku-m2-retry"
+    payload = [{"custom_id": custom_id, "params": params}]
+    input_ref = save("m2_retry/input.json",
+                     {"requests": payload, "input_sha256": pc.compact_sha(payload),
+                      "note": "A-7 schema: uniqueItems removed from evidence_ids",
+                      "at_utc": utc()})
+    created = client.post("/messages/batches", json={"requests": payload})
+    entry = {"input_ref": input_ref, "create_http_status": created.status_code,
+             "create_raw": save("m2_retry/create.json",
+                                created.json() if created.status_code == 200
+                                else created.text)}
+    if created.status_code != 200:
+        entry["result_type"] = "create_failed"
+        entry["error"] = created.text[:800]
+        _merge_report(report_path, entry)
+        return entry
+    batch = created.json()
+    batch_id = batch["id"]
+    deadline = time.time() + poll_seconds
+    last = batch
+    while time.time() < deadline:
+        time.sleep(poll_interval)
+        got = client.get(f"/messages/batches/{batch_id}")
+        if got.status_code == 200:
+            last = got.json()
+            if last.get("processing_status") == "ended":
+                break
+    entry.update(batch_id=batch_id, final=last,
+                 status_raw=save("m2_retry/status.json", last))
+    results_url = last.get("results_url")
+    if not results_url:
+        entry["result_type"] = "no_results_url"
+        _merge_report(report_path, entry)
+        return entry
+    text = client.get(results_url).text
+    entry["results_raw"] = save("m2_retry/results.jsonl", text)
+    first = json.loads(text.splitlines()[0]) if text.strip() else {}
+    result = first.get("result") or {}
+    kind = result.get("type")
+    message = result.get("message") or {}
+    entry.update(result_type=kind,
+                 returned_model=message.get("model"),
+                 stop_reason=message.get("stop_reason"),
+                 usage=usage_of(message) if message else {},
+                 content_text="".join(b.get("text", "") for b in message.get("content", [])
+                                      if b.get("type") == "text"),
+                 error=result.get("error"))
+    if kind == "succeeded":
+        entry["raw_file"] = save("m2_retry/haiku_M2.json",
+                                 {"custom_id": custom_id, "message": message})
+    _merge_report(report_path, entry)
+    return entry
+
+
+def _merge_report(report_path: Path, retry: dict) -> None:
+    report = json.loads(report_path.read_text(encoding="utf-8"))
+    report.setdefault("retries", []).append(retry)
+    first = report.get("batch", {}).get("final", {}).get("request_counts", {})
+    ok = (retry.get("result_type") == "succeeded")
+    report["status"] = ("completed_with_m2_retry"
+                        if ok else "partial_or_failed")
+    report["all_targets_succeeded"] = bool(ok and first.get("errored") == 1)
+    report["finished_at_utc"] = utc()
+    report_path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n",
+                           encoding="utf-8")
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--run", action="store_true")
+    ap.add_argument("--m2-retry", action="store_true",
+                    help="send one Haiku M2 request with the A-7 schema")
+    ap.add_argument("--proxy", default=None,
+                    help="egress proxy, e.g. http://127.0.0.1:7897 (HK egress gets 403)")
     ap.add_argument("--poll-seconds", type=int, default=7200)
     ap.add_argument("--poll-interval", type=int, default=60)
     args = ap.parse_args()
@@ -146,6 +223,20 @@ def main() -> int:
     case = json.loads((HERE / "t1" / "cases_T1.json").read_text(encoding="utf-8"))[0]
     bundle = pc.prompt_bundle("T1", case, "boundary", pc.load_protocol())
     requests = plan_requests(bundle)
+
+    if args.m2_retry:
+        key = os.environ.get("ANTHROPIC_API_KEY")
+        if not key:
+            raise SystemExit("ANTHROPIC_API_KEY missing")
+        client = httpx.Client(base_url=API, timeout=300, proxy=args.proxy,
+                              headers={"x-api-key": key,
+                                       "anthropic-version": ANTHROPIC_VERSION,
+                                       "content-type": "application/json"})
+        entry = run_m2_retry(client, REPORT, args.poll_seconds, args.poll_interval)
+        print(json.dumps({k: entry.get(k) for k in
+                          ("batch_id", "result_type", "returned_model", "stop_reason",
+                           "usage", "error")}, ensure_ascii=False, indent=1))
+        return 0
 
     if args.dry_run or not args.run:
         sent = [r for r in requests if r["params"] is not None]
@@ -164,7 +255,7 @@ def main() -> int:
     key = os.environ.get("ANTHROPIC_API_KEY")
     if not key:
         raise SystemExit("ANTHROPIC_API_KEY missing")
-    client = httpx.Client(base_url=API, timeout=300,
+    client = httpx.Client(base_url=API, timeout=300, proxy=args.proxy,
                           headers={"x-api-key": key,
                                    "anthropic-version": ANTHROPIC_VERSION,
                                    "content-type": "application/json"})
@@ -180,6 +271,7 @@ def main() -> int:
               "api_version": ANTHROPIC_VERSION, "endpoint": API + "/messages/batches",
               "credential_env": {"ANTHROPIC_API_KEY":
                                  "present" if key else "absent"},
+              "proxy": args.proxy,
               "plan_entries": len(requests), "request_count": len(sent),
               "input_ref": input_ref,
               "started_at_utc": utc(),

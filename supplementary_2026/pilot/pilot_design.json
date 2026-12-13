@@ -91,11 +91,11 @@
     "models_scope_note": "All nine models in protocol design.models run the pilot: six tier-A models, GPT-6.2-Sol (tier B, DEV-4 low), and the three Claude models on the official Anthropic Message Batches API. Gemini stays removed under DEV-5.",
     "jobs": {
       "path": "supplementary_2026/pilot/jobs.jsonl",
-      "sha256": "bc5b57307c0f116d196c31f83aebfb55fd6d5ede870365a4c86fc940c82be7b9"
+      "sha256": "42e2878b8319c74e5ec8d35c6a600aaf402554cb1157d823fd422c2624bda2a8"
     },
     "manifest": {
       "path": "supplementary_2026/pilot/pilot_manifest.json",
-      "sha256": "5b82953d7d2cc647564e7ada0492dbf4bfb1624c6121a5842a1007a5330bb076"
+      "sha256": "af880b6c5237f7aa0a85392211854d5c892b1291408486689e7330cc9edc4bc9"
     },
     "pilot_tasks": {
       "path": "supplementary_2026/pilot/pilot_tasks.json",

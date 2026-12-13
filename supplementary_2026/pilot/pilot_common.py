@@ -338,9 +338,11 @@ def build_body(model: dict, bundle: dict, mode: str) -> dict:
     elif mode == "M2_json_schema":
         if provider == "anthropic":
             output_config = body.setdefault("output_config", {})
+            # A-7: Anthropic rejects uniqueItems (as DEV-3 for OpenAI); the field
+            # set and types are unchanged and de-duplication stays an offline check.
             output_config["format"] = {"type": "json_schema",
                                        "schema": m2_schema(bundle["family"],
-                                                           drop_unique_items=False)}
+                                                           drop_unique_items=True)}
         else:
             body["response_format"] = {"type": "json_schema", "json_schema": {
                 "name": f"{bundle['family'].lower()}_dispatch",
