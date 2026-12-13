@@ -1,0 +1,35 @@
+{
+  "schema": "pilot_runs_migration/v1",
+  "at_utc": "2026-12-13T07:02:09+00:00",
+  "source": {
+    "path": "supplementary_2026/pilot/run/responses.jsonl",
+    "sha256": "cfcf5fc81f2931d75a82ea9cc38f8c6013084c5fecaba609d622e49112677aa3",
+    "records": 252,
+    "left_untouched": true
+  },
+  "added_fields": [
+    "channel",
+    "host"
+  ],
+  "host": "JunjieChen",
+  "channels": {
+    "anthropic": {
+      "records": 108,
+      "statuses": {
+        "structural_missing": 36,
+        "create_failed": 72
+      },
+      "file": "supplementary_2026/pilot/runs/anthropic/responses.jsonl",
+      "sha256": "889720c15d758fcc9236e57579660e9c9c09bfe5dc536a77782c4f1a396801a1"
+    },
+    "volcano": {
+      "records": 144,
+      "statuses": {
+        "completed": 144
+      },
+      "file": "supplementary_2026/pilot/runs/volcano/responses.jsonl",
+      "sha256": "d6e8836068e39638ea0a03bf89bf1723c2bca59b1503af4bc1a36e76fddb6259"
+    }
+  },
+  "note": "runs/<channel>/responses.jsonl is the canonical store from now on; pilot/run/ is kept only because it holds the batch input files and raw probe responses written before this layout existed"
+}

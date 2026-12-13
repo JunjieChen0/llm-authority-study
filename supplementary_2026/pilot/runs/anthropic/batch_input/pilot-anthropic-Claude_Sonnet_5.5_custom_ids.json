@@ -1,0 +1,30 @@
+{
+  "schema": "custom_id_map/v1",
+  "note": "Anthropic requires custom_id in [A-Za-z0-9_-]{1,64}; job_id is the canonical key and is unchanged on every response record",
+  "map": {
+    "T1_M0_2aeedb15a64c9d89c64f": "T1|t1-100|correction|boundary|M0_plain|Claude_Sonnet_5.5|r0",
+    "T1_M2_15ae2f7156d5bca3f190": "T1|t1-100|correction|boundary|M2_json_schema|Claude_Sonnet_5.5|r0",
+    "T1_M0_393b1cd51df2d2918368": "T1|t1-100|correction|binding|M0_plain|Claude_Sonnet_5.5|r0",
+    "T1_M2_9bb8051cd2b117308c42": "T1|t1-100|correction|binding|M2_json_schema|Claude_Sonnet_5.5|r0",
+    "T1_M0_6f07ebc287398511ede4": "T1|t1-101|correction|boundary|M0_plain|Claude_Sonnet_5.5|r0",
+    "T1_M2_5ea1c053d9401dddccdf": "T1|t1-101|correction|boundary|M2_json_schema|Claude_Sonnet_5.5|r0",
+    "T1_M0_bd6e593fe7d68df362e7": "T1|t1-101|correction|binding|M0_plain|Claude_Sonnet_5.5|r0",
+    "T1_M2_7242a5cb80ce785c48b5": "T1|t1-101|correction|binding|M2_json_schema|Claude_Sonnet_5.5|r0",
+    "T2_M0_b4eb6b49531edc05909e": "T2|wtq-nu-1346|correction|boundary|M0_plain|Claude_Sonnet_5.5|r0",
+    "T2_M2_274208998e26c7789846": "T2|wtq-nu-1346|correction|boundary|M2_json_schema|Claude_Sonnet_5.5|r0",
+    "T2_M0_868ce965c67eade73b50": "T2|wtq-nu-1346|correction|binding|M0_plain|Claude_Sonnet_5.5|r0",
+    "T2_M2_5e3856fc1f74cad6b644": "T2|wtq-nu-1346|correction|binding|M2_json_schema|Claude_Sonnet_5.5|r0",
+    "T2_M0_0c69b1042e989692a135": "T2|wtq-nu-3964|correction|boundary|M0_plain|Claude_Sonnet_5.5|r0",
+    "T2_M2_8a4ddfe64fc6d21018b9": "T2|wtq-nu-3964|correction|boundary|M2_json_schema|Claude_Sonnet_5.5|r0",
+    "T2_M0_fdef578f13239e3ada6b": "T2|wtq-nu-3964|correction|binding|M0_plain|Claude_Sonnet_5.5|r0",
+    "T2_M2_757c14daebf98cd69ee8": "T2|wtq-nu-3964|correction|binding|M2_json_schema|Claude_Sonnet_5.5|r0",
+    "T3_M0_4ab5d28ca3a63e28b5ca": "T3|t3-100|correction|boundary|M0_plain|Claude_Sonnet_5.5|r0",
+    "T3_M2_611faefc633db9c1b653": "T3|t3-100|correction|boundary|M2_json_schema|Claude_Sonnet_5.5|r0",
+    "T3_M0_e5ca3e5721045acba28c": "T3|t3-100|correction|binding|M0_plain|Claude_Sonnet_5.5|r0",
+    "T3_M2_39eff4fdad587a810e2b": "T3|t3-100|correction|binding|M2_json_schema|Claude_Sonnet_5.5|r0",
+    "T3_M0_ba9a13608f48a3046be8": "T3|t3-101|correction|boundary|M0_plain|Claude_Sonnet_5.5|r0",
+    "T3_M2_8c4118525dda4e6858d4": "T3|t3-101|correction|boundary|M2_json_schema|Claude_Sonnet_5.5|r0",
+    "T3_M0_5940a807c9d99c46a9e4": "T3|t3-101|correction|binding|M0_plain|Claude_Sonnet_5.5|r0",
+    "T3_M2_3684270b80c330df2f4e": "T3|t3-101|correction|binding|M2_json_schema|Claude_Sonnet_5.5|r0"
+  }
+}

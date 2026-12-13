@@ -1,0 +1,19 @@
+{
+  "model": "Claude Haiku 5.5",
+  "channel": "anthropic_message_batches",
+  "api": "POST /v1/messages/batches",
+  "requested_model": "claude-haiku-5-5",
+  "batch_label": "pilot-anthropic-Claude_Haiku_5.5",
+  "jobs": 24,
+  "records": 24,
+  "structural_missing": 0,
+  "record_ids_unique": true,
+  "repeats": [
+    0
+  ],
+  "analysis_eligible": false,
+  "file": "supplementary_2026/pilot/runs/anthropic/batch_input/pilot-anthropic-Claude_Haiku_5.5.jsonl",
+  "sha256": "e71c1e1a2f46742324bbd209ab72dbaefed1dc05ed5770203c9d19f09f2a2075",
+  "bytes": 64344,
+  "submission": "submitted"
+}

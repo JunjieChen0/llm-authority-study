@@ -32,12 +32,19 @@
         "generation_check": {
           "checked_at_local_date": "2026-12-12",
           "source": "https://volcengine.com/docs/82379/2188958 (Coding Plan OpenCode model configuration)",
-          "doubao_models_listed": ["doubao-seed-evolving", "doubao-seed-2.1-pro", "doubao-seed-2.1-lite", "doubao-seed-2.0-mini"],
+          "doubao_models_listed": [
+            "doubao-seed-evolving",
+            "doubao-seed-2.1-pro",
+            "doubao-seed-2.1-lite",
+            "doubao-seed-2.0-mini"
+          ],
           "finding": "No Doubao generation newer than seed-2-1 is listed under Coding Plan. doubao-seed-evolving is a rolling weekly-updated alias with no pinned date, so it cannot satisfy the frozen fixed-version requirement and was not selected. Highest pinned general-text generation is 2.1; lite is the cheapest tier in that generation.",
           "conclusion": "doubao-seed-2-1-lite-260915 satisfies both frozen rules: latest pinned general-text generation and cheapest tier within it."
         },
         "thinking": "disabled",
-        "thinking_probe": {"type": "disabled"},
+        "thinking_probe": {
+          "type": "disabled"
+        },
         "reasoning_tokens_probe": 0
       }
     },
@@ -90,7 +97,118 @@
       "report": "supplementary_2026/g6_report_volcano.json"
     },
     "endpoint_id": "not_applicable",
-    "endpoint_id_note": "Coding Plan uses model-name routing, not Ark endpoint IDs. The frozen plan's endpoint_id field applies only to Ark endpoint-based billing; here record channel and returned model instead."
+    "endpoint_id_note": "Coding Plan uses model-name routing, not Ark endpoint IDs. The frozen plan's endpoint_id field applies only to Ark endpoint-based billing; here record channel and returned model instead.",
+    "coding_plan": {
+      "plan": "Pro",
+      "monthly_price_cny": 200,
+      "confirmed_by": "author, 2026-12-13",
+      "quotas": {
+        "per_5h_requests": 6000,
+        "per_week_requests": 45000,
+        "per_month_requests": 90000,
+        "derived_rpm_ceiling": 20.0
+      },
+      "windows": {
+        "per_5h": "5 h cycles from the first request",
+        "per_week": "Monday 00:00:00 reset",
+        "per_month": "1st of each subscription month, 00:00:00"
+      },
+      "terms_note": "the plan entitlement applies to supported coding tools only; the vendor docs state it cannot be used for API calls, and use of the Coding Plan base URL/key outside AI tools may be treated as abuse with suspension or a ban as the consequence",
+      "use": "pilot only; the formal run moves to the pay-as-you-go channel",
+      "source": [
+        "https://ark.volcengine.com/docs/coding-plan-personal-plan-overview (updated 2026-12-10)",
+        "https://console.volcengine.com/ark/region:cn-beijing/docs/coding-plan-personal-faq (updated 2026-11-30)"
+      ],
+      "read_at": "2026-12-13"
+    },
+    "pay_as_you_go": {
+      "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+      "api_key_env": "ARK_API_KEY",
+      "auth": "Authorization: Bearer <key>",
+      "key_note": "a regular Ark pay-as-you-go API key from the console's API Key management page; the Coding Plan key is not used on this channel",
+      "models": {
+        "Doubao": {
+          "model_id": "doubao-seed-2-1-lite-260915",
+          "price_cny_per_1m_tokens": {
+            "input": 0.8,
+            "cache_hit": 0.16,
+            "output": 2.7,
+            "input_audio": 12.0,
+            "cache_hit_audio": 2.4
+          },
+          "batch_price_cny_per_1m_tokens": {
+            "input": 0.4,
+            "cache_hit": 0.16,
+            "output": 1.35
+          },
+          "limits": {
+            "rpm": 30000,
+            "tpm": 5000000,
+            "concurrency": null
+          }
+        },
+        "GLM-5.4": {
+          "model_id": "glm-5-4-261123",
+          "price_cny_per_1m_tokens": {
+            "input": 8.0,
+            "cache_hit": 2.0,
+            "output": 28.0
+          },
+          "batch_price_cny_per_1m_tokens": null,
+          "limits": {
+            "rpm": 3000,
+            "tpm": 3000000,
+            "concurrency": null
+          }
+        },
+        "Kimi K3.1 Pro": {
+          "model_id": "kimi-k3-1-pro-261024",
+          "price_cny_per_1m_tokens": {
+            "input": 13.0,
+            "cache_hit": 1.3,
+            "output": 68.0
+          },
+          "batch_price_cny_per_1m_tokens": null,
+          "limits": {
+            "rpm": 3000,
+            "tpm": 3000000,
+            "concurrency": 10
+          }
+        },
+        "DeepSeek-V4.1-Flash": {
+          "model_id": "deepseek-v4-1-flash-261017",
+          "price_cny_per_1m_tokens": {
+            "input": 1.0,
+            "cache_hit": 0.02,
+            "output": 4.0,
+            "peak_input": 2.0,
+            "peak_cache_hit": 0.04,
+            "peak_output": 8.0
+          },
+          "batch_price_cny_per_1m_tokens": {
+            "input": 1.0,
+            "cache_hit": 0.02,
+            "output": 4.0
+          },
+          "limits": {
+            "rpm": 3000,
+            "tpm": 5000000,
+            "concurrency": 5
+          },
+          "peak_note": "DeepSeek-V4.1-Flash is priced per period: idle-time rates and peak-time rates; the peak column is used when the platform routes the call to the peak tier"
+        }
+      },
+      "limits_note": "model-level limits are set by Ark and are not adjustable; endpoint limits can be lowered by the user but never above the model level; RPM, TPM and the in-flight concurrency are checked independently and any of them can return 429",
+      "burst_guidance": "keep the token growth rate within 20% every 3 minutes",
+      "sources": [
+        "https://www.volcengine.com/docs/82379/1330310 (model list: model IDs, RPM, TPM, concurrency; read 2026-12-13)",
+        "https://console.volcengine.com/ark/region:cn-beijing/docs/ark/model-pricing (online inference and batch inference prices, updated 2026-12-12; read 2026-12-13)",
+        "https://docs.volcengine.com/docs/ark/traffic-burst-handling-best-practices (rate-limit types and burst guidance; read 2026-12-13)"
+      ],
+      "read_at": "2026-12-13",
+      "use": "reference only: the formal run stays on the Coding Plan channel per the vendor clarification and the author's confirmation; the prices and limits here are kept so the alternative channel is documented and priceable"
+    },
+    "billing_note": "ARK_AGENT_PLAN_API_KEY / https://ark.cn-beijing.volces.com/api/coding/v3 is the Coding Plan subscription channel (author's account: Pro plan, confirmed 2026-12-13). Vendor clarified and the author confirmed that Coding Plan may be used for this formal experiment, so the pilot and the formal run both use it. Usage is recorded per response; no USD per-call price is inferred. The pay-as-you-go channel (api/v3) is documented under volcano.pay_as_you_go as a priced reference only and is not used."
   },
   "other_channels": {
     "OpenAI": {
@@ -200,7 +318,11 @@
       ],
       "calls_billed": 10
     },
-    "Anthropic": {"status": "pending_pilot", "api_key_env": "not_set_locally", "base_url": "https://api.anthropic.com/v1"},
+    "Anthropic": {
+      "status": "pending_pilot",
+      "api_key_env": "not_set_locally",
+      "base_url": "https://api.anthropic.com/v1"
+    },
     "Gemini": {
       "status": "removed_DEV-5",
       "api_key_env": "GEMINI_API_KEY",
@@ -268,6 +390,70 @@
         "Batch API blocked by an account-level precondition; check billing/tier before the formal run",
         "Function-call history needs a captured thought_signature, so the replay path must record raw parts, not reconstructed ones"
       ]
+    },
+    "Volcano": {
+      "source": "https://console.volcengine.com/ark/region:cn-beijing/docs/ark/model-pricing",
+      "currency": "CNY",
+      "note": "Ark bills in CNY; the Coding Plan channel used for this experiment is a subscription and is not billed per token. The pay-as-you-go prices under volcano.pay_as_you_go are a reference only.",
+      "volcano_pay_as_you_go": {
+        "Doubao": {
+          "model_id": "doubao-seed-2-1-lite-260915",
+          "cny_per_1m_tokens": {
+            "input": 0.8,
+            "cache_hit": 0.16,
+            "output": 2.7,
+            "input_audio": 12.0,
+            "cache_hit_audio": 2.4
+          },
+          "limits": {
+            "rpm": 30000,
+            "tpm": 5000000,
+            "concurrency": null
+          }
+        },
+        "GLM-5.4": {
+          "model_id": "glm-5-4-261123",
+          "cny_per_1m_tokens": {
+            "input": 8.0,
+            "cache_hit": 2.0,
+            "output": 28.0
+          },
+          "limits": {
+            "rpm": 3000,
+            "tpm": 3000000,
+            "concurrency": null
+          }
+        },
+        "Kimi K3.1 Pro": {
+          "model_id": "kimi-k3-1-pro-261024",
+          "cny_per_1m_tokens": {
+            "input": 13.0,
+            "cache_hit": 1.3,
+            "output": 68.0
+          },
+          "limits": {
+            "rpm": 3000,
+            "tpm": 3000000,
+            "concurrency": 10
+          }
+        },
+        "DeepSeek-V4.1-Flash": {
+          "model_id": "deepseek-v4-1-flash-261017",
+          "cny_per_1m_tokens": {
+            "input": 1.0,
+            "cache_hit": 0.02,
+            "output": 4.0,
+            "peak_input": 2.0,
+            "peak_cache_hit": 0.04,
+            "peak_output": 8.0
+          },
+          "limits": {
+            "rpm": 3000,
+            "tpm": 5000000,
+            "concurrency": 5
+          }
+        }
+      }
     }
   }
 }

@@ -1,0 +1,544 @@
+{
+  "schema": "pilot_budget_recompute/v1",
+  "measured": {
+    "gpt-6-luna": {
+      "tier": "A",
+      "modes_sent": [
+        "M0_plain",
+        "M1_json_mode",
+        "M2_json_schema"
+      ],
+      "modes_structural_missing": [],
+      "per_mode": {
+        "M0_plain": {
+          "n": 12,
+          "mean_input": 508.67,
+          "mean_output": 39.0,
+          "mean_reasoning": 0.0,
+          "max_output": 57
+        },
+        "M1_json_mode": {
+          "n": 12,
+          "mean_input": 508.67,
+          "mean_output": 42.0,
+          "mean_reasoning": 0.0,
+          "max_output": 60
+        },
+        "M2_json_schema": {
+          "n": 12,
+          "mean_input": 552.33,
+          "mean_output": 44.0,
+          "mean_reasoning": 0.0,
+          "max_output": 62
+        }
+      },
+      "mean_input_tokens": 523.22,
+      "mean_output_tokens": 41.67,
+      "mean_reasoning_tokens": 0.0
+    },
+    "Claude Haiku 5.5": {
+      "tier": "A",
+      "modes_sent": [
+        "M0_plain",
+        "M2_json_schema"
+      ],
+      "modes_structural_missing": [
+        "M1_json_mode"
+      ],
+      "per_mode": {
+        "M0_plain": {
+          "n": 12,
+          "mean_input": 1091.33,
+          "mean_output": 175.67,
+          "mean_reasoning": 0.0,
+          "max_output": 325
+        },
+        "M2_json_schema": {
+          "n": 12,
+          "mean_input": 1338.67,
+          "mean_output": 65.67,
+          "mean_reasoning": 0.0,
+          "max_output": 116
+        }
+      },
+      "mean_input_tokens": 1215.0,
+      "mean_output_tokens": 120.67,
+      "mean_reasoning_tokens": 0.0
+    },
+    "GLM-5.4": {
+      "tier": "A",
+      "modes_sent": [
+        "M0_plain",
+        "M1_json_mode",
+        "M2_json_schema"
+      ],
+      "modes_structural_missing": [],
+      "per_mode": {
+        "M0_plain": {
+          "n": 12,
+          "mean_input": 499.5,
+          "mean_output": 59.42,
+          "mean_reasoning": 18.08,
+          "max_output": 90
+        },
+        "M1_json_mode": {
+          "n": 12,
+          "mean_input": 615.5,
+          "mean_output": 62.5,
+          "mean_reasoning": 22.25,
+          "max_output": 116
+        },
+        "M2_json_schema": {
+          "n": 12,
+          "mean_input": 653.5,
+          "mean_output": 53.25,
+          "mean_reasoning": 17.25,
+          "max_output": 129
+        }
+      },
+      "mean_input_tokens": 589.5,
+      "mean_output_tokens": 58.39,
+      "mean_reasoning_tokens": 19.19
+    },
+    "Kimi K3.1 Pro": {
+      "tier": "A",
+      "modes_sent": [
+        "M0_plain",
+        "M1_json_mode",
+        "M2_json_schema"
+      ],
+      "modes_structural_missing": [],
+      "per_mode": {
+        "M0_plain": {
+          "n": 12,
+          "mean_input": 562.67,
+          "mean_output": 44.92,
+          "mean_reasoning": 0.0,
+          "max_output": 72
+        },
+        "M1_json_mode": {
+          "n": 12,
+          "mean_input": 609.67,
+          "mean_output": 44.0,
+          "mean_reasoning": 0.0,
+          "max_output": 64
+        },
+        "M2_json_schema": {
+          "n": 12,
+          "mean_input": 668.67,
+          "mean_output": 44.08,
+          "mean_reasoning": 0.0,
+          "max_output": 64
+        }
+      },
+      "mean_input_tokens": 613.67,
+      "mean_output_tokens": 44.33,
+      "mean_reasoning_tokens": 0.0
+    },
+    "DeepSeek-V4.1-Flash": {
+      "tier": "A",
+      "modes_sent": [
+        "M0_plain",
+        "M1_json_mode",
+        "M2_json_schema"
+      ],
+      "modes_structural_missing": [],
+      "per_mode": {
+        "M0_plain": {
+          "n": 12,
+          "mean_input": 530.5,
+          "mean_output": 42.0,
+          "mean_reasoning": 0.0,
+          "max_output": 64
+        },
+        "M1_json_mode": {
+          "n": 12,
+          "mean_input": 552.5,
+          "mean_output": 44.92,
+          "mean_reasoning": 0.0,
+          "max_output": 71
+        },
+        "M2_json_schema": {
+          "n": 12,
+          "mean_input": 609.83,
+          "mean_output": 44.17,
+          "mean_reasoning": 0.0,
+          "max_output": 71
+        }
+      },
+      "mean_input_tokens": 564.28,
+      "mean_output_tokens": 43.7,
+      "mean_reasoning_tokens": 0.0
+    },
+    "Doubao": {
+      "tier": "A",
+      "modes_sent": [
+        "M0_plain",
+        "M1_json_mode",
+        "M2_json_schema"
+      ],
+      "modes_structural_missing": [],
+      "per_mode": {
+        "M0_plain": {
+          "n": 12,
+          "mean_input": 575.17,
+          "mean_output": 46.67,
+          "mean_reasoning": 0.0,
+          "max_output": 71
+        },
+        "M1_json_mode": {
+          "n": 12,
+          "mean_input": 706.17,
+          "mean_output": 46.92,
+          "mean_reasoning": 0.0,
+          "max_output": 70
+        },
+        "M2_json_schema": {
+          "n": 12,
+          "mean_input": 747.83,
+          "mean_output": 46.75,
+          "mean_reasoning": 0.0,
+          "max_output": 70
+        }
+      },
+      "mean_input_tokens": 676.39,
+      "mean_output_tokens": 46.78,
+      "mean_reasoning_tokens": 0.0
+    },
+    "GPT-6.2-Sol": {
+      "tier": "B",
+      "modes_sent": [
+        "M0_plain",
+        "M1_json_mode",
+        "M2_json_schema"
+      ],
+      "modes_structural_missing": [],
+      "per_mode": {
+        "M0_plain": {
+          "n": 12,
+          "mean_input": 508.67,
+          "mean_output": 45.92,
+          "mean_reasoning": 0.0,
+          "max_output": 76
+        },
+        "M1_json_mode": {
+          "n": 12,
+          "mean_input": 508.67,
+          "mean_output": 49.83,
+          "mean_reasoning": 0.0,
+          "max_output": 79
+        },
+        "M2_json_schema": {
+          "n": 12,
+          "mean_input": 552.33,
+          "mean_output": 44.0,
+          "mean_reasoning": 0.0,
+          "max_output": 62
+        }
+      },
+      "mean_input_tokens": 523.22,
+      "mean_output_tokens": 46.58,
+      "mean_reasoning_tokens": 0.0
+    },
+    "Claude Sonnet 5.5": {
+      "tier": "B",
+      "modes_sent": [
+        "M0_plain",
+        "M2_json_schema"
+      ],
+      "modes_structural_missing": [
+        "M1_json_mode"
+      ],
+      "per_mode": {
+        "M0_plain": {
+          "n": 12,
+          "mean_input": 1091.33,
+          "mean_output": 130.17,
+          "mean_reasoning": 0.0,
+          "max_output": 189
+        },
+        "M2_json_schema": {
+          "n": 12,
+          "mean_input": 1338.67,
+          "mean_output": 63.25,
+          "mean_reasoning": 0.0,
+          "max_output": 113
+        }
+      },
+      "mean_input_tokens": 1215.0,
+      "mean_output_tokens": 96.71,
+      "mean_reasoning_tokens": 0.0
+    },
+    "Claude Opus 5.5": {
+      "tier": "B",
+      "modes_sent": [
+        "M0_plain",
+        "M2_json_schema"
+      ],
+      "modes_structural_missing": [
+        "M1_json_mode"
+      ],
+      "per_mode": {
+        "M0_plain": {
+          "n": 12,
+          "mean_input": 1092.33,
+          "mean_output": 83.83,
+          "mean_reasoning": 16.92,
+          "max_output": 147
+        },
+        "M2_json_schema": {
+          "n": 12,
+          "mean_input": 1339.67,
+          "mean_output": 73.58,
+          "mean_reasoning": 10.75,
+          "max_output": 117
+        }
+      },
+      "mean_input_tokens": 1216.0,
+      "mean_output_tokens": 78.7,
+      "mean_reasoning_tokens": 13.84
+    }
+  },
+  "pilot_actual_spend": {
+    "Anthropic": {
+      "usd": 0.120205,
+      "calls": 72,
+      "tokens_in": 87504,
+      "tokens_out": 7106
+    },
+    "Volcano": {
+      "usd": 0.0,
+      "calls": 144,
+      "tokens_in": 87978,
+      "tokens_out": 6955
+    },
+    "OpenAI": {
+      "usd": 0.028538,
+      "calls": 72,
+      "tokens_in": 37672,
+      "tokens_out": 3177
+    }
+  },
+  "full_run": {
+    "gpt-6-luna": {
+      "tier": "A",
+      "modes": [
+        "M0_plain",
+        "M1_json_mode",
+        "M2_json_schema"
+      ],
+      "calls": 10800,
+      "tokens_in": 5650776,
+      "tokens_out": 450036,
+      "usd": 0.395,
+      "billing": "list price x Batch 50%"
+    },
+    "Claude Haiku 5.5": {
+      "tier": "A",
+      "modes": [
+        "M0_plain",
+        "M2_json_schema"
+      ],
+      "calls": 7200,
+      "tokens_in": 8748000,
+      "tokens_out": 868824,
+      "usd": 0.6546,
+      "billing": "list price x Batch 50%"
+    },
+    "GLM-5.4": {
+      "tier": "A",
+      "modes": [
+        "M0_plain",
+        "M1_json_mode",
+        "M2_json_schema"
+      ],
+      "calls": 10800,
+      "tokens_in": 6366600,
+      "tokens_out": 630612,
+      "usd": null,
+      "billing": "Volcano Coding Plan subscription: calls recorded, no USD inferred"
+    },
+    "Kimi K3.1 Pro": {
+      "tier": "A",
+      "modes": [
+        "M0_plain",
+        "M1_json_mode",
+        "M2_json_schema"
+      ],
+      "calls": 10800,
+      "tokens_in": 6627636,
+      "tokens_out": 478764,
+      "usd": null,
+      "billing": "Volcano Coding Plan subscription: calls recorded, no USD inferred"
+    },
+    "DeepSeek-V4.1-Flash": {
+      "tier": "A",
+      "modes": [
+        "M0_plain",
+        "M1_json_mode",
+        "M2_json_schema"
+      ],
+      "calls": 10800,
+      "tokens_in": 6094224,
+      "tokens_out": 471960,
+      "usd": null,
+      "billing": "Volcano Coding Plan subscription: calls recorded, no USD inferred"
+    },
+    "Doubao": {
+      "tier": "A",
+      "modes": [
+        "M0_plain",
+        "M1_json_mode",
+        "M2_json_schema"
+      ],
+      "calls": 10800,
+      "tokens_in": 7305012,
+      "tokens_out": 505224,
+      "usd": null,
+      "billing": "Volcano Coding Plan subscription: calls recorded, no USD inferred"
+    },
+    "GPT-6.2-Sol": {
+      "tier": "B",
+      "modes": [
+        "M0_plain",
+        "M1_json_mode",
+        "M2_json_schema"
+      ],
+      "calls": 1200,
+      "tokens_in": 627864,
+      "tokens_out": 55896,
+      "usd": 0.9073,
+      "billing": "list price x Batch 50%"
+    },
+    "Claude Sonnet 5.5": {
+      "tier": "B",
+      "modes": [
+        "M0_plain",
+        "M2_json_schema"
+      ],
+      "calls": 1200,
+      "tokens_in": 1458000,
+      "tokens_out": 116052,
+      "usd": 2.0383,
+      "billing": "list price x Batch 50%"
+    },
+    "Claude Opus 5.5": {
+      "tier": "B",
+      "modes": [
+        "M0_plain",
+        "M2_json_schema"
+      ],
+      "calls": 1200,
+      "tokens_in": 1459200,
+      "tokens_out": 94440,
+      "usd": 3.8628,
+      "billing": "list price x Batch 50%"
+    }
+  },
+  "full_run_calls": {
+    "foreign": 21600,
+    "volcano": 43200,
+    "total": 64800
+  },
+  "full_run_usd_by_account": {
+    "OpenAI": 1.3024,
+    "Anthropic": 6.5557
+  },
+  "full_run_usd_total_foreign": 7.8581,
+  "frozen_baseline_usd": {
+    "OpenAI": 3.6,
+    "Anthropic": 7.92,
+    "Gemini": 4.32
+  },
+  "frozen_baseline_foreign_ex_gemini": 11.52,
+  "credits_usd": {
+    "OpenAI": {
+      "prepaid_usd": 11.0,
+      "available_usd": 10.21,
+      "source": "author's account reading, 2026-12-13"
+    },
+    "Anthropic": {
+      "monthly_cap_usd": 20.0,
+      "used_this_month_usd": 0.12,
+      "remaining_usd": 19.88,
+      "resets": "2027-01-01",
+      "source": "author's console reading, 2026-12-13 (console may lag)"
+    }
+  },
+  "frozen_plan_credits_usd": {
+    "OpenAI": 10.0,
+    "Anthropic": 15.0,
+    "source": "protocol_draft.json budget.credits_usd (frozen plan; not used as the operative balance)"
+  },
+  "utilisation": {
+    "OpenAI": 0.1276,
+    "Anthropic": 0.3298
+  },
+  "adjustment_rules_text": "recompute after pilot; drop M1 then shrink B tier if >80% of any account; upgrade B repeats to 3 if measured cost is below half and all accounts stay <=80%; remove Gemini before the formal run if any prespecified condition is met",
+  "decisions": {
+    "M1_dropped": {
+      "Claude Haiku 5.5": [
+        "M1_json_mode"
+      ],
+      "Claude Sonnet 5.5": [
+        "M1_json_mode"
+      ],
+      "Claude Opus 5.5": [
+        "M1_json_mode"
+      ]
+    },
+    "drop_M1_applied": true,
+    "over_80pct_accounts": [],
+    "over_80pct_status": "evaluated against the balances supplied on 2026-12-13",
+    "balance_checks": {
+      "OpenAI": {
+        "available_usd": 10.21,
+        "prepaid_usd": 11.0,
+        "formal_run_usd": 1.3024,
+        "within_available": true,
+        "headroom_usd": 8.9076,
+        "utilisation": 0.1276
+      },
+      "Anthropic": {
+        "monthly_cap_usd": 20.0,
+        "used_this_month_usd": 0.12,
+        "remaining_usd": 19.88,
+        "formal_run_usd": 6.5557,
+        "within_remaining": true,
+        "headroom_usd": 13.3243,
+        "utilisation": 0.3298,
+        "console_lag_note": "the 0.12 USD console figure may lag the billing system; the Claude pilot was billed at 0.120205 USD by our own token accounting"
+      }
+    },
+    "claude_pilot_cost_check": {
+      "token_based_usd": 0.120205,
+      "console_usd": 0.12,
+      "difference_usd": 0.000205,
+      "material": false,
+      "reading": "the token accounting matches the console figure to within a fraction of a cent, which also corroborates pricing the Claude pilot at the Message Batches half rate"
+    },
+    "openai_within_available": true,
+    "anthropic_within_remaining": true,
+    "shrink_B_required": false,
+    "measured_below_half_of_frozen": false,
+    "measured_vs_frozen_ratio": 0.6821,
+    "B_repeats_upgrade_to_3": false,
+    "B_upgrade_cost_usd": null,
+    "B_upgrade_utilisation": null,
+    "gemini": "removed under DEV-5; not in the pilot and absent from the recomputed budget",
+    "B_total_usd": 6.8084,
+    "B_upgrade_counterfactual_usd": 11.2623,
+    "B_upgrade_counterfactual_utilisation": null,
+    "rule_outcomes": {
+      "M1_dropped": "applied: Claude M1 is unsupported, so Haiku runs 7,200 calls instead of 10,800 (A-6a)",
+      "shrink_B": "not triggered: the highest account utilisation against the actual balances is 33.0% (limit 80%)",
+      "B_upgrade": "not triggered: measured 7.8581 USD is 68.2% of the frozen 11.52 USD baseline and has to fall below 50%; B repeats stay at 2",
+      "gemini": "DEV-5 removed Gemini before the pilot, so it is absent from the recomputed budget (frozen estimate carried 4.32 USD for it)"
+    }
+  },
+  "notes": [
+    "Pilot prompts use the correction condition only; clean prompts are shorter, so the recomputed input-token mean is a slight upper bound for the formal run.",
+    "Batch discount applied to every OpenAI and Anthropic figure (50%); Volcano is a Coding Plan subscription and carries calls, not USD.",
+    "Completion totals already include reasoning tokens for OpenAI-shaped models; they are reported separately and not added twice."
+  ]
+}

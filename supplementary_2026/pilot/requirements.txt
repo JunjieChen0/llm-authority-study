@@ -1,0 +1,16 @@
+# Pilot package runtime dependencies, exported from the interpreter the pilot
+# scripts were executed with (.g7-venv, Python 3.13.14) and pruned to the
+# third-party packages the scripts actually import.
+#
+# Direct imports:
+#   httpx            pilot_generate.py, g6_anthropic_probe.py
+#   json-repair      replay/rules.py (reached through pilot_common)
+#   pydantic         replay/rules.py (schema validation of a decoded reply)
+# Everything else is the standard library (argparse, collections, csv, datetime,
+# decimal, hashlib, json, os, random, re, socket, subprocess, sys, time, pathlib).
+#
+# The Volcano leg runs as `pilot_generate.py --provider volcano`, so the Alibaba
+# Cloud host needs nothing beyond this file and the Volcano key.
+httpx==0.29.0
+json-repair==0.64.10
+pydantic==2.14.4

@@ -1,0 +1,45 @@
+{
+  "final_status": {
+    "id": "batch_6b1e411969748190a8f67063f661e1e0",
+    "object": "batch",
+    "endpoint": "/v1/chat/completions",
+    "model": "gpt-6-luna",
+    "errors": null,
+    "input_file_id": "file-JKrHtTxEgtVJrM8bVQ6AqG",
+    "completion_window": "24h",
+    "status": "completed",
+    "output_file_id": "file-JcrMk1gaSNpMgmtVYEizMg",
+    "error_file_id": null,
+    "created_at": 1797144857,
+    "in_progress_at": 1797144858,
+    "expires_at": 1797231257,
+    "finalizing_at": 1797144902,
+    "completed_at": 1797144905,
+    "failed_at": null,
+    "expired_at": null,
+    "cancelling_at": null,
+    "cancelled_at": null,
+    "request_counts": {
+      "total": 36,
+      "completed": 36,
+      "failed": 0
+    },
+    "usage": {
+      "input_tokens": 18836,
+      "output_tokens": 1500,
+      "total_tokens": 20336,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "metadata": {
+      "gate": "pilot",
+      "model": "gpt-6-luna",
+      "label": "pilot-openai-gpt-6-luna"
+    }
+  },
+  "at_utc": "2026-12-13T07:07:20+00:00"
+}

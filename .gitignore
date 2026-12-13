@@ -1,3 +1,7 @@
 __pycache__/
 *.py[cod]
 supplementary_2026/sources/WikiTableQuestions-1.0.2-compact.zip
+
+# pilot scratch: offline test artefacts and the pre-layout run directory
+supplementary_2026/pilot/offline/
+supplementary_2026/pilot/run/

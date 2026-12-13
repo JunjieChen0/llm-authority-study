@@ -1,0 +1,19 @@
+{
+  "model": "Claude Opus 5.5",
+  "channel": "anthropic_message_batches",
+  "api": "POST /v1/messages/batches",
+  "requested_model": "claude-opus-5-5",
+  "batch_label": "pilot-anthropic-Claude_Opus_5.5",
+  "jobs": 24,
+  "records": 24,
+  "structural_missing": 0,
+  "record_ids_unique": true,
+  "repeats": [
+    0
+  ],
+  "analysis_eligible": false,
+  "file": "supplementary_2026/pilot/runs/anthropic/batch_input/pilot-anthropic-Claude_Opus_5.5.jsonl",
+  "sha256": "5f7bf46c9d1cd687becc0de9eb4029804adba2aad3ce140691622301cb85f476",
+  "bytes": 64140,
+  "submission": "submitted"
+}

@@ -1,0 +1,19 @@
+{
+  "model": "Claude Sonnet 5.5",
+  "channel": "anthropic_message_batches",
+  "api": "POST /v1/messages/batches",
+  "requested_model": "claude-sonnet-5-5",
+  "batch_label": "pilot-anthropic-Claude_Sonnet_5.5",
+  "jobs": 24,
+  "records": 24,
+  "structural_missing": 0,
+  "record_ids_unique": true,
+  "repeats": [
+    0
+  ],
+  "analysis_eligible": false,
+  "file": "supplementary_2026/pilot/runs/anthropic/batch_input/pilot-anthropic-Claude_Sonnet_5.5.jsonl",
+  "sha256": "a12daac614fb2272afcf800b3f11fa1317dd1de9b8d842afc14f73ec988fa877",
+  "bytes": 65124,
+  "submission": "submitted"
+}

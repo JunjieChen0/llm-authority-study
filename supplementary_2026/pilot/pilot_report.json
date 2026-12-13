@@ -1,0 +1,441 @@
+{
+  "schema": "pilot_report/v1",
+  "scope": "replay_only: every pilot record is analysis_eligible false",
+  "design_status": "signed_off_by_user_2026-12-12",
+  "inputs": {
+    "jobs": {
+      "path": "supplementary_2026/pilot/jobs.jsonl",
+      "sha256": "42e2878b8319c74e5ec8d35c6a600aaf402554cb1157d823fd422c2624bda2a8",
+      "n": 324
+    },
+    "responses": {
+      "path": "supplementary_2026/pilot/responses.jsonl",
+      "sha256": "7ecefac2b4885177aab2072e94f21a34a2a32c9084bf7540f9f96c33ebc1bbe9",
+      "n": 324
+    },
+    "protocol": {
+      "path": "supplementary_2026/protocol_draft.json",
+      "sha256": "92aeef4dd13377945aadf2130538ddbfd58f547804be2105d8bf1549714f9616"
+    },
+    "pilot_tasks": {
+      "path": "supplementary_2026/pilot/pilot_tasks.json",
+      "sha256": "468353cb5ac66894dc2e8a61b6b6ec162559a673f90a51841b7cdbfdacf5a8ad"
+    },
+    "t3_prompts": {
+      "path": "supplementary_2026/t3/t3_prompts_candidate.json",
+      "sha256": "6242bc629623de0f8460e1d77027269a6f1ae30de5bc07ce883beae03a620803",
+      "status": "content_approved_not_frozen"
+    }
+  },
+  "rules": [
+    "R0e",
+    "R0l",
+    "R1e",
+    "R1l",
+    "R2e",
+    "R2l",
+    "R3e",
+    "R3l"
+  ],
+  "replay": {
+    "purpose": "prove the scoring script executes every rule on every record; no aggregate result is produced because the pilot is never analysed",
+    "records": 324,
+    "rules": 8,
+    "evaluations": 2592,
+    "all_rules_executed": true
+  },
+  "unmatched_records": 0,
+  "completeness": {
+    "Claude Haiku 5.5|M0_plain": {
+      "planned": 12,
+      "recorded": 12,
+      "completed": 12,
+      "structural_missing": 0,
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    "Claude Haiku 5.5|M1_json_mode": {
+      "planned": 12,
+      "recorded": 12,
+      "completed": 0,
+      "structural_missing": 12,
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    "Claude Haiku 5.5|M2_json_schema": {
+      "planned": 12,
+      "recorded": 12,
+      "completed": 12,
+      "structural_missing": 0,
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    "Claude Opus 5.5|M0_plain": {
+      "planned": 12,
+      "recorded": 12,
+      "completed": 12,
+      "structural_missing": 0,
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    "Claude Opus 5.5|M1_json_mode": {
+      "planned": 12,
+      "recorded": 12,
+      "completed": 0,
+      "structural_missing": 12,
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    "Claude Opus 5.5|M2_json_schema": {
+      "planned": 12,
+      "recorded": 12,
+      "completed": 12,
+      "structural_missing": 0,
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    "Claude Sonnet 5.5|M0_plain": {
+      "planned": 12,
+      "recorded": 12,
+      "completed": 12,
+      "structural_missing": 0,
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    "Claude Sonnet 5.5|M1_json_mode": {
+      "planned": 12,
+      "recorded": 12,
+      "completed": 0,
+      "structural_missing": 12,
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    "Claude Sonnet 5.5|M2_json_schema": {
+      "planned": 12,
+      "recorded": 12,
+      "completed": 12,
+      "structural_missing": 0,
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    "DeepSeek-V4.1-Flash|M0_plain": {
+      "planned": 12,
+      "recorded": 12,
+      "completed": 12,
+      "structural_missing": 0,
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    "DeepSeek-V4.1-Flash|M1_json_mode": {
+      "planned": 12,
+      "recorded": 12,
+      "completed": 12,
+      "structural_missing": 0,
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    "DeepSeek-V4.1-Flash|M2_json_schema": {
+      "planned": 12,
+      "recorded": 12,
+      "completed": 12,
+      "structural_missing": 0,
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    "Doubao|M0_plain": {
+      "planned": 12,
+      "recorded": 12,
+      "completed": 12,
+      "structural_missing": 0,
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    "Doubao|M1_json_mode": {
+      "planned": 12,
+      "recorded": 12,
+      "completed": 12,
+      "structural_missing": 0,
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    "Doubao|M2_json_schema": {
+      "planned": 12,
+      "recorded": 12,
+      "completed": 12,
+      "structural_missing": 0,
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    "GLM-5.4|M0_plain": {
+      "planned": 12,
+      "recorded": 12,
+      "completed": 12,
+      "structural_missing": 0,
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    "GLM-5.4|M1_json_mode": {
+      "planned": 12,
+      "recorded": 12,
+      "completed": 12,
+      "structural_missing": 0,
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    "GLM-5.4|M2_json_schema": {
+      "planned": 12,
+      "recorded": 12,
+      "completed": 12,
+      "structural_missing": 0,
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    "GPT-6.2-Sol|M0_plain": {
+      "planned": 12,
+      "recorded": 12,
+      "completed": 12,
+      "structural_missing": 0,
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    "GPT-6.2-Sol|M1_json_mode": {
+      "planned": 12,
+      "recorded": 12,
+      "completed": 12,
+      "structural_missing": 0,
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    "GPT-6.2-Sol|M2_json_schema": {
+      "planned": 12,
+      "recorded": 12,
+      "completed": 12,
+      "structural_missing": 0,
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    "Kimi K3.1 Pro|M0_plain": {
+      "planned": 12,
+      "recorded": 12,
+      "completed": 12,
+      "structural_missing": 0,
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    "Kimi K3.1 Pro|M1_json_mode": {
+      "planned": 12,
+      "recorded": 12,
+      "completed": 12,
+      "structural_missing": 0,
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    "Kimi K3.1 Pro|M2_json_schema": {
+      "planned": 12,
+      "recorded": 12,
+      "completed": 12,
+      "structural_missing": 0,
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    "gpt-6-luna|M0_plain": {
+      "planned": 12,
+      "recorded": 12,
+      "completed": 12,
+      "structural_missing": 0,
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    "gpt-6-luna|M1_json_mode": {
+      "planned": 12,
+      "recorded": 12,
+      "completed": 12,
+      "structural_missing": 0,
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    "gpt-6-luna|M2_json_schema": {
+      "planned": 12,
+      "recorded": 12,
+      "completed": 12,
+      "structural_missing": 0,
+      "missing": 0,
+      "missing_rate": 0.0
+    }
+  },
+  "m2_gate": {
+    "Claude Haiku 5.5": {
+      "expected": 12,
+      "expected_declared": 12,
+      "recorded": 12,
+      "completed": 12,
+      "structural_missing": 0,
+      "accepted_R0e": 12,
+      "threshold": "12/12",
+      "status": "enforced",
+      "analysis_eligible": false
+    },
+    "Claude Opus 5.5": {
+      "expected": 12,
+      "expected_declared": 12,
+      "recorded": 12,
+      "completed": 12,
+      "structural_missing": 0,
+      "accepted_R0e": 12,
+      "threshold": "12/12",
+      "status": "enforced",
+      "analysis_eligible": false
+    },
+    "Claude Sonnet 5.5": {
+      "expected": 12,
+      "expected_declared": 12,
+      "recorded": 12,
+      "completed": 12,
+      "structural_missing": 0,
+      "accepted_R0e": 12,
+      "threshold": "12/12",
+      "status": "enforced",
+      "analysis_eligible": false
+    },
+    "DeepSeek-V4.1-Flash": {
+      "expected": 12,
+      "expected_declared": 12,
+      "recorded": 12,
+      "completed": 12,
+      "structural_missing": 0,
+      "accepted_R0e": 12,
+      "threshold": "12/12",
+      "status": "enforced",
+      "analysis_eligible": false
+    },
+    "Doubao": {
+      "expected": 12,
+      "expected_declared": 12,
+      "recorded": 12,
+      "completed": 12,
+      "structural_missing": 0,
+      "accepted_R0e": 12,
+      "threshold": "12/12",
+      "status": "enforced",
+      "analysis_eligible": false
+    },
+    "GLM-5.4": {
+      "expected": 12,
+      "expected_declared": 12,
+      "recorded": 12,
+      "completed": 12,
+      "structural_missing": 0,
+      "accepted_R0e": 12,
+      "threshold": "12/12",
+      "status": "enforced",
+      "analysis_eligible": false
+    },
+    "GPT-6.2-Sol": {
+      "expected": 12,
+      "expected_declared": 12,
+      "recorded": 12,
+      "completed": 12,
+      "structural_missing": 0,
+      "accepted_R0e": 12,
+      "threshold": "12/12",
+      "status": "enforced",
+      "analysis_eligible": false
+    },
+    "Kimi K3.1 Pro": {
+      "expected": 12,
+      "expected_declared": 12,
+      "recorded": 12,
+      "completed": 12,
+      "structural_missing": 0,
+      "accepted_R0e": 12,
+      "threshold": "12/12",
+      "status": "enforced",
+      "analysis_eligible": false
+    },
+    "gpt-6-luna": {
+      "expected": 12,
+      "expected_declared": 12,
+      "recorded": 12,
+      "completed": 12,
+      "structural_missing": 0,
+      "accepted_R0e": 12,
+      "threshold": "12/12",
+      "status": "enforced",
+      "analysis_eligible": false
+    }
+  },
+  "reasoning_tokens": {
+    "Claude Haiku 5.5": {
+      "n": 24,
+      "mean_reasoning_tokens": 0.0,
+      "max_reasoning_tokens": 0,
+      "thinking_setting": "disabled",
+      "budget_recompute_required": false,
+      "basis": "A-6: Anthropic interface rules of 2026-12-12"
+    },
+    "Claude Opus 5.5": {
+      "n": 24,
+      "mean_reasoning_tokens": 13.833333333333334,
+      "max_reasoning_tokens": 35,
+      "thinking_setting": "cannot_disable",
+      "budget_recompute_required": true,
+      "basis": "A-6: Anthropic interface rules of 2026-12-12",
+      "measured_mean_used_for_budget": 13.833333333333334
+    },
+    "Claude Sonnet 5.5": {
+      "n": 24,
+      "mean_reasoning_tokens": 0.0,
+      "max_reasoning_tokens": 0,
+      "thinking_setting": "between_tools_effort_high",
+      "budget_recompute_required": false,
+      "basis": "A-6: Anthropic interface rules of 2026-12-12"
+    },
+    "DeepSeek-V4.1-Flash": {
+      "n": 36,
+      "mean_reasoning_tokens": 0.0,
+      "max_reasoning_tokens": 0
+    },
+    "Doubao": {
+      "n": 36,
+      "mean_reasoning_tokens": 0.0,
+      "max_reasoning_tokens": 0
+    },
+    "GLM-5.4": {
+      "n": 36,
+      "mean_reasoning_tokens": 19.194444444444443,
+      "max_reasoning_tokens": 90
+    },
+    "GPT-6.2-Sol": {
+      "n": 36,
+      "mean_reasoning_tokens": 0.0,
+      "max_reasoning_tokens": 0,
+      "status": "cannot_disable",
+      "budget_recompute_required": true,
+      "basis": "A-3: none is not a supported reasoning_effort for this model",
+      "measured_mean_used_for_budget": 0.0
+    },
+    "Kimi K3.1 Pro": {
+      "n": 36,
+      "mean_reasoning_tokens": 0.0,
+      "max_reasoning_tokens": 0
+    },
+    "gpt-6-luna": {
+      "n": 36,
+      "mean_reasoning_tokens": 0.0,
+      "max_reasoning_tokens": 0
+    }
+  },
+  "release_threshold": {
+    "M2_R0e": "12/12",
+    "definition": "per model, every M2 reply passes R0e; anything below 12/12 is recorded as service_not_enforced"
+  },
+  "budget_action": "A-3/A-6: thinking cannot be disabled for GPT-6.2-Sol and Claude Opus 5.5; recompute those budgets with the measured means (GPT-6.2-Sol 0.000, Opus 13.833333333333334)",
+  "release_checks": {
+    "every_planned_cell_recorded": true,
+    "missing_within_2pct": true,
+    "m2_12_of_12_per_model": true,
+    "replay_executed_all_rules": true,
+    "gpt62_reasoning_recorded": true
+  },
+  "status": "pass"
+}

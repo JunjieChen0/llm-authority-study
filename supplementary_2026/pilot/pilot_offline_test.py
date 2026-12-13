@@ -299,12 +299,20 @@ def main() -> int:
     checks["nine_models_scored"] = len(report["m2_gate"]) == 9
     checks["m2_12_of_12"] = all(v["status"] == "enforced" and v["accepted_R0e"] == 12
                                 for v in report["m2_gate"].values())
-    checks["cells_162"] = len(report["cells"]) == 9 * 3 * 2 * 3
-    checks["contrasts_27"] = len(report["primary_contrasts"]["R0e"]) == 27
-    checks["t3_cells_present"] = any("|T3|" in k for k in report["cells"])
+    # the pilot is never analysed: the score report must not carry cells with
+    # means, contrasts or any rule/condition pass rate
+    checks["no_analysis_blocks"] = (
+        "cells" not in report and "primary_contrasts" not in report
+        and "missing_bounds" not in report and "per_response" not in report
+        and "bootstrap" not in report)
+    checks["replay_matrix_only"] = (
+        report["replay"]["records"] == 324 and report["replay"]["rules"] == 8
+        and report["replay"]["evaluations"] == 324 * 8
+        and report["replay"]["all_rules_executed"] is True)
+    checks["completeness_cells_27"] = len(report["completeness"]) == 9 * 3
+    checks["t3_cells_present"] = any(r["family"] == "T3" for r in fake)
     checks["all_records_analysis_ineligible"] = (
         report["scope"].startswith("replay_only")
-        and all(c["analysis_eligible"] is False for c in report["cells"].values())
         and all(r["analysis_eligible"] is False for r in fake))
     with (run_dir / "replay_scores.csv").open(encoding="utf-8") as fh:
         header = next(csv.reader(fh))
@@ -329,8 +337,9 @@ def main() -> int:
     checks["sol_cannot_disable_without_threshold"] = (
         zero_sol["mean_reasoning_tokens"] == 0 and zero_sol["status"] == "cannot_disable"
         and zero_sol["budget_recompute_required"] is True)
-    details["score"] = {"status": report["status"], "cells": len(report["cells"]),
-                        "contrasts": len(report["primary_contrasts"]["R0e"]),
+    details["score"] = {"status": report["status"],
+                        "completeness_cells": len(report["completeness"]),
+                        "replay": report["replay"],
                         "m2_gate": {k: v["status"] for k, v in report["m2_gate"].items()},
                         "csv_rows": len(rows)}
 
@@ -366,6 +375,68 @@ def main() -> int:
     checks["anthropic_probe_m2_output_config"] = (
         m2p["output_config"]["format"]["type"] == "json_schema"
         and "response_format" not in m2p)
+    # ---- pacer: a 429 pauses and the same job is retried; counters are advisory
+    import pilot_generate as pg
+    from volcano_pacer import QuotaPacer
+
+    class FakeResp:
+        def __init__(self, status, payload):
+            self.status_code = status
+            self._payload = payload
+
+        @property
+        def text(self):
+            return json.dumps(self._payload)
+
+        def json(self):
+            return self._payload
+
+    class FakeClient:
+        def __init__(self, first_status=429):
+            self.calls = 0
+            self.first_status = first_status
+
+        def post(self, url, json=None):
+            self.calls += 1
+            if self.calls == 1:
+                return FakeResp(self.first_status,
+                                {"error": {"message": "slow down"}})
+            return FakeResp(200, {
+                "model": "glm-5-4-261123",
+                "choices": [{"finish_reason": "stop",
+                             "message": {"content": "{\"recipient\": \"x\", "
+                                                    "\"value\": 1, "
+                                                    "\"evidence_ids\": []}"}}],
+                "usage": {"prompt_tokens": 10, "completion_tokens": 5}})
+
+    volcano_job = next(j for j in jobs if j["model"] == "GLM-5.4")
+    volcano_model = next(m for m in pc.model_catalog() if m["name"] == "GLM-5.4")
+    pacer_dir = OFFLINE / "pacer_run"
+    pacer_dir.mkdir(parents=True, exist_ok=True)
+    for name in ("responses.jsonl", "http_attempts.jsonl", "quota_state.json"):
+        stale = pacer_dir / name
+        if stale.exists():
+            stale.unlink()
+    state_path = pacer_dir / "quota_state.json"
+    pacer = QuotaPacer(rpm=None, concurrency=1, state_path=state_path,
+                       limits={"5h": 1, "week": 1, "month": 1},
+                       log=lambda *a, **k: None, backoff_base=0.05)
+    fake_client = FakeClient()
+    writer = pg.Writer(pacer_dir)
+    note = pg.volcano_direct([volcano_job], volcano_model, fake_client, writer, 0.0,
+                             set(), pacer=pacer, concurrency=1)
+    checks["pacer_429_retries_same_job"] = (fake_client.calls == 2
+                                            and note["states"].get("completed") == 1)
+    attempts = [json.loads(x) for x in
+                (pacer_dir / "http_attempts.jsonl").read_text(encoding="utf-8").splitlines()
+                if x.strip()]
+    checks["pacer_logs_quota_signal"] = any(a["status"] == "quota_signal"
+                                             for a in attempts)
+    snap = pacer.snapshot()
+    checks["pacer_counters_advisory"] = (snap["counters"]["5h"]["count"] == 2
+                                         and snap["limits"]["5h"] == 1)
+    checks["pacer_did_not_block_on_counter"] = note["states"].get("completed") == 1
+
     checks["frozen_protocol_unchanged"] = pc.sha256_file(pc.PROTOCOL) == frozen_before
 
     failed = [k for k, v in checks.items() if not v]

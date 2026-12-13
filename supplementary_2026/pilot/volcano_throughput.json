@@ -1,0 +1,101 @@
+{
+  "schema": "volcano_throughput/v1",
+  "measured": {
+    "calls": 144,
+    "window_utc": [
+      "2026-12-13T07:12:00+00:00",
+      "2026-12-13T07:15:51+00:00"
+    ],
+    "span_seconds": 231.0,
+    "calls_per_minute_observed": 37.4,
+    "latency_seconds": {
+      "median": 1.366,
+      "p90": 2.383,
+      "mean": 1.588,
+      "min": 0.784,
+      "max": 4.915
+    },
+    "per_model": {
+      "DeepSeek-V4.1-Flash": {
+        "n": 36,
+        "median": 1.132,
+        "p90": 1.281,
+        "max": 1.398
+      },
+      "Doubao": {
+        "n": 36,
+        "median": 1.319,
+        "p90": 1.571,
+        "max": 1.77
+      },
+      "GLM-5.4": {
+        "n": 36,
+        "median": 1.433,
+        "p90": 1.998,
+        "max": 3.052
+      },
+      "Kimi K3.1 Pro": {
+        "n": 36,
+        "median": 2.224,
+        "p90": 3.506,
+        "max": 4.915
+      }
+    },
+    "pacing": "sequential, 1.1 s minimum interval (DEV-2); observed rate is latency-bound, not interval-bound"
+  },
+  "limits": {
+    "published_concurrency": null,
+    "published_rpm": null,
+    "published_tpm": "qualitative only ('TPM satisfies normal development')",
+    "quota_unit": "requests per window, estimated on Doubao Seed 2.0 Lite without Agent Team; longer contexts consume the quota faster",
+    "windows": {
+      "per_5h": "5 h cycles from the first request",
+      "per_week": "Monday 00:00:00 reset",
+      "per_month": "1st of each subscription month, 00:00:00"
+    },
+    "plans": {
+      "Lite": {
+        "per_5h": 1200,
+        "per_week": 9000,
+        "per_month": 18000,
+        "monthly_price_cny": 40
+      },
+      "Pro": {
+        "per_5h": 6000,
+        "per_week": 45000,
+        "per_month": 90000,
+        "monthly_price_cny": 200
+      }
+    },
+    "derived_rpm_ceiling": {
+      "Lite": 4.0,
+      "Pro": 20.0
+    },
+    "terms": "the plan entitlement applies to supported coding tools only; the docs state it cannot be used for API calls and that using the Coding Plan base URL/key outside AI tools may be treated as abuse, risking suspension or a ban",
+    "source": [
+      "https://ark.volcengine.com/docs/coding-plan-personal-plan-overview (updated 2026-12-10)",
+      "https://console.volcengine.com/ark/region:cn-beijing/docs/coding-plan-personal-faq (updated 2026-11-30)"
+    ],
+    "read_at": "2026-12-13"
+  },
+  "recommendation": {
+    "concurrency": 16,
+    "fixed_rate": null,
+    "pacing_rpm": null,
+    "latency_bound_rpm_at_that_concurrency": 604.7,
+    "latency_bound_rpm_at_p90": 402.8,
+    "reading": "no fixed rate is set. 16 requests in flight can sustain ~605 rpm on the measured mean, so a 5-hour window of 6,000 calls is spent in about 10 minutes and the rest of the window is a wait. The plan windows, not the client, set the pace: the run is a sequence of bursts separated by waits.",
+    "formal_run": {
+      "calls": 43200,
+      "five_hour_windows_needed": 8,
+      "active_minutes_per_window": 9.9,
+      "expected_hours_pro": 40,
+      "expected_hours_lite": 200.0,
+      "note": "Pro is the only plan whose monthly quota covers 43,200 calls; on Lite the monthly cap (18,000) makes the formal run impossible"
+    },
+    "plan": "Pro (confirmed by the author on 2026-12-13 and written to config volcano.coding_plan)",
+    "compliance": "the vendor clarified and the author confirmed that the Coding Plan may be used for this formal experiment; the endpoint stays the Coding Plan channel (A-8, A-10)",
+    "blocking_question": null,
+    "terms_risk": "resolved by the vendor clarification and the author's confirmation; the pay-as-you-go channel is documented in config as a priced reference only"
+  }
+}

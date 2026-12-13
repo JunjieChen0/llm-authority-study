@@ -1,0 +1,53 @@
+{
+  "schema": "pilot_responses_merge/v1",
+  "runs_root": "supplementary_2026/pilot/runs",
+  "shards": {
+    "anthropic": {
+      "file": "supplementary_2026/pilot/runs/anthropic/responses.jsonl",
+      "records": 180,
+      "sha256": "fc19664f797ab6e49e791704134bbfc25309d7f1a293a34fcc8ebbd3c3f5066c",
+      "statuses": {
+        "structural_missing": 36,
+        "create_failed": 72,
+        "completed": 72
+      }
+    },
+    "openai": {
+      "file": "supplementary_2026/pilot/runs/openai/responses.jsonl",
+      "records": 72,
+      "sha256": "99a6f5eecaee2c45f772ae5b71978e4c5d258a92f895b9ae3d92a889820e0bcf",
+      "statuses": {
+        "completed": 72
+      }
+    },
+    "volcano": {
+      "file": "supplementary_2026/pilot/runs/volcano/responses.jsonl",
+      "records": 144,
+      "sha256": "b73e30d85e3c8bb8cd970e81f297572cda529177ae144e9cd4759902186a8be3",
+      "statuses": {
+        "completed": 144
+      }
+    }
+  },
+  "n_shard_files": 3,
+  "n_records_in_shards": 396,
+  "n_jobs_merged": 324,
+  "superseded_records": {
+    "anthropic": 72
+  },
+  "derived_from_raw_body": {
+    "volcano": 144
+  },
+  "derived_columns": [
+    "finish_reason",
+    "content_text",
+    "tool_calls",
+    "usage_input",
+    "usage_output",
+    "usage_reasoning"
+  ],
+  "rule": "last record per job_id wins; output ordered by job_id",
+  "out": "supplementary_2026/pilot/responses.jsonl",
+  "out_sha256": "7ecefac2b4885177aab2072e94f21a34a2a32c9084bf7540f9f96c33ebc1bbe9",
+  "out_lines": 324
+}
