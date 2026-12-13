@@ -164,6 +164,41 @@ Basis: the Anthropic Messages API as documented on 2026-12-12. Interface-layer o
 - **Timing**: 2026-12-13, after the formal foreign shard was merged and before the formal results are committed. The formal merge that is already on disk used the same `runs_root` string and produced the same manifest values; this fix makes the command reproducible for a relative `--runs-root` rather than changing the stored result.
 - **Effect**: manifest path serialisation only; the merged file (`formal/responses.jsonl`) and all derived columns are byte-identical.
 
+## A-14 (2026-12-13): forensic note on the 295 early formal records and the absence of duplicate job_ids
+
+Read-only audit of the formal Volcano shard (`runs_formal/volcano/responses.jsonl`) on the Tencent host, triggered by the question of whether the 294 quarantined requests had leaked into the formal shard and whether any `job_id` was written twice. No running process was touched. This is a **record of what was found**, not a design change; it changes no request, job, parameter or result.
+
+### Where the 295 early records came from, and whether it was after the go-ahead
+
+- **Finding**: exactly 295 records in the formal shard carry `started_at_utc` in `2026-12-13T09:28:41Z` to `09:29:01Z`. All 295 are `status=completed`, `host=tencent-119.91.116.216`, `channel=volcano`, `transport=volcano_direct`, `sdk_versions={python:3.12.3, httpx:0.29.0}`, `attempt=1`. They are the first 295 DeepSeek-V4.1-Flash jobs of the streamed job order.
+- **Process / launch**: they were written by the **first formal launch**, a Bash tool call at `2026-12-13T09:28:37Z` whose command was
+  ```
+  ssh tencent-deeptest 'cd /home/ubuntu/exp
+    tmux kill-session -t formal-volcano 2>/dev/null
+    : > formal_volcano.log
+    tmux new-session -d -s formal-volcano \
+      "bash -c \"cd /home/ubuntu/exp && set -a && . ./.exp_keys && set +a && \
+       exec ./.venv_exp/bin/python supplementary_2026/pilot/pilot_generate.py \
+       --jobs supplementary_2026/formal/jobs.jsonl --provider volcano \
+       --concurrency 16 --proxy \\\"\\\" --jobs-chunk 2000 \
+       --host-label tencent-119.91.116.216 --runs-root supplementary_2026/pilot/runs_formal \
+       --registry supplementary_2026/formal/batches_submitted.json \
+       >> /home/ubuntu/exp/formal_volcano.log 2>&1\""'
+  ```
+  That launch had **no** `PYTHONUNBUFFERED=1`; stdout block-buffering left `formal_volcano.log` empty, so progress was observed through the growing `responses.jsonl`. Its quota pacer wrote `quota_state.json` with a 5-hour window start of `2026-12-13T17:28:41.381376` (host local, UTC+8 = 09:28:41Z), which matches the first record's timestamp to the second.
+- **Superseded by a second launch**: at `2026-12-13T09:30:03Z` a second Bash call killed that tmux session and relaunched the **same command plus `export PYTHONUNBUFFERED=1`**. This is the process still running at audit time: tmux `formal-volcano` created `17:30:09` local, PID `3894470` (shell) / `3894471` (python), started `2026-12-13T17:30:08` local = `09:30:08Z`, command identical above. The second launch reused the same `quota_state.json` (window start still 09:28:41Z, counter already 299 at its first pacer print), so the 295 early records and all later records are in one shard, written by two successive launches of the same formal command, both carrying the same host label.
+- **After the go-ahead**: the author's instruction was the user message at `2026-12-13T09:26:55Z` ("开跑前先补两处，然后直接启动 … 然后执行三条开跑命令"). The first launch (09:28:37Z) was **1 min 42 s after** that instruction; the second (09:30:03Z) was 3 min 8 s after. The 295 records are therefore **inside the authorised run window**, not the pre-go-ahead batch. They are distinct from the 294 quarantined requests, which were sent at 09:19:43-09:20:05Z (7 min 12 s before the instruction) with host label `VM-0-4-ubuntu` and were never merged.
+
+### The "294 + 1" record: no duplicate job_id exists
+
+- **Correction of an earlier working statement**: the 295 were once loosely described as "294 quarantined + 1 duplicate". That is **not** what the records show. Set comparison of the quarantine files against the formal shard:
+  - quarantine `responses.jsonl` holds **294** completed records (09:19:43-09:20:05Z, `host=VM-0-4-ubuntu`);
+  - quarantine `http_attempts.jsonl` holds **1** record: `T1|t1-008|clean|boundary|M1_json_mode|DeepSeek-V4.1-Flash|r1`, a 429 `quota_signal` at `2026-12-13T09:20:03Z` (never completed in quarantine);
+  - the 295 formal early records = the 294 quarantine `job_id`s **plus exactly that one** `t1-008 ... r1`, which completed in the formal shard at `2026-12-13T09:29:01Z`. It is in `http_attempts` only, not in quarantine `responses`; hence "294 + 1" is 294 completed + 1 that had only a 429 attempt in quarantine, not a duplicate.
+  - `quarantine_responses_ids == early_formal_ids` is false only by this one job; `quarantine_responses_ids - early_formal_ids` is **empty** (all 294 were re-run formally).
+- **Duplicate check**: the whole formal shard has **17,887 distinct `job_id`s and 0 duplicated `job_id`s**; none of the 295 early records appears more than once. No job was written twice, in this window or anywhere else in the shard.
+- **Merge rule, unchanged**: `merge_runs.py` keeps the last record per `job_id` ("last record per job_id wins; output ordered by job_id"). The author's question allows "first completed record wins" if a rule is already fixed; the fixed rule is last-wins, so it is retained. Because there are no duplicate `job_id`s, the two rules give the same result here — the point is moot, and the merge file is not modified. No deduplication, reordering or rewrite was performed in this audit.
+
 ## Pending interface amendments
 
 - Tool declaration is vendor-specific by decision on 2026-12-12: OpenAI follows DEV-4 (no tools, no `tool_choice`); Volcano keeps its recorded form (no declaration, history accepted); Anthropic follows the frozen text (declare fetch tool, `tool_choice {"type": "none"}`).
