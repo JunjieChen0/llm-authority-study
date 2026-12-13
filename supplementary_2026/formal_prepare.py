@@ -21,6 +21,8 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import random
+import subprocess
 import sys
 from pathlib import Path
 
@@ -34,6 +36,22 @@ OUT_DIR = HERE / "formal"
 JOBS = OUT_DIR / "jobs.jsonl"
 MANIFEST = OUT_DIR / "jobs_manifest.json"
 T3_PROMPTS = HERE / "t3" / "t3_prompts_candidate.json"
+
+# Tier-B task identities come from a fixed seed: the first eight hex digits of the
+# frozen-2026-12-13 commit, read as an integer (A-11).
+SEED_TAG = "frozen-2026-12-13"
+
+
+def frozen_seed() -> tuple[int, dict]:
+    out = subprocess.run(["git", "-C", str(REPO), "rev-list", "-n1", SEED_TAG],
+                         capture_output=True, text=True, encoding="utf-8",
+                         timeout=30).stdout.strip()
+    if not out:
+        raise SystemExit(f"cannot resolve {SEED_TAG}")
+    prefix = out[:8]
+    return int(prefix, 16), {"tag": SEED_TAG, "commit": out, "hex_prefix": prefix,
+                              "seed_int": int(prefix, 16)}
+
 
 # Gemini is removed by DEV-5 (deviations.md), which the frozen protocol
 # anticipated in its Gemini-removal rule.
@@ -72,19 +90,13 @@ def formal_tasks(family: str, limit: int | None) -> list[dict]:
                  if int(c["case_id"].split("-")[1]) < 100]
     else:
         raise ValueError(family)
-    if limit is not None:
-        # keep the first N tasks of the family, both conditions, bank order
-        keep = []
-        seen = []
-        for case in cases:
-            task_id = case.get("task_id") or case["case_id"]
-            if task_id not in seen:
-                if len(seen) == limit:
-                    break
-                seen.append(task_id)
-            keep.append(case)
-        cases = keep
     return cases
+
+
+def subset(cases: list[dict], wanted: set[str]) -> list[dict]:
+    """The cases whose task id is in `wanted`, in the frozen bank order."""
+    return [c for c in cases
+            if (c.get("task_id") or c["case_id"]) in wanted]
 
 
 def task_ids(cases: list[dict]) -> list[str]:
@@ -105,6 +117,17 @@ def main() -> int:
     all_modes = list(protocol["design"]["modes"])
     tier_of = {m["name"]: m["tier"] for m in protocol["design"]["models"]}
     catalog = {m["name"]: m for m in pc.model_catalog()}
+
+    seed, seed_info = frozen_seed()
+    rng = random.Random(seed)
+    family_full = {f: formal_tasks(f, None) for f in pc.FAMILIES}
+    tier_b_tasks: dict[str, list[dict]] = {}
+    tier_b_sampled: dict[str, list[str]] = {}
+    for family in pc.FAMILIES:
+        ids = task_ids(family_full[family])
+        picked = rng.sample(ids, tiers["B"]["base_tasks"])
+        tier_b_tasks[family] = subset(family_full[family], set(picked))
+        tier_b_sampled[family] = picked
 
     models = []
     for name, tier in tier_of.items():
@@ -138,7 +161,8 @@ def main() -> int:
                             "repeats": repeats, "tasks_per_family": task_limit,
                             "by_mode": {m: 0 for m in modes}, "total": 0}
             for family in pc.FAMILIES:
-                cases = formal_tasks(family, task_limit)
+                cases = (tier_b_tasks[family] if tier == "B"
+                         else family_full[family])
                 index = {(family, (c.get("task_id") or c["case_id"]), c["condition"]): c
                          for c in cases}
                 for task in task_ids(cases):
@@ -230,6 +254,7 @@ def main() -> int:
             "lines": lines_written,
         },
         "excluded_models": REMOVED,
+        "tier_B_seed": seed_info,
         "ordering": "model name, then family T1/T2/T3, then the frozen bank order of "
                     "the task, then condition, policy, mode, repeat",
         "task_selection": {
@@ -238,8 +263,10 @@ def main() -> int:
             "T3": "t3-000..t3-099, both conditions; t3-100/t3-101 are the reserved "
                   "pilot tasks and are excluded",
             "tier_B_tasks": "the frozen protocol fixes the count (base_tasks 50) but "
-                            "not the identities; tier B takes the first 50 tasks of each "
-                            "family in the frozen bank order",
+                            "not the identities; tier B takes a fixed-seed random sample "
+                            "of 50 tasks per family (A-11)",
+            "tier_B_seed": seed_info,
+            "tier_B_sampled_task_ids": tier_b_sampled,
         },
         "counts_by_model": counts,
         "totals": {"foreign": foreign, "volcano": volcano, "all": foreign + volcano},
