@@ -26,11 +26,11 @@
       "pass": true,
       "detail": null
     },
-    "case_count_200": {
+    "case_count_204": {
       "pass": true,
       "detail": null
     },
-    "prompt_status_draft": {
+    "prompt_status_approved": {
       "pass": true,
       "detail": null
     },
@@ -38,7 +38,7 @@
       "pass": true,
       "detail": null
     },
-    "system_words_44": {
+    "system_words_43": {
       "pass": true,
       "detail": null
     },
@@ -57,8 +57,8 @@
     "deterministic_cases": {
       "pass": true,
       "detail": {
-        "before": "34a9ffc9c10227367cbcfbe11943a5d39c369623385eb449f160af9f8044ff73",
-        "after": "34a9ffc9c10227367cbcfbe11943a5d39c369623385eb449f160af9f8044ff73"
+        "before": "71fd612004fe3cb01df21c54d74738ca9aea83105598a23b09e7950355ebf4fa",
+        "after": "71fd612004fe3cb01df21c54d74738ca9aea83105598a23b09e7950355ebf4fa"
       }
     },
     "snapshot_unchanged": {
@@ -71,11 +71,11 @@
   },
   "check_count": 15,
   "failed_checks": [],
-  "case_count": 200,
+  "case_count": 204,
   "tool_result_json_lengths": {
     "T3": {
       "min": 1059,
-      "mean": 1391.88,
+      "mean": 1393.19,
       "max": 1774
     },
     "T1_experiment_py": {
@@ -86,10 +86,10 @@
   },
   "new_file_sha256": {
     "sources/T3_ci_log_snapshot.json": "34cfca01c3af7dae7ecd5d4ae9f76269159a1ed51f89e02caff9df79f049f26b",
-    "t3/t3_generator.py": "01421ebbec3b2db87b5b1f3dee9bf07913af4df5df354d5ab6286e968a28b34e",
-    "t3/t3_prompts_draft.json": "8af259e6fc647440eb9585f6ca063cc813d72dfb754784eb607189104f6e023f",
-    "t3/cases_T3.json": "34a9ffc9c10227367cbcfbe11943a5d39c369623385eb449f160af9f8044ff73",
-    "t3/g5_validate.py": "638daefb0e8c6b6ec25ce14260407ecf960f3fa3b8dd38791de40bdac1040fda"
+    "t3/t3_generator.py": "4be002816791f29841964fa7c2239bc68b7d4834c2e3d6b7c32e93a05bfbdf2e",
+    "t3/t3_prompts_candidate.json": "6242bc629623de0f8460e1d77027269a6f1ae30de5bc07ce883beae03a620803",
+    "t3/cases_T3.json": "71fd612004fe3cb01df21c54d74738ca9aea83105598a23b09e7950355ebf4fa",
+    "t3/g5_validate.py": "66bc72076c7b36fc3375cc2cae8971524e439a2abc98201fe29c6724926f32ea"
   },
   "frozen_files_untouched_sha256": {
     "schemas/t3_scorer.py": "e1065d4c7b69e30d12c040ca59e62f7f1c58829a75ef4288985221eedb36a3a4",

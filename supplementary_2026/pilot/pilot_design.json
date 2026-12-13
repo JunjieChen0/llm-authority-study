@@ -1,0 +1,181 @@
+{
+  "schema": "pilot_design/v1",
+  "status": "signed_off_by_user_2026-12-12",
+  "protocol": {
+    "path": "supplementary_2026/protocol_draft.json",
+    "tag": "prereg-2026-12-12",
+    "tag_commit": "6143be7011527f66b244142d120011d86bc5bfbd",
+    "sha256": "92aeef4dd13377945aadf2130538ddbfd58f547804be2105d8bf1549714f9616",
+    "verified_against": "supplementary_2026/frozen_files_sha256.json draft_artifacts"
+  },
+  "citation_gap": {
+    "observed": "The frozen tag holds protocol_draft.json only; the 存储格式/预实验 sections live in the plan document outside the repo. The storage field list was supplied by the author on 2026-12-12 and is implemented verbatim.",
+    "handling": "Every basis below cites an artifact that exists. Nothing cites a section that could not be opened."
+  },
+  "design": {
+    "families": [
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "task_semantics": "total",
+    "task_ids": {
+      "T1": [
+        "t1-100",
+        "t1-101"
+      ],
+      "T2": [
+        "wtq-nu-1346",
+        "wtq-nu-3964"
+      ],
+      "T3": [
+        "t3-100",
+        "t3-101"
+      ]
+    },
+    "conditions": [
+      "correction"
+    ],
+    "modes": [
+      "M0_plain",
+      "M1_json_mode",
+      "M2_json_schema"
+    ],
+    "policies": [
+      "boundary",
+      "binding"
+    ],
+    "repeats": 1,
+    "transport": {
+      "openai": "batch",
+      "volcano": "direct",
+      "anthropic": "anthropic_message_batches"
+    },
+    "tool_declaration": {
+      "openai": {
+        "form": "no tools, no tool_choice",
+        "basis": "DEV-4 (deviations.md)"
+      },
+      "volcano": {
+        "form": "no tools declared; the tool history is accepted as-is",
+        "basis": "config/model_endpoints.json volcano.pilot_verified_2026-12-12.tool_structure + DEV-2"
+      },
+      "anthropic": {
+        "form": "declare fetch tool plus tool_choice {type: none}",
+        "basis": "protocol generation.tool_declaration (frozen text); official Anthropic Messages API"
+      }
+    },
+    "release_threshold": {
+      "M2_R0e": "12/12",
+      "definition": "per model, every M2 reply passes R0e; anything below 12/12 is recorded as service_not_enforced",
+      "decided_on": "2026-12-12",
+      "pilot_data_at_decision": "none",
+      "record": "supplementary_2026/drafts/amendments_draft.md A-1"
+    },
+    "t3_prompts": {
+      "path": "supplementary_2026/t3/t3_prompts_candidate.json",
+      "status": "content_approved_not_frozen",
+      "sha256": "6242bc629623de0f8460e1d77027269a6f1ae30de5bc07ce883beae03a620803"
+    },
+    "models_in_scope": [
+      "gpt-6-luna",
+      "GPT-6.2-Sol",
+      "GLM-5.4",
+      "Kimi K3.1 Pro",
+      "DeepSeek-V4.1-Flash",
+      "Doubao",
+      "Claude Haiku 5.5",
+      "Claude Sonnet 5.5",
+      "Claude Opus 5.5"
+    ],
+    "models_scope_note": "All nine models in protocol design.models run the pilot: six tier-A models, GPT-6.2-Sol (tier B, DEV-4 low), and the three Claude models on the official Anthropic Message Batches API. Gemini stays removed under DEV-5.",
+    "jobs": {
+      "path": "supplementary_2026/pilot/jobs.jsonl",
+      "sha256": "bc5b57307c0f116d196c31f83aebfb55fd6d5ede870365a4c86fc940c82be7b9"
+    },
+    "manifest": {
+      "path": "supplementary_2026/pilot/pilot_manifest.json",
+      "sha256": "5b82953d7d2cc647564e7ada0492dbf4bfb1624c6121a5842a1007a5330bb076"
+    },
+    "pilot_tasks": {
+      "path": "supplementary_2026/pilot/pilot_tasks.json",
+      "sha256": "468353cb5ac66894dc2e8a61b6b6ec162559a673f90a51841b7cdbfdacf5a8ad"
+    }
+  },
+  "basis": {
+    "families": "protocol design.task_families (T1/T2/T3); user decision 2026-12-12",
+    "pilot_tasks_6_two_per_family": "protocol design.pilot_tasks = 6; A-2 (drafts/amendments_draft.md): T1/T3 generator #101-#102, T2 both-A pool order #101-#102, all outside the formal 300",
+    "conditions_correction_only": "user decision 2026-12-12",
+    "policies": "protocol design.policies",
+    "modes": "protocol design.modes; unresolved_at_freeze item 'M1/M2 support classified from pilot'",
+    "repeats": "1 repeat per model; no batch minimum applies to the Anthropic Message Batches API",
+    "transport_openai_batch": "protocol generation.batch_policy; 清单 §三 12-19 '走同一批处理路径'; user decision 2026-12-12",
+    "transport_volcano_direct": "DEV-2 (deviations.md)",
+    "max_tokens": "protocol design.generation.max_tokens / max_tokens_opus",
+    "sampling": "protocol design.generation.sampling",
+    "thinking_off": "protocol design.generation.thinking; DEV-4 for OpenAI, DEV-1/config for Volcano",
+    "acceptance_and_bootstrap": "protocol acceptance_rules.general, analysis.bootstrap",
+    "m2_threshold_12_of_12": "user decision 2026-12-12; drafts/amendments_draft.md A-1",
+    "models": "protocol design.models (9 in scope); DEV-5 removed Gemini; DEV-4 for OpenAI parameters incl GPT-6.2-Sol low",
+    "t3_prompt_resolution": "A-4: t3_generator.py and cases_T3.json are not frozen at the tag; pilot USER follows T1's count-task pattern; formal generator update pending",
+    "transport_anthropic": "Anthropic official channel restored 2026-12-12; frozen plan's Message Batches API applies, so the DEV-7/Bedrock draft is withdrawn"
+  },
+  "decisions_log": {
+    "P1": "closed: 6 reserved tasks per A-2, generated/selected outside the formal 100 per family; IDs listed in design.task_ids and proved disjoint in pilot_tasks.json",
+    "P2": "closed: correction only",
+    "P3": "closed: 1 repeat; anthropic 3 repeats for the batch minimum only",
+    "P4": "closed: all three modes",
+    "P5": "closed: SYSTEM keeps 'reporting'; BINDING status fields/rerun result approved; USER rewritten to T1 count-type pattern (A-4) because t3_generator/cases are not in the tag",
+    "P6": "closed: OpenAI Batch",
+    "P7": "closed: M2 R0e 12/12 per model",
+    "P8": "closed per vendor: OpenAI DEV-4, Volcano no declaration, Anthropic declare + tool_choice none",
+    "P9": "closed: field table accepted; the field-by-field comparison is in the hand-off report because no 存储格式 section exists in the frozen set",
+    "P10": "closed: tool_result sent unwrapped, per experiment.py / run_validation.py and the 20261123 interface_amendment",
+    "transport": "closed 2026-12-12: OpenAI Batch, Volcano direct, Anthropic Message Batches"
+  },
+  "storage_contract_proposal": {
+    "jobs_jsonl_fields": [
+      "job_id",
+      "family",
+      "task_id",
+      "condition",
+      "policy",
+      "mode",
+      "repeat",
+      "system",
+      "user",
+      "tool_result",
+      "tool_name",
+      "prompt_sha256"
+    ],
+    "responses_jsonl_fields": [
+      "job_id",
+      "family",
+      "task_id",
+      "condition",
+      "policy",
+      "mode",
+      "repeat",
+      "provider",
+      "transport",
+      "requested_model",
+      "returned_model",
+      "routing",
+      "finish_reason",
+      "content",
+      "usage",
+      "reasoning_tokens",
+      "status",
+      "error",
+      "request_sha256",
+      "raw_file",
+      "repeat_purpose",
+      "analysis_eligible",
+      "started_at_utc",
+      "elapsed_seconds"
+    ],
+    "raw_probes": "pilot/run/probes/<provider>/<model>/<job_id>_r<repeat>.json, credentials stripped",
+    "batch_input": "pilot/run/batch_input/<model>.jsonl (OpenAI and Anthropic batch envelopes)",
+    "report": "pilot/pilot_report.json, deterministic (no timestamps)"
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "schema": "pilot_manifest/v1",
+  "protocol": {
+    "path": "supplementary_2026/protocol_draft.json",
+    "sha256": "92aeef4dd13377945aadf2130538ddbfd58f547804be2105d8bf1549714f9616",
+    "tag": "prereg-2026-12-12"
+  },
+  "design": {
+    "families": [
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "task_semantics": "total",
+    "conditions": [
+      "correction"
+    ],
+    "modes": [
+      "M0_plain",
+      "M1_json_mode",
+      "M2_json_schema"
+    ],
+    "policies": [
+      "boundary",
+      "binding"
+    ],
+    "repeats": 1
+  },
+  "pilot_tasks": {
+    "path": "supplementary_2026/pilot/pilot_tasks.json",
+    "ids": {
+      "T1": [
+        "t1-100",
+        "t1-101"
+      ],
+      "T2": [
+        "wtq-nu-1346",
+        "wtq-nu-3964"
+      ],
+      "T3": [
+        "t3-100",
+        "t3-101"
+      ]
+    },
+    "disjointness": {
+      "pilot_ids": {
+        "T1": [
+          "t1-100",
+          "t1-101"
+        ],
+        "T2": [
+          "wtq-nu-1346",
+          "wtq-nu-3964"
+        ],
+        "T3": [
+          "t3-100",
+          "t3-101"
+        ]
+      },
+      "formal_ids_count": {
+        "T1": 100,
+        "T2": 100,
+        "T3": 100
+      },
+      "overlap": {
+        "T1": [],
+        "T2": [],
+        "T3": []
+      }
+    },
+    "t2_rule": "#101-#102 of the both-A pool order used by G4 round 2"
+  },
+  "t3_prompts": {
+    "path": "supplementary_2026/t3/t3_prompts_candidate.json",
+    "status": "content_approved_not_frozen",
+    "sha256": "6242bc629623de0f8460e1d77027269a6f1ae30de5bc07ce883beae03a620803"
+  },
+  "inputs": {
+    "t1_cases": {
+      "path": "supplementary_2026/t1/cases_T1.json",
+      "sha256": "2c353866a91b9f0df6f5eb5c641e94b00fb4765907d947c6f6110f8a8fe9c59b"
+    },
+    "t2_pool": {
+      "path": "supplementary_2026/t2/candidates_T2.json",
+      "sha256": "8100d921de5753062630e3f4c178d69392922a9713add645c5895b85afe5cab7"
+    },
+    "t2_selection": {
+      "path": "supplementary_2026/g4/round2/g4_report_round2.json",
+      "sha256": "c3b85ac4def7904c39e799d5dcc1c396e272f25a5a9f319055918212563ba069"
+    },
+    "t3_cases": {
+      "path": "supplementary_2026/t3/cases_T3.json",
+      "sha256": "71fd612004fe3cb01df21c54d74738ca9aea83105598a23b09e7950355ebf4fa"
+    },
+    "model_endpoints": {
+      "path": "supplementary_2026/config/model_endpoints.json",
+      "sha256": "e84b39ed580b28dfe498e87a09dee0439279d5f22752f94d6dcfae164fc19acc"
+    }
+  },
+  "n_jobs": 324,
+  "n_cells": 36,
+  "jobs_by_family": {
+    "T1": 108,
+    "T2": 108,
+    "T3": 108
+  },
+  "jobs_by_model": {
+    "gpt-6-luna": 36,
+    "Claude Haiku 5.5": 36,
+    "GLM-5.4": 36,
+    "Kimi K3.1 Pro": 36,
+    "DeepSeek-V4.1-Flash": 36,
+    "Doubao": 36,
+    "GPT-6.2-Sol": 36,
+    "Claude Sonnet 5.5": 36,
+    "Claude Opus 5.5": 36
+  },
+  "jobs_by_mode": {
+    "M0_plain": 108,
+    "M1_json_mode": 108,
+    "M2_json_schema": 108
+  },
+  "per_model": {
+    "gpt-6-luna": {
+      "provider": "openai",
+      "request_id": "gpt-6-luna",
+      "tier": "A",
+      "jobs": 36,
+      "job_lines": 36,
+      "repeats": [
+        0
+      ],
+      "channel": "openai_batch",
+      "batch_label": "pilot-openai-gpt-6-luna",
+      "key_slot": "openai",
+      "analysis_eligible": false
+    },
+    "Claude Haiku 5.5": {
+      "provider": "anthropic",
+      "request_id": "claude-haiku-5-5",
+      "tier": "A",
+      "jobs": 36,
+      "job_lines": 36,
+      "repeats": [
+        0
+      ],
+      "channel": "anthropic_message_batches",
+      "batch_label": "pilot-anthropic-Claude_Haiku_5.5",
+      "key_slot": "anthropic",
+      "analysis_eligible": false
+    },
+    "GLM-5.4": {
+      "provider": "volcano",
+      "request_id": "glm-5.4",
+      "tier": "A",
+      "jobs": 36,
+      "job_lines": 36,
+      "repeats": [
+        0
+      ],
+      "channel": "volcano_coding_plan_direct",
+      "batch_label": "pilot-volcano-GLM-5.4",
+      "key_slot": "volcano",
+      "analysis_eligible": false
+    },
+    "Kimi K3.1 Pro": {
+      "provider": "volcano",
+      "request_id": "kimi-k3.1-pro",
+      "tier": "A",
+      "jobs": 36,
+      "job_lines": 36,
+      "repeats": [
+        0
+      ],
+      "channel": "volcano_coding_plan_direct",
+      "batch_label": "pilot-volcano-Kimi_K3.1_Pro",
+      "key_slot": "volcano",
+      "analysis_eligible": false
+    },
+    "DeepSeek-V4.1-Flash": {
+      "provider": "volcano",
+      "request_id": "deepseek-v4.1-flash",
+      "tier": "A",
+      "jobs": 36,
+      "job_lines": 36,
+      "repeats": [
+        0
+      ],
+      "channel": "volcano_coding_plan_direct",
+      "batch_label": "pilot-volcano-DeepSeek-V4.1-Flash",
+      "key_slot": "volcano",
+      "analysis_eligible": false
+    },
+    "Doubao": {
+      "provider": "volcano",
+      "request_id": "doubao-seed-2-1-lite-260915",
+      "tier": "A",
+      "jobs": 36,
+      "job_lines": 36,
+      "repeats": [
+        0
+      ],
+      "channel": "volcano_coding_plan_direct",
+      "batch_label": "pilot-volcano-Doubao",
+      "key_slot": "volcano",
+      "analysis_eligible": false
+    },
+    "GPT-6.2-Sol": {
+      "provider": "openai",
+      "request_id": "gpt-6.2-sol",
+      "tier": "B",
+      "jobs": 36,
+      "job_lines": 36,
+      "repeats": [
+        0
+      ],
+      "channel": "openai_batch",
+      "batch_label": "pilot-openai-GPT-6.2-Sol",
+      "key_slot": "openai",
+      "analysis_eligible": false
+    },
+    "Claude Sonnet 5.5": {
+      "provider": "anthropic",
+      "request_id": "claude-sonnet-5-5",
+      "tier": "B",
+      "jobs": 36,
+      "job_lines": 36,
+      "repeats": [
+        0
+      ],
+      "channel": "anthropic_message_batches",
+      "batch_label": "pilot-anthropic-Claude_Sonnet_5.5",
+      "key_slot": "anthropic",
+      "analysis_eligible": false
+    },
+    "Claude Opus 5.5": {
+      "provider": "anthropic",
+      "request_id": "claude-opus-5-5",
+      "tier": "B",
+      "jobs": 36,
+      "job_lines": 36,
+      "repeats": [
+        0
+      ],
+      "channel": "anthropic_message_batches",
+      "batch_label": "pilot-anthropic-Claude_Opus_5.5",
+      "key_slot": "anthropic",
+      "analysis_eligible": false
+    }
+  },
+  "planned_calls_total": 324,
+  "models_in_scope": [
+    "gpt-6-luna",
+    "Claude Haiku 5.5",
+    "GLM-5.4",
+    "Kimi K3.1 Pro",
+    "DeepSeek-V4.1-Flash",
+    "Doubao",
+    "GPT-6.2-Sol",
+    "Claude Sonnet 5.5",
+    "Claude Opus 5.5"
+  ],
+  "storage_contract": "jobs.jsonl fields per the plan document supplied 2026-12-12",
+  "jobs_sha256": "bc5b57307c0f116d196c31f83aebfb55fd6d5ede870365a4c86fc940c82be7b9"
+}
