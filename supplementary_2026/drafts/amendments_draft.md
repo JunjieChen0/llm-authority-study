@@ -124,6 +124,14 @@ Basis: the Anthropic Messages API as documented on 2026-12-12. Interface-layer o
 - **Timing**: 2026-12-13T09:04:31+00:00, before any formal request was sent.
 - **Storage**: the job file is 193 MB and is therefore not committed to git; the manifest carries its hash and the file is transferred to the run hosts separately.
 
+## A-12 (2026-12-13): the Volcano leg streams the job file, and moves to the Tencent Cloud host
+
+- **Reason**: the formal job file is 193 MB. The first run host (Alibaba Cloud, 3.6 GB RAM, 2 cores) would have had to parse it in memory, which risks an out-of-memory kill in an unattended 40-hour run.
+- **Change**: `pilot_generate.py` gained a streaming path for the Volcano leg (`--jobs-chunk`, default 2,000). The file is read once, line by line; each model's jobs are dispatched in chunks, so the resident set stays at a few tens of MB. The requests, the job set and `formal/jobs.jsonl` are unchanged (sha256 `dcc0277b505bd57f890508fd6f272f3fc684806b7a0f56e5c367cf87f5b46655`).
+- **Host**: the Volcano leg is issued from the Tencent Cloud host `119.91.116.216` (ssh alias `tencent-deeptest`) instead of the Alibaba Cloud host, because of that memory limit. The isolation rules are unchanged: the co-located `llm-gateway` is not on the request path, is not stopped, restarted or modified, port 5100 is not used, and the experiment lives in its own directory `/home/ubuntu/exp`.
+- **Timing**: 2026-12-13, before any formal request was sent.
+- **Effect**: transport and host only; no request, job or design parameter changes.
+
 ## Pending interface amendments
 
 - Tool declaration is vendor-specific by decision on 2026-12-12: OpenAI follows DEV-4 (no tools, no `tool_choice`); Volcano keeps its recorded form (no declaration, history accepted); Anthropic follows the frozen text (declare fetch tool, `tool_choice {"type": "none"}`).

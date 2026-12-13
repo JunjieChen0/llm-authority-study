@@ -25,6 +25,7 @@ requests). No client is created for --dry-run or --plan-only.
 from __future__ import annotations
 
 import argparse
+import collections
 import datetime as dt
 import hashlib
 import json
@@ -508,6 +509,36 @@ def quota_exhausted(status: int, body: str) -> bool:
     return any(marker in low for marker in QUOTA_MARKERS)
 
 
+def iter_model_chunks(path: Path, names: list[str], chunk_size: int,
+                       limit: int = 0):
+    """Stream the job file once and yield (model, chunk) pairs.
+
+    The formal job file is 193 MB; on a small host it must not be parsed into
+    memory at once. Only the selected models are kept, and only chunk_size of
+    them at a time.
+    """
+    buffers: dict[str, list] = {n: [] for n in names}
+    counts: collections.Counter = collections.Counter()
+    with path.open(encoding="utf-8") as fh:
+        for line in fh:
+            if not line.strip():
+                continue
+            job = json.loads(line)
+            model = job["model"]
+            if model not in buffers:
+                continue
+            if limit and counts[model] >= limit:
+                continue
+            counts[model] += 1
+            buffers[model].append(job)
+            if len(buffers[model]) >= chunk_size:
+                yield model, buffers[model]
+                buffers[model] = []
+    for model, buf in buffers.items():
+        if buf:
+            yield model, buf
+
+
 def volcano_direct(jobs, model, client, writer, interval, resume, *, pacer=None,
                     concurrency: int = 1) -> dict:
     """Sequential or concurrent, paced calls with a quota watchdog.
@@ -837,6 +868,8 @@ def main() -> int:
     ap.add_argument("--rpm", type=float, default=None,
                     help="optional fixed requests per minute for the Volcano leg; "
                          "unset means no fixed rate, only the plan windows pace the run")
+    ap.add_argument("--jobs-chunk", type=int, default=2000,
+                    help="stream the job file in chunks of this size (0 = load it all)")
     ap.add_argument("--concurrency", type=int, default=16,
                     help="requests in flight (Volcano leg)")
     ap.add_argument("--quota-limits", default="5h=6000,week=45000,month=90000",
@@ -857,18 +890,30 @@ def main() -> int:
     jobs_path = Path(args.jobs)
     if not jobs_path.exists():
         raise SystemExit(f"{jobs_path} missing; run pilot_prepare.py first")
-    jobs = load_jobs(jobs_path)
-
-    names = sorted({j["model"] for j in jobs})
     catalog = {m["name"]: m for m in pc.model_catalog()}
-    if args.models:
-        wanted = {x.strip() for x in args.models.split(",") if x.strip()}
-        names = [n for n in names if n in wanted]
-    if args.provider != "all":
-        names = [n for n in names if catalog[n]["provider"] == args.provider]
+    stream_mode = (args.provider == "volcano" and args.jobs_chunk > 0)
+    if stream_mode:
+        # the formal job file is 193 MB: stream it instead of parsing it whole
+        jobs = None
+        names = sorted(n for n, m in catalog.items()
+                       if m["provider"] == "volcano" and m.get("in_scope", True))
+        if args.models:
+            wanted = {x.strip() for x in args.models.split(",") if x.strip()}
+            names = [n for n in names if n in wanted]
+        if not names:
+            raise SystemExit("no model selected")
+    else:
+        jobs = load_jobs(jobs_path)
+        names = sorted({j["model"] for j in jobs})
+    if not stream_mode:
+        if args.models:
+            wanted = {x.strip() for x in args.models.split(",") if x.strip()}
+            names = [n for n in names if n in wanted]
+        if args.provider != "all":
+            names = [n for n in names if catalog[n]["provider"] == args.provider]
     if not names:
         raise SystemExit("no model selected")
-    if args.limit:
+    if args.limit and not stream_mode:
         # the limit applies after the model selection, so a smoke test can ask
         # for N jobs of one model instead of the first N of the whole file
         jobs = [j for j in jobs if j["model"] in names][:args.limit]
@@ -939,6 +984,49 @@ def main() -> int:
     registry = Path(args.registry)
     already = {r["job_id"] for r in shard_records(runs_root)
                if r.get("status") in ("completed", "structural_missing")}
+
+    if stream_mode:
+        shard = runs_root / "volcano"
+        shard.mkdir(parents=True, exist_ok=True)
+        writer = Writer(shard)
+        pacer = None
+        if args.concurrency > 1 or args.rpm or args.quota_limits:
+            from volcano_pacer import QuotaPacer
+            limits = {}
+            for item in (args.quota_limits or "").split(","):
+                if "=" in item:
+                    k, v = item.split("=", 1)
+                    limits[k.strip()] = int(v)
+            pacer = QuotaPacer(rpm=args.rpm, concurrency=args.concurrency,
+                               state_path=shard / "quota_state.json",
+                               limits=limits,
+                               window_seconds=args.quota_window_seconds)
+            print(json.dumps({"pacer": pacer.snapshot()}, ensure_ascii=False))
+        clients: dict[str, object] = {}
+        cfg = pc.load_json(pc.ENDPOINTS)["volcano"]
+        for model_name, chunk in iter_model_chunks(jobs_path, names, args.jobs_chunk,
+                                                    args.limit):
+            model = catalog[model_name]
+            if model_name not in clients:
+                clients[model_name] = httpx.Client(
+                    base_url=cfg["base_url"], proxy=args.proxy or None, timeout=300,
+                    headers={"Authorization": f"Bearer {os.environ[cfg['api_key_env']]}",
+                             "Content-Type": "application/json"})
+            todo = [j for j in chunk if j["job_id"] not in already]
+            volcano_direct(todo, model, clients[model_name], writer,
+                           args.rate_limit_seconds, already, pacer=pacer,
+                           concurrency=args.concurrency)
+            already.update(j["job_id"] for j in todo)
+        for client in clients.values():
+            client.close()
+        counts = {}
+        for rec in shard_records(runs_root):
+            counts[rec["status"]] = counts.get(rec["status"], 0) + 1
+        print(json.dumps({"runs_root": pc.rel(runs_root), "responses": counts,
+                          "shards": [pc.rel(p) for p in
+                                     sorted(runs_root.glob("*/responses.jsonl"))]},
+                         ensure_ascii=False, indent=1))
+        return 0
 
     for name in names:
         model = catalog[name]
