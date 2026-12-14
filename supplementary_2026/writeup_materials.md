@@ -202,7 +202,7 @@
 | Opus 思考 token | 正式均值 **12.0825**（1,200 条中 519 条非零，合计 14,499）；pilot 放行表均值 13.833（n=24） | 明确“思考无法关闭”，按实测记录并据此重算预算，注明 pilot 与正式口径不同 | `integrity_report.json` / `release_report.json` |
 | GLM 思考 token | 均值 **13.454**（10,800 条全部非零，合计 145,303） | 说明 GLM 侧思考无法关闭，其 output 已含 thinking | `integrity_report.json` |
 | 思考 token 口径 | GPT/Claude/GLM 的 reasoning 均含在 output 内（本文件已按此汇总） | 报 token 时不得把 reasoning 与 output 相加 | `responses.jsonl` `usage_*` |
-| **Claude M0 接受率低** | M0/correction、R0e、任务内平均后：Haiku **0.0567**、Sonnet **0.1967**，其余模型 0.964–1.000 | 说明这两个模型的 M0 端点被 schema 解析失败主导，其 Δ 的分母只有少数被接受的任务，零宽/窄区间应读作“无差异且无方差”而非精确零效应；这也是 E1/E3 里 Haiku、Sonnet 规则极差最大的原因 | `score_rows.csv`（见 `formal/SCORE_ROWS.md`） |
+| **Claude M0 接受率低** | M0/correction、R0e、任务内平均后：Haiku **0.0567**、Sonnet **0.1967**，其余模型 0.964–1.000 | 说明这两个模型的 M0 端点被 schema 解析失败主导，未被接受的输出按冻结规则记为失败而非排除，分母仍为全部任务；因此这两个模型在 M0 下的 Δ 很大程度上反映两种策略下输出可解析 JSON 的比例之差，而非答案本身的对错，零宽/窄区间应读作“无差异且无方差”而非精确零效应；这也是 E1/E3 里 Haiku、Sonnet 规则极差最大的原因 | `score_rows.csv`（见 `formal/SCORE_ROWS.md`） |
 | **A-20 事后修正** | 首版分析层按 `(model, family, rule)` 聚合，缺 mode/condition 键，M2 行按 CSV 顺序覆盖 M0，等于分析了 M2 | 如实披露为分析实现缺陷，修正后重跑；修复前后 H2 都是 0 强翻转，但显著格集合改变（修复前 Haiku|T2、Kimi|T2、Doubao|T1、Doubao|T2） | `amendments.md` A-20、`analysis_pre_fix.json` |
 | **A-21 事后修正** | 首版只用 repeat 0，与 `analysis.unit`（任务内平均）不符；修正后显著格 4 → 6 | 如实披露该口径错误与重跑，注明修正后结论方向不变、显著格增加 | `amendments.md` A-21 |
 | **A-22 第⑤条时序** | E2“第一名”的并列集合口径是**看到首轮执行结果之后**才改的（首版按列表顺序断并列）；两种口径下正文 18 格结论一致，附录变化数 1 → 3 | 若正文引用“第一名是否随规则改变”，写“1 处唯一换位、另 2 处并列伸缩”，并注明该口径为结果后修订 | `amendments.md` A-22 |
