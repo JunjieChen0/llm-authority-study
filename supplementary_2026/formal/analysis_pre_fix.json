@@ -1,0 +1,785 @@
+{
+  "schema": "formal_analysis/v1",
+  "protocol_sha256": "92aeef4dd13377945aadf2130538ddbfd58f547804be2105d8bf1549714f9616",
+  "bootstrap": {
+    "resamples": 10000,
+    "seed": 20261212,
+    "interval": "percentile",
+    "p_values": false
+  },
+  "protocol_h2_as_frozen": {
+    "cells": 21,
+    "bonferroni_interval": 0.99762,
+    "source": "protocol.json analysis.H2 top level"
+  },
+  "h2_correction": {
+    "applied": true,
+    "effective_cells": 18,
+    "effective_bonferroni_interval": 0.99722,
+    "source": "protocol.json analysis.H2.gemini_removal_contingency",
+    "authorisation": "author confirmation 2026-12-13T14:08Z that the top-level 21 cells is a clerical error",
+    "frozen_protocol_unchanged": true
+  },
+  "H2": {
+    "tier": "A",
+    "cells": {
+      "gpt-6-luna|T1": {
+        "R0e": {
+          "n_tasks": 100,
+          "difference": -0.01,
+          "low": -0.07,
+          "high": 0.04,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "R1e": {
+          "n_tasks": 100,
+          "difference": -0.01,
+          "low": -0.07,
+          "high": 0.04,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "strong_flip": false,
+        "judgement_change": false
+      },
+      "gpt-6-luna|T2": {
+        "R0e": {
+          "n_tasks": 100,
+          "difference": 0.05,
+          "low": -0.06,
+          "high": 0.16,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "R1e": {
+          "n_tasks": 100,
+          "difference": 0.05,
+          "low": -0.06,
+          "high": 0.16,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "strong_flip": false,
+        "judgement_change": false
+      },
+      "gpt-6-luna|T3": {
+        "R0e": {
+          "n_tasks": 100,
+          "difference": -0.04,
+          "low": -0.11,
+          "high": 0.0,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "R1e": {
+          "n_tasks": 100,
+          "difference": -0.04,
+          "low": -0.11,
+          "high": 0.0,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "strong_flip": false,
+        "judgement_change": false
+      },
+      "Claude Haiku 5.5|T1": {
+        "R0e": {
+          "n_tasks": 100,
+          "difference": -0.05,
+          "low": -0.14,
+          "high": 0.04,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "R1e": {
+          "n_tasks": 100,
+          "difference": -0.05,
+          "low": -0.14,
+          "high": 0.04,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "strong_flip": false,
+        "judgement_change": false
+      },
+      "Claude Haiku 5.5|T2": {
+        "R0e": {
+          "n_tasks": 100,
+          "difference": 0.21,
+          "low": 0.09898610000000024,
+          "high": 0.34101389999999815,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "binding_better",
+          "skipped_tasks": []
+        },
+        "R1e": {
+          "n_tasks": 100,
+          "difference": 0.21,
+          "low": 0.09898610000000024,
+          "high": 0.34101389999999815,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "binding_better",
+          "skipped_tasks": []
+        },
+        "strong_flip": false,
+        "judgement_change": false
+      },
+      "Claude Haiku 5.5|T3": {
+        "R0e": {
+          "n_tasks": 100,
+          "difference": 0.06,
+          "low": -0.02,
+          "high": 0.15,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "R1e": {
+          "n_tasks": 100,
+          "difference": 0.06,
+          "low": -0.02,
+          "high": 0.15,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "strong_flip": false,
+        "judgement_change": false
+      },
+      "GLM-5.4|T1": {
+        "R0e": {
+          "n_tasks": 100,
+          "difference": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "R1e": {
+          "n_tasks": 100,
+          "difference": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "strong_flip": false,
+        "judgement_change": false
+      },
+      "GLM-5.4|T2": {
+        "R0e": {
+          "n_tasks": 100,
+          "difference": -0.01,
+          "low": -0.07,
+          "high": 0.04,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "R1e": {
+          "n_tasks": 100,
+          "difference": -0.01,
+          "low": -0.07,
+          "high": 0.04,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "strong_flip": false,
+        "judgement_change": false
+      },
+      "GLM-5.4|T3": {
+        "R0e": {
+          "n_tasks": 100,
+          "difference": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "R1e": {
+          "n_tasks": 100,
+          "difference": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "strong_flip": false,
+        "judgement_change": false
+      },
+      "Kimi K3.1 Pro|T1": {
+        "R0e": {
+          "n_tasks": 100,
+          "difference": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "R1e": {
+          "n_tasks": 100,
+          "difference": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "strong_flip": false,
+        "judgement_change": false
+      },
+      "Kimi K3.1 Pro|T2": {
+        "R0e": {
+          "n_tasks": 100,
+          "difference": 0.07,
+          "low": 0.01,
+          "high": 0.1510138999999981,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "binding_better",
+          "skipped_tasks": []
+        },
+        "R1e": {
+          "n_tasks": 100,
+          "difference": 0.07,
+          "low": 0.01,
+          "high": 0.1510138999999981,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "binding_better",
+          "skipped_tasks": []
+        },
+        "strong_flip": false,
+        "judgement_change": false
+      },
+      "Kimi K3.1 Pro|T3": {
+        "R0e": {
+          "n_tasks": 100,
+          "difference": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "R1e": {
+          "n_tasks": 100,
+          "difference": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "strong_flip": false,
+        "judgement_change": false
+      },
+      "DeepSeek-V4.1-Flash|T1": {
+        "R0e": {
+          "n_tasks": 100,
+          "difference": 0.01,
+          "low": -0.04,
+          "high": 0.07,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "R1e": {
+          "n_tasks": 100,
+          "difference": 0.01,
+          "low": -0.04,
+          "high": 0.07,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "strong_flip": false,
+        "judgement_change": false
+      },
+      "DeepSeek-V4.1-Flash|T2": {
+        "R0e": {
+          "n_tasks": 100,
+          "difference": 0.05,
+          "low": -0.05,
+          "high": 0.16,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "R1e": {
+          "n_tasks": 100,
+          "difference": 0.05,
+          "low": -0.05,
+          "high": 0.16,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "strong_flip": false,
+        "judgement_change": false
+      },
+      "DeepSeek-V4.1-Flash|T3": {
+        "R0e": {
+          "n_tasks": 100,
+          "difference": 0.03,
+          "low": -0.09,
+          "high": 0.15,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "R1e": {
+          "n_tasks": 100,
+          "difference": 0.03,
+          "low": -0.09,
+          "high": 0.15,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "strong_flip": false,
+        "judgement_change": false
+      },
+      "Doubao|T1": {
+        "R0e": {
+          "n_tasks": 100,
+          "difference": 0.31,
+          "low": 0.18,
+          "high": 0.46,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "binding_better",
+          "skipped_tasks": []
+        },
+        "R1e": {
+          "n_tasks": 100,
+          "difference": 0.31,
+          "low": 0.18,
+          "high": 0.46,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "binding_better",
+          "skipped_tasks": []
+        },
+        "strong_flip": false,
+        "judgement_change": false
+      },
+      "Doubao|T2": {
+        "R0e": {
+          "n_tasks": 100,
+          "difference": 0.1,
+          "low": 0.02,
+          "high": 0.2,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "binding_better",
+          "skipped_tasks": []
+        },
+        "R1e": {
+          "n_tasks": 100,
+          "difference": 0.1,
+          "low": 0.02,
+          "high": 0.2,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "binding_better",
+          "skipped_tasks": []
+        },
+        "strong_flip": false,
+        "judgement_change": false
+      },
+      "Doubao|T3": {
+        "R0e": {
+          "n_tasks": 100,
+          "difference": 0.0,
+          "low": -0.06,
+          "high": 0.06,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "R1e": {
+          "n_tasks": 100,
+          "difference": 0.0,
+          "low": -0.06,
+          "high": 0.06,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.99722,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "strong_flip": false,
+        "judgement_change": false
+      }
+    },
+    "alpha": 0.05,
+    "bonferroni_interval": 0.99722,
+    "endpoint": "strong_flip",
+    "models": [
+      "gpt-6-luna",
+      "Claude Haiku 5.5",
+      "GLM-5.4",
+      "Kimi K3.1 Pro",
+      "DeepSeek-V4.1-Flash",
+      "Doubao"
+    ],
+    "families": [
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "strong_flip_cells": [],
+    "n_strong_flip": 0,
+    "supported": false
+  },
+  "secondary": {
+    "any_judgement_change": {
+      "status": "computed",
+      "cells_changed": 0,
+      "cells": [],
+      "tier": "A",
+      "interval_level": 0.99722
+    },
+    "acceptance rates H1/H3": {
+      "status": "not_computed",
+      "reason": "frozen protocol names this endpoint but supplies no executable definition; none was invented"
+    },
+    "rule range": {
+      "status": "not_computed",
+      "reason": "frozen protocol names this endpoint but supplies no executable definition; none was invented"
+    },
+    "judgement agreement matrix H5": {
+      "status": "not_computed",
+      "reason": "frozen protocol names this endpoint but supplies no executable definition; none was invented"
+    },
+    "leaderboard Kendall tau": {
+      "status": "not_computed",
+      "reason": "frozen protocol names this endpoint but supplies no executable definition; none was invented"
+    },
+    "Kb-Ka decomposition H4": {
+      "status": "not_computed",
+      "reason": "frozen protocol names this endpoint but supplies no executable definition; none was invented"
+    },
+    "generation variability": {
+      "status": "not_computed",
+      "reason": "frozen protocol names this endpoint but supplies no executable definition; none was invented"
+    },
+    "M2-M0 comparison": {
+      "status": "not_computed",
+      "reason": "frozen protocol names this endpoint but supplies no executable definition; none was invented"
+    }
+  },
+  "B_tier_exploratory": {
+    "cells": 9,
+    "interval_level": 0.95,
+    "correction": null,
+    "cells_detail": {
+      "GPT-6.2-Sol|T1": {
+        "R0e": {
+          "n_tasks": 50,
+          "difference": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.95,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "R1e": {
+          "n_tasks": 50,
+          "difference": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.95,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "status": "exploratory_uncorrected"
+      },
+      "GPT-6.2-Sol|T2": {
+        "R0e": {
+          "n_tasks": 50,
+          "difference": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.95,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "R1e": {
+          "n_tasks": 50,
+          "difference": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.95,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "status": "exploratory_uncorrected"
+      },
+      "GPT-6.2-Sol|T3": {
+        "R0e": {
+          "n_tasks": 50,
+          "difference": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.95,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "R1e": {
+          "n_tasks": 50,
+          "difference": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.95,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "status": "exploratory_uncorrected"
+      },
+      "Claude Sonnet 5.5|T1": {
+        "R0e": {
+          "n_tasks": 50,
+          "difference": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.95,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "R1e": {
+          "n_tasks": 50,
+          "difference": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.95,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "status": "exploratory_uncorrected"
+      },
+      "Claude Sonnet 5.5|T2": {
+        "R0e": {
+          "n_tasks": 50,
+          "difference": -0.04,
+          "low": -0.1,
+          "high": 0.0,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.95,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "R1e": {
+          "n_tasks": 50,
+          "difference": -0.04,
+          "low": -0.1,
+          "high": 0.0,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.95,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "status": "exploratory_uncorrected"
+      },
+      "Claude Sonnet 5.5|T3": {
+        "R0e": {
+          "n_tasks": 50,
+          "difference": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.95,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "R1e": {
+          "n_tasks": 50,
+          "difference": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.95,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "status": "exploratory_uncorrected"
+      },
+      "Claude Opus 5.5|T1": {
+        "R0e": {
+          "n_tasks": 50,
+          "difference": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.95,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "R1e": {
+          "n_tasks": 50,
+          "difference": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.95,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "status": "exploratory_uncorrected"
+      },
+      "Claude Opus 5.5|T2": {
+        "R0e": {
+          "n_tasks": 50,
+          "difference": -0.02,
+          "low": -0.06,
+          "high": 0.0,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.95,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "R1e": {
+          "n_tasks": 50,
+          "difference": -0.02,
+          "low": -0.06,
+          "high": 0.0,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.95,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "status": "exploratory_uncorrected"
+      },
+      "Claude Opus 5.5|T3": {
+        "R0e": {
+          "n_tasks": 50,
+          "difference": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.95,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "R1e": {
+          "n_tasks": 50,
+          "difference": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "resamples": 10000,
+          "seed": 20261212,
+          "interval_level": 0.95,
+          "judgement": "no_difference",
+          "skipped_tasks": []
+        },
+        "status": "exploratory_uncorrected"
+      }
+    }
+  },
+  "missing_rule": "no content exclusions; truncated/refused = failure; errored entries after retry = missing; >2% missing per cell triggers both-worst and both-best bounds"
+}

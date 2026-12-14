@@ -8,3 +8,5 @@ supplementary_2026/pilot/run/
 supplementary_2026/formal/jobs.jsonl
 # merged responses exceed GitHub's 100 MB file limit; regenerate from tracked shards (see RESPONSES_MERGE.md)
 supplementary_2026/formal/responses.jsonl
+# 518,400-row score export is 114 MB, also above the limit; rebuild with merge_runs.py -> formal_score.py (see SCORE_ROWS.md)
+supplementary_2026/formal/score_rows.csv

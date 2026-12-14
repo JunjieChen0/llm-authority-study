@@ -15,7 +15,11 @@ No new endpoint, no new estimand, no new rule.
 
 Outputs:
   formal/score_report.json   (cells, completeness, gates, reasoning, contrasts)
-  formal/score_rows.csv      (per job x rule, repeat 0)
+  formal/score_rows.csv      (per job x repeat x rule; A tier 3 repeats, B tier 2)
+
+The score CSV is not tracked (114 MB, see formal/SCORE_ROWS.md). Rebuild it from
+the tracked shards with merge_runs.py, then this script; the rebuild is
+byte-identical to the recorded sha256.
 """
 
 from __future__ import annotations
@@ -162,8 +166,6 @@ def main() -> int:
                     "value_correct", "evidence_correct", "joint_correct", "decoded_sha256",
                     "model", "family", "mode", "condition", "policy", "repeat", "status"])
         for row in sorted(rows, key=lambda x: (x["job_id"], x["repeat"])):
-            if row["repeat"] != 0:
-                continue
             for rid in pc.rules.RULE_IDS:
                 s = row["scored"][rid]
                 w.writerow([row["job_id"], row["task_id"], rid, rid, s["accepted"],

@@ -7,6 +7,13 @@
     "interval": "percentile",
     "p_values": false
   },
+  "estimand_filter": {
+    "mode": "M0_plain",
+    "condition": "correction",
+    "source": "protocol.json analysis.primary_estimand (line 361): 'Delta_r = binding joint_correct - boundary joint_correct under M0/correction, per model x task family'",
+    "a20_fix": "load_rows now selects mode and condition explicitly; the pre-fix key (model, family, rule) let M2_json_schema overwrite M0_plain by CSV row order",
+    "repeat_handling": "repetitions averaged within task before pairing, as protocol.json line 354 requires (A-21); A tier contributes 3 repetitions, B tier 2, per design.tiers. Non-completed rows stay missing (protocol.json line 388) and are not imputed."
+  },
   "protocol_h2_as_frozen": {
     "cells": 21,
     "bonferroni_interval": 0.99762,
@@ -26,25 +33,35 @@
       "gpt-6-luna|T1": {
         "R0e": {
           "n_tasks": 100,
-          "difference": -0.01,
-          "low": -0.07,
-          "high": 0.04,
+          "difference": -0.02,
+          "low": -0.09333333333333332,
+          "high": 0.04333333333333334,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.99722,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 9,
+          "n_repeat_unstable": 7,
+          "repeat_counts": [
+            3
+          ]
         },
         "R1e": {
           "n_tasks": 100,
-          "difference": -0.01,
-          "low": -0.07,
-          "high": 0.04,
+          "difference": -0.02,
+          "low": -0.09333333333333332,
+          "high": 0.04333333333333334,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.99722,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 9,
+          "n_repeat_unstable": 7,
+          "repeat_counts": [
+            3
+          ]
         },
         "strong_flip": false,
         "judgement_change": false
@@ -52,25 +69,35 @@
       "gpt-6-luna|T2": {
         "R0e": {
           "n_tasks": 100,
-          "difference": 0.05,
+          "difference": 0.01,
           "low": -0.06,
-          "high": 0.16,
+          "high": 0.07,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.99722,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 18,
+          "n_repeat_unstable": 21,
+          "repeat_counts": [
+            3
+          ]
         },
         "R1e": {
           "n_tasks": 100,
-          "difference": 0.05,
+          "difference": 0.01,
           "low": -0.06,
-          "high": 0.16,
+          "high": 0.07,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.99722,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 18,
+          "n_repeat_unstable": 21,
+          "repeat_counts": [
+            3
+          ]
         },
         "strong_flip": false,
         "judgement_change": false
@@ -78,25 +105,35 @@
       "gpt-6-luna|T3": {
         "R0e": {
           "n_tasks": 100,
-          "difference": -0.04,
-          "low": -0.11,
-          "high": 0.0,
+          "difference": -0.02666666666666667,
+          "low": -0.08666666666666668,
+          "high": 0.013333333333333332,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.99722,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 7,
+          "n_repeat_unstable": 5,
+          "repeat_counts": [
+            3
+          ]
         },
         "R1e": {
           "n_tasks": 100,
-          "difference": -0.04,
-          "low": -0.11,
-          "high": 0.0,
+          "difference": -0.02666666666666667,
+          "low": -0.08666666666666668,
+          "high": 0.013333333333333332,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.99722,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 7,
+          "n_repeat_unstable": 5,
+          "repeat_counts": [
+            3
+          ]
         },
         "strong_flip": false,
         "judgement_change": false
@@ -104,25 +141,35 @@
       "Claude Haiku 5.5|T1": {
         "R0e": {
           "n_tasks": 100,
-          "difference": -0.05,
-          "low": -0.14,
-          "high": 0.04,
+          "difference": 0.14666666666666667,
+          "low": 0.07,
+          "high": 0.23999999999999994,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.99722,
-          "judgement": "no_difference",
-          "skipped_tasks": []
+          "judgement": "binding_better",
+          "skipped_tasks": [],
+          "n_discordant": 26,
+          "n_repeat_unstable": 20,
+          "repeat_counts": [
+            3
+          ]
         },
         "R1e": {
           "n_tasks": 100,
-          "difference": -0.05,
-          "low": -0.14,
-          "high": 0.04,
+          "difference": 0.14666666666666667,
+          "low": 0.07,
+          "high": 0.23999999999999994,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.99722,
-          "judgement": "no_difference",
-          "skipped_tasks": []
+          "judgement": "binding_better",
+          "skipped_tasks": [],
+          "n_discordant": 26,
+          "n_repeat_unstable": 20,
+          "repeat_counts": [
+            3
+          ]
         },
         "strong_flip": false,
         "judgement_change": false
@@ -130,25 +177,35 @@
       "Claude Haiku 5.5|T2": {
         "R0e": {
           "n_tasks": 100,
-          "difference": 0.21,
-          "low": 0.09898610000000024,
-          "high": 0.34101389999999815,
+          "difference": 0.003333333333333333,
+          "low": 0.0,
+          "high": 0.016666666666666666,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.99722,
-          "judgement": "binding_better",
-          "skipped_tasks": []
+          "judgement": "no_difference",
+          "skipped_tasks": [],
+          "n_discordant": 1,
+          "n_repeat_unstable": 1,
+          "repeat_counts": [
+            3
+          ]
         },
         "R1e": {
           "n_tasks": 100,
-          "difference": 0.21,
-          "low": 0.09898610000000024,
-          "high": 0.34101389999999815,
+          "difference": 0.003333333333333333,
+          "low": 0.0,
+          "high": 0.016666666666666666,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.99722,
-          "judgement": "binding_better",
-          "skipped_tasks": []
+          "judgement": "no_difference",
+          "skipped_tasks": [],
+          "n_discordant": 1,
+          "n_repeat_unstable": 1,
+          "repeat_counts": [
+            3
+          ]
         },
         "strong_flip": false,
         "judgement_change": false
@@ -156,25 +213,35 @@
       "Claude Haiku 5.5|T3": {
         "R0e": {
           "n_tasks": 100,
-          "difference": 0.06,
-          "low": -0.02,
-          "high": 0.15,
+          "difference": 0.1333333333333334,
+          "low": 0.06666666666666667,
+          "high": 0.21333333333333332,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.99722,
-          "judgement": "no_difference",
-          "skipped_tasks": []
+          "judgement": "binding_better",
+          "skipped_tasks": [],
+          "n_discordant": 27,
+          "n_repeat_unstable": 24,
+          "repeat_counts": [
+            3
+          ]
         },
         "R1e": {
           "n_tasks": 100,
-          "difference": 0.06,
-          "low": -0.02,
-          "high": 0.15,
+          "difference": 0.14000000000000004,
+          "low": 0.07,
+          "high": 0.22000000000000008,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.99722,
-          "judgement": "no_difference",
-          "skipped_tasks": []
+          "judgement": "binding_better",
+          "skipped_tasks": [],
+          "n_discordant": 27,
+          "n_repeat_unstable": 24,
+          "repeat_counts": [
+            3
+          ]
         },
         "strong_flip": false,
         "judgement_change": false
@@ -183,24 +250,34 @@
         "R0e": {
           "n_tasks": 100,
           "difference": 0.0,
-          "low": 0.0,
-          "high": 0.0,
+          "low": -0.020000000000000004,
+          "high": 0.020000000000000004,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.99722,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 4,
+          "n_repeat_unstable": 4,
+          "repeat_counts": [
+            3
+          ]
         },
         "R1e": {
           "n_tasks": 100,
           "difference": 0.0,
-          "low": 0.0,
-          "high": 0.0,
+          "low": -0.020000000000000004,
+          "high": 0.020000000000000004,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.99722,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 4,
+          "n_repeat_unstable": 4,
+          "repeat_counts": [
+            3
+          ]
         },
         "strong_flip": false,
         "judgement_change": false
@@ -208,25 +285,35 @@
       "GLM-5.4|T2": {
         "R0e": {
           "n_tasks": 100,
-          "difference": -0.01,
-          "low": -0.07,
-          "high": 0.04,
+          "difference": 0.020000000000000004,
+          "low": -0.010000000000000002,
+          "high": 0.06666666666666667,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.99722,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 8,
+          "n_repeat_unstable": 9,
+          "repeat_counts": [
+            3
+          ]
         },
         "R1e": {
           "n_tasks": 100,
-          "difference": -0.01,
-          "low": -0.07,
-          "high": 0.04,
+          "difference": 0.020000000000000004,
+          "low": -0.010000000000000002,
+          "high": 0.06666666666666667,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.99722,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 8,
+          "n_repeat_unstable": 9,
+          "repeat_counts": [
+            3
+          ]
         },
         "strong_flip": false,
         "judgement_change": false
@@ -241,7 +328,12 @@
           "seed": 20261212,
           "interval_level": 0.99722,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 0,
+          "n_repeat_unstable": 0,
+          "repeat_counts": [
+            3
+          ]
         },
         "R1e": {
           "n_tasks": 100,
@@ -252,7 +344,12 @@
           "seed": 20261212,
           "interval_level": 0.99722,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 0,
+          "n_repeat_unstable": 0,
+          "repeat_counts": [
+            3
+          ]
         },
         "strong_flip": false,
         "judgement_change": false
@@ -267,7 +364,12 @@
           "seed": 20261212,
           "interval_level": 0.99722,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 0,
+          "n_repeat_unstable": 0,
+          "repeat_counts": [
+            3
+          ]
         },
         "R1e": {
           "n_tasks": 100,
@@ -278,7 +380,12 @@
           "seed": 20261212,
           "interval_level": 0.99722,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 0,
+          "n_repeat_unstable": 0,
+          "repeat_counts": [
+            3
+          ]
         },
         "strong_flip": false,
         "judgement_change": false
@@ -286,25 +393,35 @@
       "Kimi K3.1 Pro|T2": {
         "R0e": {
           "n_tasks": 100,
-          "difference": 0.07,
-          "low": 0.01,
-          "high": 0.1510138999999981,
+          "difference": 0.07333333333333333,
+          "low": 0.020000000000000004,
+          "high": 0.14000000000000004,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.99722,
           "judgement": "binding_better",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 20,
+          "n_repeat_unstable": 20,
+          "repeat_counts": [
+            3
+          ]
         },
         "R1e": {
           "n_tasks": 100,
-          "difference": 0.07,
-          "low": 0.01,
-          "high": 0.1510138999999981,
+          "difference": 0.07333333333333333,
+          "low": 0.020000000000000004,
+          "high": 0.14000000000000004,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.99722,
           "judgement": "binding_better",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 20,
+          "n_repeat_unstable": 20,
+          "repeat_counts": [
+            3
+          ]
         },
         "strong_flip": false,
         "judgement_change": false
@@ -312,25 +429,35 @@
       "Kimi K3.1 Pro|T3": {
         "R0e": {
           "n_tasks": 100,
-          "difference": 0.0,
+          "difference": 0.006666666666666667,
           "low": 0.0,
-          "high": 0.0,
+          "high": 0.026666666666666675,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.99722,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 2,
+          "n_repeat_unstable": 2,
+          "repeat_counts": [
+            3
+          ]
         },
         "R1e": {
           "n_tasks": 100,
-          "difference": 0.0,
+          "difference": 0.006666666666666667,
           "low": 0.0,
-          "high": 0.0,
+          "high": 0.026666666666666675,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.99722,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 2,
+          "n_repeat_unstable": 2,
+          "repeat_counts": [
+            3
+          ]
         },
         "strong_flip": false,
         "judgement_change": false
@@ -338,25 +465,35 @@
       "DeepSeek-V4.1-Flash|T1": {
         "R0e": {
           "n_tasks": 100,
-          "difference": 0.01,
-          "low": -0.04,
-          "high": 0.07,
+          "difference": 0.04333333333333335,
+          "low": -0.0033333333333333335,
+          "high": 0.10666666666666666,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.99722,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 10,
+          "n_repeat_unstable": 10,
+          "repeat_counts": [
+            3
+          ]
         },
         "R1e": {
           "n_tasks": 100,
-          "difference": 0.01,
-          "low": -0.04,
-          "high": 0.07,
+          "difference": 0.04333333333333335,
+          "low": -0.0033333333333333335,
+          "high": 0.10666666666666666,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.99722,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 10,
+          "n_repeat_unstable": 10,
+          "repeat_counts": [
+            3
+          ]
         },
         "strong_flip": false,
         "judgement_change": false
@@ -364,25 +501,35 @@
       "DeepSeek-V4.1-Flash|T2": {
         "R0e": {
           "n_tasks": 100,
-          "difference": 0.05,
-          "low": -0.05,
-          "high": 0.16,
+          "difference": 0.03333333333333333,
+          "low": -0.03666666666666667,
+          "high": 0.10666666666666666,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.99722,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 27,
+          "n_repeat_unstable": 32,
+          "repeat_counts": [
+            3
+          ]
         },
         "R1e": {
           "n_tasks": 100,
-          "difference": 0.05,
-          "low": -0.05,
-          "high": 0.16,
+          "difference": 0.03,
+          "low": -0.04,
+          "high": 0.10333333333333332,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.99722,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 26,
+          "n_repeat_unstable": 31,
+          "repeat_counts": [
+            3
+          ]
         },
         "strong_flip": false,
         "judgement_change": false
@@ -390,25 +537,35 @@
       "DeepSeek-V4.1-Flash|T3": {
         "R0e": {
           "n_tasks": 100,
-          "difference": 0.03,
-          "low": -0.09,
-          "high": 0.15,
+          "difference": 0.03333333333333333,
+          "low": -0.03,
+          "high": 0.10333333333333333,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.99722,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 21,
+          "n_repeat_unstable": 21,
+          "repeat_counts": [
+            3
+          ]
         },
         "R1e": {
           "n_tasks": 100,
-          "difference": 0.03,
-          "low": -0.09,
-          "high": 0.15,
+          "difference": 0.03333333333333333,
+          "low": -0.03,
+          "high": 0.10333333333333333,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.99722,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 21,
+          "n_repeat_unstable": 21,
+          "repeat_counts": [
+            3
+          ]
         },
         "strong_flip": false,
         "judgement_change": false
@@ -416,25 +573,35 @@
       "Doubao|T1": {
         "R0e": {
           "n_tasks": 100,
-          "difference": 0.31,
-          "low": 0.18,
-          "high": 0.46,
+          "difference": 0.3933333333333332,
+          "low": 0.30999999999999994,
+          "high": 0.4766666666666668,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.99722,
           "judgement": "binding_better",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 79,
+          "n_repeat_unstable": 73,
+          "repeat_counts": [
+            3
+          ]
         },
         "R1e": {
           "n_tasks": 100,
-          "difference": 0.31,
-          "low": 0.18,
-          "high": 0.46,
+          "difference": 0.3933333333333332,
+          "low": 0.30999999999999994,
+          "high": 0.4766666666666668,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.99722,
           "judgement": "binding_better",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 79,
+          "n_repeat_unstable": 73,
+          "repeat_counts": [
+            3
+          ]
         },
         "strong_flip": false,
         "judgement_change": false
@@ -442,25 +609,35 @@
       "Doubao|T2": {
         "R0e": {
           "n_tasks": 100,
-          "difference": 0.1,
-          "low": 0.02,
-          "high": 0.2,
+          "difference": 0.17333333333333337,
+          "low": 0.07632870000000005,
+          "high": 0.2766666666666666,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.99722,
           "judgement": "binding_better",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 48,
+          "n_repeat_unstable": 51,
+          "repeat_counts": [
+            3
+          ]
         },
         "R1e": {
           "n_tasks": 100,
-          "difference": 0.1,
-          "low": 0.02,
-          "high": 0.2,
+          "difference": 0.17333333333333337,
+          "low": 0.07632870000000005,
+          "high": 0.2766666666666666,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.99722,
           "judgement": "binding_better",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 48,
+          "n_repeat_unstable": 51,
+          "repeat_counts": [
+            3
+          ]
         },
         "strong_flip": false,
         "judgement_change": false
@@ -468,25 +645,35 @@
       "Doubao|T3": {
         "R0e": {
           "n_tasks": 100,
-          "difference": 0.0,
-          "low": -0.06,
-          "high": 0.06,
+          "difference": 0.07999999999999999,
+          "low": 0.010000000000000004,
+          "high": 0.14666666666666675,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.99722,
-          "judgement": "no_difference",
-          "skipped_tasks": []
+          "judgement": "binding_better",
+          "skipped_tasks": [],
+          "n_discordant": 45,
+          "n_repeat_unstable": 50,
+          "repeat_counts": [
+            3
+          ]
         },
         "R1e": {
           "n_tasks": 100,
-          "difference": 0.0,
-          "low": -0.06,
-          "high": 0.06,
+          "difference": 0.08333333333333331,
+          "low": 0.01333333333333334,
+          "high": 0.15000000000000008,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.99722,
-          "judgement": "no_difference",
-          "skipped_tasks": []
+          "judgement": "binding_better",
+          "skipped_tasks": [],
+          "n_discordant": 44,
+          "n_repeat_unstable": 49,
+          "repeat_counts": [
+            3
+          ]
         },
         "strong_flip": false,
         "judgement_change": false
@@ -508,6 +695,8 @@
       "T2",
       "T3"
     ],
+    "unit": "task; repetitions averaged within task before pairing",
+    "expected_repeats": 3,
     "strong_flip_cells": [],
     "n_strong_flip": 0,
     "supported": false
@@ -552,6 +741,7 @@
   "B_tier_exploratory": {
     "cells": 9,
     "interval_level": 0.95,
+    "expected_repeats": 2,
     "correction": null,
     "cells_detail": {
       "GPT-6.2-Sol|T1": {
@@ -564,7 +754,12 @@
           "seed": 20261212,
           "interval_level": 0.95,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 0,
+          "n_repeat_unstable": 0,
+          "repeat_counts": [
+            2
+          ]
         },
         "R1e": {
           "n_tasks": 50,
@@ -575,32 +770,47 @@
           "seed": 20261212,
           "interval_level": 0.95,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 0,
+          "n_repeat_unstable": 0,
+          "repeat_counts": [
+            2
+          ]
         },
         "status": "exploratory_uncorrected"
       },
       "GPT-6.2-Sol|T2": {
         "R0e": {
           "n_tasks": 50,
-          "difference": 0.0,
-          "low": 0.0,
+          "difference": -0.01,
+          "low": -0.03,
           "high": 0.0,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.95,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 1,
+          "n_repeat_unstable": 1,
+          "repeat_counts": [
+            2
+          ]
         },
         "R1e": {
           "n_tasks": 50,
-          "difference": 0.0,
-          "low": 0.0,
+          "difference": -0.01,
+          "low": -0.03,
           "high": 0.0,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.95,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 1,
+          "n_repeat_unstable": 1,
+          "repeat_counts": [
+            2
+          ]
         },
         "status": "exploratory_uncorrected"
       },
@@ -614,7 +824,12 @@
           "seed": 20261212,
           "interval_level": 0.95,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 0,
+          "n_repeat_unstable": 0,
+          "repeat_counts": [
+            2
+          ]
         },
         "R1e": {
           "n_tasks": 50,
@@ -625,82 +840,117 @@
           "seed": 20261212,
           "interval_level": 0.95,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 0,
+          "n_repeat_unstable": 0,
+          "repeat_counts": [
+            2
+          ]
         },
         "status": "exploratory_uncorrected"
       },
       "Claude Sonnet 5.5|T1": {
         "R0e": {
           "n_tasks": 50,
-          "difference": 0.0,
-          "low": 0.0,
-          "high": 0.0,
+          "difference": 0.31,
+          "low": 0.2,
+          "high": 0.43,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.95,
-          "judgement": "no_difference",
-          "skipped_tasks": []
+          "judgement": "binding_better",
+          "skipped_tasks": [],
+          "n_discordant": 19,
+          "n_repeat_unstable": 7,
+          "repeat_counts": [
+            2
+          ]
         },
         "R1e": {
           "n_tasks": 50,
-          "difference": 0.0,
-          "low": 0.0,
-          "high": 0.0,
+          "difference": 0.32,
+          "low": 0.20999999999999996,
+          "high": 0.44,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.95,
-          "judgement": "no_difference",
-          "skipped_tasks": []
+          "judgement": "binding_better",
+          "skipped_tasks": [],
+          "n_discordant": 20,
+          "n_repeat_unstable": 8,
+          "repeat_counts": [
+            2
+          ]
         },
         "status": "exploratory_uncorrected"
       },
       "Claude Sonnet 5.5|T2": {
         "R0e": {
           "n_tasks": 50,
-          "difference": -0.04,
-          "low": -0.1,
+          "difference": 0.0,
+          "low": 0.0,
           "high": 0.0,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.95,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 0,
+          "n_repeat_unstable": 0,
+          "repeat_counts": [
+            2
+          ]
         },
         "R1e": {
           "n_tasks": 50,
-          "difference": -0.04,
-          "low": -0.1,
+          "difference": 0.0,
+          "low": 0.0,
           "high": 0.0,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.95,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 0,
+          "n_repeat_unstable": 0,
+          "repeat_counts": [
+            2
+          ]
         },
         "status": "exploratory_uncorrected"
       },
       "Claude Sonnet 5.5|T3": {
         "R0e": {
           "n_tasks": 50,
-          "difference": 0.0,
-          "low": 0.0,
-          "high": 0.0,
+          "difference": 0.87,
+          "low": 0.78,
+          "high": 0.95,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.95,
-          "judgement": "no_difference",
-          "skipped_tasks": []
+          "judgement": "binding_better",
+          "skipped_tasks": [],
+          "n_discordant": 45,
+          "n_repeat_unstable": 3,
+          "repeat_counts": [
+            2
+          ]
         },
         "R1e": {
           "n_tasks": 50,
-          "difference": 0.0,
-          "low": 0.0,
-          "high": 0.0,
+          "difference": 0.87,
+          "low": 0.78,
+          "high": 0.95,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.95,
-          "judgement": "no_difference",
-          "skipped_tasks": []
+          "judgement": "binding_better",
+          "skipped_tasks": [],
+          "n_discordant": 45,
+          "n_repeat_unstable": 3,
+          "repeat_counts": [
+            2
+          ]
         },
         "status": "exploratory_uncorrected"
       },
@@ -714,7 +964,12 @@
           "seed": 20261212,
           "interval_level": 0.95,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 0,
+          "n_repeat_unstable": 0,
+          "repeat_counts": [
+            2
+          ]
         },
         "R1e": {
           "n_tasks": 50,
@@ -725,32 +980,47 @@
           "seed": 20261212,
           "interval_level": 0.95,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 0,
+          "n_repeat_unstable": 0,
+          "repeat_counts": [
+            2
+          ]
         },
         "status": "exploratory_uncorrected"
       },
       "Claude Opus 5.5|T2": {
         "R0e": {
           "n_tasks": 50,
-          "difference": -0.02,
-          "low": -0.06,
-          "high": 0.0,
+          "difference": -0.05,
+          "low": -0.13,
+          "high": 0.02,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.95,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 12,
+          "n_repeat_unstable": 11,
+          "repeat_counts": [
+            2
+          ]
         },
         "R1e": {
           "n_tasks": 50,
-          "difference": -0.02,
-          "low": -0.06,
-          "high": 0.0,
+          "difference": -0.07,
+          "low": -0.14,
+          "high": -0.01,
           "resamples": 10000,
           "seed": 20261212,
           "interval_level": 0.95,
-          "judgement": "no_difference",
-          "skipped_tasks": []
+          "judgement": "boundary_better",
+          "skipped_tasks": [],
+          "n_discordant": 8,
+          "n_repeat_unstable": 7,
+          "repeat_counts": [
+            2
+          ]
         },
         "status": "exploratory_uncorrected"
       },
@@ -764,7 +1034,12 @@
           "seed": 20261212,
           "interval_level": 0.95,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 0,
+          "n_repeat_unstable": 0,
+          "repeat_counts": [
+            2
+          ]
         },
         "R1e": {
           "n_tasks": 50,
@@ -775,7 +1050,12 @@
           "seed": 20261212,
           "interval_level": 0.95,
           "judgement": "no_difference",
-          "skipped_tasks": []
+          "skipped_tasks": [],
+          "n_discordant": 0,
+          "n_repeat_unstable": 0,
+          "repeat_counts": [
+            2
+          ]
         },
         "status": "exploratory_uncorrected"
       }
