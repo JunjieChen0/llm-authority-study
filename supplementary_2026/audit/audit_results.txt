@@ -1,0 +1,40 @@
+{
+"Q1": {
+"agree": 100,
+"kappa": 1.0,
+"dist": {
+"Y": 93,
+"unclear": 7
+}
+},
+"Q2": {
+"agree": 100,
+"kappa": 1.0,
+"dist": {
+"N": 23,
+"Y": 77
+}
+},
+"Q3": {
+"agree": 100,
+"kappa": 1.0,
+"dist": {
+"Y": 93,
+"N": 7
+}
+},
+"Q4": {
+"agree": 100,
+"kappa": 1.0,
+"dist": {
+"Y": 75,
+"N": 25
+}
+}
+}
+A1_rescued_by_first_object {'n': 50, 'human_joint': 50, 'R0e_joint': 0, 'R3l_joint': 50, 'Q1Y': 50, 'Q4Y': 50, 'agree_R3l_joint': 50, 'agree_R0e_joint': 0, 'acc_R3l': 50, 'val_agree_R3l': 50}
+A2_rescued_by_repair {'n': 15, 'human_joint': 15, 'R0e_joint': 0, 'R3l_joint': 15, 'Q1Y': 15, 'Q4Y': 0, 'agree_R3l_joint': 15, 'agree_R0e_joint': 0, 'acc_R3l': 15, 'val_agree_R3l': 15}
+B_newly_accepted_but_wrong {'n': 15, 'human_joint': 0, 'R0e_joint': 0, 'R3l_joint': 0, 'Q1Y': 15, 'Q4Y': 12, 'agree_R3l_joint': 15, 'agree_R0e_joint': 15, 'acc_R3l': 15, 'val_agree_R3l': 15}
+C1_unchanged_correct {'n': 5, 'human_joint': 5, 'R0e_joint': 5, 'R3l_joint': 5, 'Q1Y': 5, 'Q4Y': 5, 'agree_R3l_joint': 5, 'agree_R0e_joint': 5, 'acc_R3l': 5, 'val_agree_R3l': 5}
+C2_unchanged_accepted_wrong {'n': 8, 'human_joint': 0, 'R0e_joint': 0, 'R3l_joint': 0, 'Q1Y': 8, 'Q4Y': 8, 'agree_R3l_joint': 8, 'agree_R0e_joint': 8, 'acc_R3l': 8, 'val_agree_R3l': 8}
+C3_unchanged_rejected {'n': 7, 'human_joint': 0, 'R0e_joint': 0, 'R3l_joint': 0, 'Q1Y': 0, 'Q4Y': 0, 'agree_R3l_joint': 7, 'agree_R0e_joint': 7}

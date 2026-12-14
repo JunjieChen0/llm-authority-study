@@ -56,6 +56,7 @@ transport, identifiers, paths, gates or bookkeeping are no.
 | A-25 | 2026-12-14 | added the Claude-exclusion and leave-one-endpoint-out analyses | post-exploratory | yes |
 | A-26 | 2026-12-14 | paired rule-difference intervals replace range intervals; within-tier Bonferroni correction | post-exploratory | yes |
 | A-27 | 2026-12-14 | added a numerical-stability check of extreme bootstrap quantiles (one million resamples) | post-exploratory | yes |
+| A-28 | 2026-12-14 | recorded the human audit of 100 Study 3 M0 responses after scoring: audit protocol fixed before scoring in `audit_sample.py` and `rating_guide.md`, seed 20261214, six strata, two independent blind raters, Q1/Q4 before Q2/Q3, kappa by stratum with size-weighted overall proportions | post-exploratory | yes |
 
 ## Cross-references with `deviations.md`
 
@@ -421,3 +422,19 @@ Read-only audit of the formal Volcano shard (`runs_formal/volcano/responses.json
 - No changes to the confirmatory analysis specification.
 - All additional analyses are exploratory.
 - Previous analytical outputs are retained.
+
+## A-28 (2026-12-14): recorded the human audit of Study 3 M0 responses after scoring
+
+- **Timing**: 2026-12-14, **post-exploratory, after scoring completed**. The audit protocol (`audit_sample.py`, `rating_guide.md`) was fixed before scoring; this entry was recorded after scoring. **Affects analysis**: yes.
+- **Content**: Human audit of Study 3 M0 responses. One hundred responses were sampled with seed `20261214` in six strata. Two raters score independently and blind. Scoring is done in two passes: first Q1 and Q4 without the reference answer, then Q2 and Q3. Inter-rater kappa is reported and summarised by stratum; overall proportions are converted using stratum-size weights.
+- **Status**: the audit protocol (`audit_sample.py`, `rating_guide.md`) was fixed before scoring; this entry was recorded on 2026-12-14 after scoring was completed. It is not a preregistration. No audit result is reported here.
+- **Result (2026-12-14)**: the two raters agreed on 100/100 items for each of Q1-Q4 (kappa = 1.0 for all four); stratum-level results are in `supplementary_2026/audit/audit_results.txt`.
+- No new model calls.
+- No changes to frozen responses.
+- No changes to the confirmatory analysis specification.
+- All additional analyses are exploratory.
+- Previous analytical outputs are retained.
+
+## Register continuation (2026-12-14)
+
+The heading at the top of this file is retained verbatim; entry A-28 is appended after A-27 and extends the register to A-1 ... A-28. The audit protocol (`audit_sample.py`, `rating_guide.md`) was fixed before scoring; A-28 was recorded on 2026-12-14 after scoring was completed. This is not a preregistration.

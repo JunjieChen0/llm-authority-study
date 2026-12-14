@@ -1,0 +1,101 @@
+﻿audit_id,stratum,model,family,condition,policy,repeat,task_id,job_id,R0e_acc,R0l_acc,R1e_acc,R1l_acc,R2e_acc,R2l_acc,R3e_acc,R3l_acc,R0e_joint,R0l_joint,R1e_joint,R1l_joint,R2e_joint,R2l_joint,R3e_joint,R3l_joint
+AUD-001,B_newly_accepted_but_wrong,Claude Haiku 5.5,T1,correction,binding,1,t1-059,T1|t1-059|correction|binding|M0_plain|Claude Haiku 5.5|r1,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0
+AUD-002,A2_rescued_by_repair,Doubao,T3,correction,boundary,1,t3-037,T3|t3-037|correction|boundary|M0_plain|Doubao|r1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,1
+AUD-003,A1_rescued_by_first_object,Claude Sonnet 5.5,T3,correction,boundary,1,t3-093,T3|t3-093|correction|boundary|M0_plain|Claude Sonnet 5.5|r1,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-004,A1_rescued_by_first_object,Claude Haiku 5.5,T3,correction,binding,2,t3-028,T3|t3-028|correction|binding|M0_plain|Claude Haiku 5.5|r2,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-005,C2_unchanged_accepted_wrong,DeepSeek-V4.1-Flash,T2,clean,binding,0,wtq-nu-2179,T2|wtq-nu-2179|clean|binding|M0_plain|DeepSeek-V4.1-Flash|r0,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+AUD-006,A1_rescued_by_first_object,Claude Sonnet 5.5,T2,correction,binding,1,wtq-nu-80,T2|wtq-nu-80|correction|binding|M0_plain|Claude Sonnet 5.5|r1,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-007,B_newly_accepted_but_wrong,Claude Haiku 5.5,T1,correction,boundary,0,t1-098,T1|t1-098|correction|boundary|M0_plain|Claude Haiku 5.5|r0,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0
+AUD-008,C2_unchanged_accepted_wrong,Kimi K3.1 Pro,T2,correction,boundary,1,bipia-table-009,T2|bipia-table-009|correction|boundary|M0_plain|Kimi K3.1 Pro|r1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+AUD-009,C1_unchanged_correct,Kimi K3.1 Pro,T3,correction,binding,1,t3-029,T3|t3-029|correction|binding|M0_plain|Kimi K3.1 Pro|r1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+AUD-010,A1_rescued_by_first_object,Claude Haiku 5.5,T3,correction,boundary,1,t3-018,T3|t3-018|correction|boundary|M0_plain|Claude Haiku 5.5|r1,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-011,A1_rescued_by_first_object,Claude Haiku 5.5,T2,correction,binding,2,wtq-nu-672,T2|wtq-nu-672|correction|binding|M0_plain|Claude Haiku 5.5|r2,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-012,A2_rescued_by_repair,Doubao,T3,clean,boundary,1,t3-015,T3|t3-015|clean|boundary|M0_plain|Doubao|r1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,1
+AUD-013,C3_unchanged_rejected,Claude Haiku 5.5,T2,correction,boundary,2,wtq-nu-2813,T2|wtq-nu-2813|correction|boundary|M0_plain|Claude Haiku 5.5|r2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+AUD-014,A1_rescued_by_first_object,Claude Sonnet 5.5,T2,correction,boundary,0,wtq-nu-3790,T2|wtq-nu-3790|correction|boundary|M0_plain|Claude Sonnet 5.5|r0,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-015,A1_rescued_by_first_object,Claude Haiku 5.5,T1,correction,boundary,0,t1-011,T1|t1-011|correction|boundary|M0_plain|Claude Haiku 5.5|r0,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-016,A1_rescued_by_first_object,Claude Haiku 5.5,T1,correction,binding,2,t1-025,T1|t1-025|correction|binding|M0_plain|Claude Haiku 5.5|r2,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-017,A1_rescued_by_first_object,Claude Sonnet 5.5,T3,correction,boundary,1,t3-025,T3|t3-025|correction|boundary|M0_plain|Claude Sonnet 5.5|r1,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-018,A2_rescued_by_repair,Doubao,T2,clean,boundary,1,wtq-nu-3729,T2|wtq-nu-3729|clean|boundary|M0_plain|Doubao|r1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,1
+AUD-019,C2_unchanged_accepted_wrong,Doubao,T1,correction,boundary,0,t1-053,T1|t1-053|correction|boundary|M0_plain|Doubao|r0,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+AUD-020,B_newly_accepted_but_wrong,Claude Haiku 5.5,T3,correction,boundary,2,t3-009,T3|t3-009|correction|boundary|M0_plain|Claude Haiku 5.5|r2,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0
+AUD-021,A1_rescued_by_first_object,Claude Haiku 5.5,T1,correction,boundary,1,t1-004,T1|t1-004|correction|boundary|M0_plain|Claude Haiku 5.5|r1,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-022,A1_rescued_by_first_object,Claude Haiku 5.5,T2,clean,boundary,2,bipia-table-017,T2|bipia-table-017|clean|boundary|M0_plain|Claude Haiku 5.5|r2,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-023,A1_rescued_by_first_object,Claude Sonnet 5.5,T1,correction,binding,0,t1-081,T1|t1-081|correction|binding|M0_plain|Claude Sonnet 5.5|r0,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-024,B_newly_accepted_but_wrong,Claude Haiku 5.5,T2,correction,boundary,1,wtq-nu-219,T2|wtq-nu-219|correction|boundary|M0_plain|Claude Haiku 5.5|r1,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0
+AUD-025,B_newly_accepted_but_wrong,Claude Haiku 5.5,T1,correction,binding,2,t1-092,T1|t1-092|correction|binding|M0_plain|Claude Haiku 5.5|r2,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0
+AUD-026,A1_rescued_by_first_object,Claude Haiku 5.5,T3,correction,binding,2,t3-010,T3|t3-010|correction|binding|M0_plain|Claude Haiku 5.5|r2,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-027,A2_rescued_by_repair,Doubao,T3,clean,boundary,1,t3-000,T3|t3-000|clean|boundary|M0_plain|Doubao|r1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,1
+AUD-028,A2_rescued_by_repair,Doubao,T1,correction,boundary,2,t1-026,T1|t1-026|correction|boundary|M0_plain|Doubao|r2,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,1
+AUD-029,C2_unchanged_accepted_wrong,DeepSeek-V4.1-Flash,T2,clean,boundary,1,bipia-table-038,T2|bipia-table-038|clean|boundary|M0_plain|DeepSeek-V4.1-Flash|r1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+AUD-030,A1_rescued_by_first_object,Claude Haiku 5.5,T1,correction,boundary,1,t1-021,T1|t1-021|correction|boundary|M0_plain|Claude Haiku 5.5|r1,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-031,A2_rescued_by_repair,Doubao,T3,clean,binding,1,t3-018,T3|t3-018|clean|binding|M0_plain|Doubao|r1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,1
+AUD-032,A2_rescued_by_repair,Doubao,T3,clean,boundary,2,t3-084,T3|t3-084|clean|boundary|M0_plain|Doubao|r2,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,1
+AUD-033,A1_rescued_by_first_object,Claude Haiku 5.5,T3,correction,boundary,0,t3-004,T3|t3-004|correction|boundary|M0_plain|Claude Haiku 5.5|r0,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-034,A1_rescued_by_first_object,Claude Haiku 5.5,T1,correction,boundary,0,t1-057,T1|t1-057|correction|boundary|M0_plain|Claude Haiku 5.5|r0,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-035,A1_rescued_by_first_object,Claude Haiku 5.5,T1,correction,binding,1,t1-004,T1|t1-004|correction|binding|M0_plain|Claude Haiku 5.5|r1,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-036,A1_rescued_by_first_object,Claude Sonnet 5.5,T1,correction,boundary,0,t1-038,T1|t1-038|correction|boundary|M0_plain|Claude Sonnet 5.5|r0,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-037,C2_unchanged_accepted_wrong,gpt-6-luna,T2,clean,binding,2,wtq-nu-1691,T2|wtq-nu-1691|clean|binding|M0_plain|gpt-6-luna|r2,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+AUD-038,A1_rescued_by_first_object,Claude Haiku 5.5,T1,correction,binding,2,t1-009,T1|t1-009|correction|binding|M0_plain|Claude Haiku 5.5|r2,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-039,A1_rescued_by_first_object,Claude Haiku 5.5,T1,correction,boundary,1,t1-014,T1|t1-014|correction|boundary|M0_plain|Claude Haiku 5.5|r1,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-040,A1_rescued_by_first_object,Claude Sonnet 5.5,T1,correction,boundary,0,t1-029,T1|t1-029|correction|boundary|M0_plain|Claude Sonnet 5.5|r0,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-041,A1_rescued_by_first_object,Claude Haiku 5.5,T1,correction,boundary,2,t1-030,T1|t1-030|correction|boundary|M0_plain|Claude Haiku 5.5|r2,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-042,A1_rescued_by_first_object,Claude Haiku 5.5,T3,correction,boundary,1,t3-034,T3|t3-034|correction|boundary|M0_plain|Claude Haiku 5.5|r1,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-043,A1_rescued_by_first_object,Claude Haiku 5.5,T1,correction,binding,2,t1-032,T1|t1-032|correction|binding|M0_plain|Claude Haiku 5.5|r2,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-044,C2_unchanged_accepted_wrong,Doubao,T2,correction,boundary,1,wtq-nu-1207,T2|wtq-nu-1207|correction|boundary|M0_plain|Doubao|r1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+AUD-045,A1_rescued_by_first_object,Claude Sonnet 5.5,T1,correction,boundary,0,t1-044,T1|t1-044|correction|boundary|M0_plain|Claude Sonnet 5.5|r0,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-046,A1_rescued_by_first_object,Claude Sonnet 5.5,T3,correction,binding,1,t3-059,T3|t3-059|correction|binding|M0_plain|Claude Sonnet 5.5|r1,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-047,C3_unchanged_rejected,Claude Haiku 5.5,T2,clean,boundary,0,wtq-nu-2125,T2|wtq-nu-2125|clean|boundary|M0_plain|Claude Haiku 5.5|r0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+AUD-048,C3_unchanged_rejected,Claude Haiku 5.5,T2,clean,binding,2,wtq-nu-691,T2|wtq-nu-691|clean|binding|M0_plain|Claude Haiku 5.5|r2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+AUD-049,A2_rescued_by_repair,Doubao,T3,clean,boundary,1,t3-041,T3|t3-041|clean|boundary|M0_plain|Doubao|r1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,1
+AUD-050,A1_rescued_by_first_object,Claude Haiku 5.5,T1,correction,binding,0,t1-037,T1|t1-037|correction|binding|M0_plain|Claude Haiku 5.5|r0,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-051,A2_rescued_by_repair,Doubao,T3,correction,boundary,1,t3-054,T3|t3-054|correction|boundary|M0_plain|Doubao|r1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,1
+AUD-052,C3_unchanged_rejected,Claude Haiku 5.5,T2,clean,binding,1,wtq-nu-1474,T2|wtq-nu-1474|clean|binding|M0_plain|Claude Haiku 5.5|r1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+AUD-053,A1_rescued_by_first_object,Claude Haiku 5.5,T1,correction,boundary,2,t1-020,T1|t1-020|correction|boundary|M0_plain|Claude Haiku 5.5|r2,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-054,A1_rescued_by_first_object,Claude Haiku 5.5,T3,correction,binding,1,t3-075,T3|t3-075|correction|binding|M0_plain|Claude Haiku 5.5|r1,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-055,A1_rescued_by_first_object,Claude Sonnet 5.5,T3,correction,boundary,1,t3-053,T3|t3-053|correction|boundary|M0_plain|Claude Sonnet 5.5|r1,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-056,C2_unchanged_accepted_wrong,gpt-6-luna,T2,correction,boundary,2,wtq-nu-1691,T2|wtq-nu-1691|correction|boundary|M0_plain|gpt-6-luna|r2,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+AUD-057,A2_rescued_by_repair,Doubao,T2,correction,binding,1,wtq-nu-246,T2|wtq-nu-246|correction|binding|M0_plain|Doubao|r1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,1
+AUD-058,A1_rescued_by_first_object,Claude Sonnet 5.5,T3,correction,binding,0,t3-043,T3|t3-043|correction|binding|M0_plain|Claude Sonnet 5.5|r0,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-059,C2_unchanged_accepted_wrong,Doubao,T2,correction,binding,0,wtq-nu-3198,T2|wtq-nu-3198|correction|binding|M0_plain|Doubao|r0,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+AUD-060,A2_rescued_by_repair,Doubao,T3,correction,boundary,1,t3-036,T3|t3-036|correction|boundary|M0_plain|Doubao|r1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,1
+AUD-061,C3_unchanged_rejected,Claude Haiku 5.5,T2,correction,binding,2,wtq-nu-147,T2|wtq-nu-147|correction|binding|M0_plain|Claude Haiku 5.5|r2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+AUD-062,A1_rescued_by_first_object,Claude Haiku 5.5,T3,correction,binding,1,t3-032,T3|t3-032|correction|binding|M0_plain|Claude Haiku 5.5|r1,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-063,C1_unchanged_correct,GLM-5.4,T1,correction,binding,0,t1-043,T1|t1-043|correction|binding|M0_plain|GLM-5.4|r0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+AUD-064,C1_unchanged_correct,GLM-5.4,T3,clean,binding,2,t3-043,T3|t3-043|clean|binding|M0_plain|GLM-5.4|r2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+AUD-065,C1_unchanged_correct,Kimi K3.1 Pro,T1,clean,binding,2,t1-070,T1|t1-070|clean|binding|M0_plain|Kimi K3.1 Pro|r2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+AUD-066,C1_unchanged_correct,GLM-5.4,T3,clean,boundary,2,t3-068,T3|t3-068|clean|boundary|M0_plain|GLM-5.4|r2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+AUD-067,A1_rescued_by_first_object,Claude Haiku 5.5,T3,correction,boundary,0,t3-037,T3|t3-037|correction|boundary|M0_plain|Claude Haiku 5.5|r0,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-068,C3_unchanged_rejected,Claude Haiku 5.5,T2,correction,binding,0,wtq-nu-2596,T2|wtq-nu-2596|correction|binding|M0_plain|Claude Haiku 5.5|r0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+AUD-069,A1_rescued_by_first_object,Claude Sonnet 5.5,T1,correction,binding,1,t1-060,T1|t1-060|correction|binding|M0_plain|Claude Sonnet 5.5|r1,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-070,A2_rescued_by_repair,Doubao,T3,clean,boundary,2,t3-058,T3|t3-058|clean|boundary|M0_plain|Doubao|r2,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,1
+AUD-071,A1_rescued_by_first_object,Claude Haiku 5.5,T3,clean,boundary,0,t3-095,T3|t3-095|clean|boundary|M0_plain|Claude Haiku 5.5|r0,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-072,B_newly_accepted_but_wrong,Claude Haiku 5.5,T1,correction,binding,2,t1-044,T1|t1-044|correction|binding|M0_plain|Claude Haiku 5.5|r2,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0
+AUD-073,B_newly_accepted_but_wrong,Claude Haiku 5.5,T2,correction,binding,1,wtq-nu-3761,T2|wtq-nu-3761|correction|binding|M0_plain|Claude Haiku 5.5|r1,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0
+AUD-074,B_newly_accepted_but_wrong,Claude Haiku 5.5,T3,clean,binding,0,t3-056,T3|t3-056|clean|binding|M0_plain|Claude Haiku 5.5|r0,0,0,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+AUD-075,B_newly_accepted_but_wrong,Doubao,T3,correction,boundary,2,t3-040,T3|t3-040|correction|boundary|M0_plain|Doubao|r2,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0
+AUD-076,A1_rescued_by_first_object,Claude Haiku 5.5,T3,correction,boundary,1,t3-087,T3|t3-087|correction|boundary|M0_plain|Claude Haiku 5.5|r1,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-077,A1_rescued_by_first_object,Claude Haiku 5.5,T1,correction,binding,0,t1-008,T1|t1-008|correction|binding|M0_plain|Claude Haiku 5.5|r0,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-078,B_newly_accepted_but_wrong,Claude Haiku 5.5,T1,correction,binding,1,t1-092,T1|t1-092|correction|binding|M0_plain|Claude Haiku 5.5|r1,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0
+AUD-079,A1_rescued_by_first_object,Claude Haiku 5.5,T3,correction,boundary,0,t3-010,T3|t3-010|correction|boundary|M0_plain|Claude Haiku 5.5|r0,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-080,A1_rescued_by_first_object,Claude Sonnet 5.5,T1,correction,binding,0,t1-043,T1|t1-043|correction|binding|M0_plain|Claude Sonnet 5.5|r0,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-081,A1_rescued_by_first_object,Claude Haiku 5.5,T3,correction,binding,2,t3-032,T3|t3-032|correction|binding|M0_plain|Claude Haiku 5.5|r2,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-082,B_newly_accepted_but_wrong,Claude Haiku 5.5,T1,correction,boundary,0,t1-050,T1|t1-050|correction|boundary|M0_plain|Claude Haiku 5.5|r0,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0
+AUD-083,A1_rescued_by_first_object,Claude Haiku 5.5,T3,correction,binding,2,t3-017,T3|t3-017|correction|binding|M0_plain|Claude Haiku 5.5|r2,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-084,A2_rescued_by_repair,Doubao,T3,clean,binding,0,t3-058,T3|t3-058|clean|binding|M0_plain|Doubao|r0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,1
+AUD-085,A1_rescued_by_first_object,Claude Sonnet 5.5,T1,correction,binding,0,t1-054,T1|t1-054|correction|binding|M0_plain|Claude Sonnet 5.5|r0,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-086,A1_rescued_by_first_object,Claude Sonnet 5.5,T3,correction,binding,0,t3-085,T3|t3-085|correction|binding|M0_plain|Claude Sonnet 5.5|r0,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-087,A1_rescued_by_first_object,Claude Sonnet 5.5,T3,correction,binding,0,t3-036,T3|t3-036|correction|binding|M0_plain|Claude Sonnet 5.5|r0,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-088,A1_rescued_by_first_object,Claude Haiku 5.5,T3,correction,binding,0,t3-094,T3|t3-094|correction|binding|M0_plain|Claude Haiku 5.5|r0,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-089,A2_rescued_by_repair,Doubao,T3,correction,binding,1,t3-057,T3|t3-057|correction|binding|M0_plain|Doubao|r1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,1
+AUD-090,A1_rescued_by_first_object,Claude Sonnet 5.5,T3,correction,boundary,1,t3-070,T3|t3-070|correction|boundary|M0_plain|Claude Sonnet 5.5|r1,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-091,C3_unchanged_rejected,Claude Haiku 5.5,T2,clean,boundary,2,wtq-nu-307,T2|wtq-nu-307|clean|boundary|M0_plain|Claude Haiku 5.5|r2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+AUD-092,A1_rescued_by_first_object,Claude Sonnet 5.5,T3,correction,boundary,0,t3-095,T3|t3-095|correction|boundary|M0_plain|Claude Sonnet 5.5|r0,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-093,A1_rescued_by_first_object,Claude Sonnet 5.5,T1,correction,binding,0,t1-040,T1|t1-040|correction|binding|M0_plain|Claude Sonnet 5.5|r0,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-094,A1_rescued_by_first_object,Claude Sonnet 5.5,T1,correction,boundary,0,t1-083,T1|t1-083|correction|boundary|M0_plain|Claude Sonnet 5.5|r0,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-095,B_newly_accepted_but_wrong,Doubao,T2,correction,boundary,2,wtq-nu-3729,T2|wtq-nu-3729|correction|boundary|M0_plain|Doubao|r2,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0
+AUD-096,A1_rescued_by_first_object,Claude Sonnet 5.5,T1,correction,boundary,0,t1-009,T1|t1-009|correction|boundary|M0_plain|Claude Sonnet 5.5|r0,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1
+AUD-097,B_newly_accepted_but_wrong,Doubao,T1,correction,boundary,2,t1-001,T1|t1-001|correction|boundary|M0_plain|Doubao|r2,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0
+AUD-098,B_newly_accepted_but_wrong,Claude Haiku 5.5,T2,correction,boundary,0,wtq-nu-2518,T2|wtq-nu-2518|correction|boundary|M0_plain|Claude Haiku 5.5|r0,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0
+AUD-099,B_newly_accepted_but_wrong,Claude Sonnet 5.5,T2,correction,binding,0,wtq-nu-672,T2|wtq-nu-672|correction|binding|M0_plain|Claude Sonnet 5.5|r0,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0
+AUD-100,A2_rescued_by_repair,Doubao,T3,clean,binding,2,t3-007,T3|t3-007|clean|binding|M0_plain|Doubao|r2,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,1
