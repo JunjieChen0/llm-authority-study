@@ -1,5 +1,6 @@
 # Post-freeze deviations
 Frozen protocol: tag prereg-2026-12-12 (commit 6143be7). The frozen files are not modified; deviations are recorded here.
+Companion register: `amendments.md` (A-1 ... A-22) records amendments made inside the frozen design - print decisions, interface adaptations, transport changes and analysis fixes. DEV-1 ... DEV-6 are cross-referenced there entry by entry: DEV-1 with A-8/A-10, DEV-2 with A-8/A-12, DEV-3 with A-7, DEV-4 with A-3/A-6, DEV-5 with A-11/A-17/A-22.
 ## DEV-1 (2026-12-12): Volcano Engine billing
 - Frozen rule: "Volcano prices: fill from Ark price page at pilot; budget only, no design change."
 - Deviation: Volcano Engine is used under a subscription plan billed against a token allowance; no per-call price is shown. The allowance is sufficient for the planned run.
