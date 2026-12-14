@@ -1,0 +1,18 @@
+{
+  "schema": "volcano_quota_state/v1",
+  "counters": {
+    "5h": {
+      "start": "2026-12-13T22:28:42.306612",
+      "count": 8044
+    },
+    "week": {
+      "start": "2026-12-14T00:00:00",
+      "count": 1343
+    },
+    "month": {
+      "start": "2026-12-01T00:00:00",
+      "count": 41037
+    }
+  },
+  "updated_utc": "2026-12-13T16:09:41+00:00"
+}

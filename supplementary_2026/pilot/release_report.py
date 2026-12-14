@@ -49,6 +49,9 @@ def main() -> int:
     ap.add_argument("--responses", default=str(HERE / "responses.jsonl"))
     ap.add_argument("--jobs", default=str(HERE / "jobs.jsonl"))
     ap.add_argument("--config", default=str(HERE.parent / "config" / "model_endpoints.json"))
+    ap.add_argument("--protocol", default=str(HERE.parent / "protocol.json"))
+    ap.add_argument("--formal-responses",
+                    default=str(HERE.parent / "formal" / "responses.jsonl"))
     ap.add_argument("--out", default=str(HERE / "release_report.json"))
     args = ap.parse_args()
 
@@ -96,12 +99,14 @@ def main() -> int:
     for name, m in (cfg.get("volcano") or {}).get("models", {}).items():
         if m.get("returned_model_probe"):
             alias[name] = m["returned_model_probe"]
-    request_id = {}
-    try:
-        import pilot_common as pc
-        request_id = {m["name"]: m["request_id"] for m in pc.model_catalog()}
-    except Exception:
-        pass
+    protocol = load(Path(args.protocol))
+    request_id = {m["name"]: m.get("request_id")
+                  for m in protocol["design"]["models"]}
+    # Volcano request IDs are endpoint IDs resolved after the protocol was
+    # frozen, so the verified endpoint config overrides the placeholder values.
+    request_id.update({name: m.get("request_model_id")
+                       for name, m in (cfg.get("volcano") or {}).get("models", {}).items()
+                       if m.get("request_model_id")})
     version_rows = []
     mismatches = 0
     for model in models:
@@ -129,16 +134,47 @@ def main() -> int:
     }
 
     # ---------------------------------------------------------------- 3 thinking
+    # As-observed formal reasoning-token means. Additive only: the pilot mean
+    # above is never overwritten. Values are recomputed from the formal response
+    # file on every run, so the release table cannot drift from the data.
+    formal_rows = load_jsonl(Path(args.formal_responses))
+    formal_done = [r for r in formal_rows if r.get("status") == "completed"]
+    formal_reasoning = {}
+    for model in sorted({r.get("requested_model") for r in formal_done}):
+        if model != "GPT-6.2-Sol":
+            continue
+        vals = [r.get("usage_reasoning") or 0 for r in formal_done
+                if r.get("requested_model") == model]
+        nonzero = [v for v in vals if v]
+        mean = sum(vals) / len(vals) if vals else None
+        formal_reasoning[model] = {
+            "mean_reasoning_tokens": mean,
+            "mean_reasoning_tokens_rounded": round(mean, 3) if mean is not None else None,
+            "n_measured": len(vals), "n_nonzero": len(nonzero),
+            "reasoning_tokens_sum": sum(vals),
+            "nonzero_values": nonzero,
+            "source": "supplementary_2026/formal/responses.jsonl",
+            "note": ("The pilot measured 0 (field present, value 0). The formal run "
+                     f"measures a mean of {mean:.6f}: {len(nonzero)} of {len(vals)} "
+                     "completed jobs carry nonzero reasoning tokens "
+                     f"({'/'.join(str(v) for v in nonzero)}), read from the raw "
+                     "completion_tokens_details.reasoning_tokens. Recorded as measured; "
+                     f"the other {len(vals) - len(nonzero)} jobs report zero."),
+        }
+
     thinking_rows = []
     for model in models:
         entry = report["reasoning_tokens"].get(model, {})
         mean = entry.get("mean_reasoning_tokens")
-        thinking_rows.append({
+        row = {
             "model": model, "setting": THINKING.get(model),
             "mean_reasoning_tokens": mean,
             "cannot_fully_disable": model in CANNOT_DISABLE,
             "n_measured": entry.get("n"),
-        })
+        }
+        if model in formal_reasoning:
+            row["formal_run"] = formal_reasoning[model]
+        thinking_rows.append(row)
     not_measured = [t["model"] for t in thinking_rows if t["mean_reasoning_tokens"] is None]
     item3 = {
         "id": 3, "name": "思考 token", "name_en": "thinking tokens",
@@ -147,9 +183,15 @@ def main() -> int:
                  "cannot_fully_disable": sorted(CANNOT_DISABLE),
                  "budget_rule": "the budget uses the measured means for every model that "
                                 "cannot switch thinking off (A-3, A-6b, A-8)",
-                 "note": "GPT-6.2-Sol reports reasoning_tokens = 0 in the raw usage "
-                         "object (the field is present, so 0 is measured, not a parse "
-                         "miss)"},
+                 "note": ("GPT-6.2-Sol: the pilot measured reasoning_tokens = 0 "
+                          "(field present, 0 measured, not a parse miss); the formal run "
+                          f"measured {formal_reasoning['GPT-6.2-Sol']['mean_reasoning_tokens']:.6f} "
+                          f"mean ({formal_reasoning['GPT-6.2-Sol']['n_nonzero']}/"
+                          f"{formal_reasoning['GPT-6.2-Sol']['n_measured']} nonzero), "
+                          "recorded under formal_run. Both are as observed; no value is "
+                          "imputed.") if "GPT-6.2-Sol" in formal_reasoning else
+                         "GPT-6.2-Sol: the pilot measured reasoning_tokens = 0; formal "
+                         "response file was unavailable, so no formal value is recorded."},
     }
 
     # ---------------------------------------------------------------- 4 truncation

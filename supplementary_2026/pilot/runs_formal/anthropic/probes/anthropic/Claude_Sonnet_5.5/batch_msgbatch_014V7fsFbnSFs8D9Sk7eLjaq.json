@@ -1,0 +1,23 @@
+{
+  "create": {
+    "id": "msgbatch_014V7fsFbnSFs8D9Sk7eLjaq",
+    "type": "message_batch",
+    "processing_status": "ended",
+    "request_counts": {
+      "processing": 0,
+      "succeeded": 1200,
+      "errored": 0,
+      "canceled": 0,
+      "expired": 0
+    },
+    "ended_at": "2026-12-13T09:32:35.794520+00:00",
+    "created_at": "2026-12-13T09:29:43.177650+00:00",
+    "expires_at": "2026-12-14T09:29:43.177650+00:00",
+    "archived_at": null,
+    "cancel_initiated_at": null,
+    "results_url": "https://api.anthropic.com/v1/messages/batches/msgbatch_014V7fsFbnSFs8D9Sk7eLjaq/results"
+  },
+  "request_lines": 1200,
+  "input_sha256": "0ef3f4afbdb56d8d8d9f193599534eacb600ab9eaf188a1675199d26930eb793",
+  "at_utc": "2026-12-13T11:30:10+00:00"
+}

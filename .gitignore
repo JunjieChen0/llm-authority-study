@@ -6,3 +6,5 @@ supplementary_2026/sources/WikiTableQuestions-1.0.2-compact.zip
 supplementary_2026/pilot/offline/
 supplementary_2026/pilot/run/
 supplementary_2026/formal/jobs.jsonl
+# merged responses exceed GitHub's 100 MB file limit; regenerate from tracked shards (see RESPONSES_MERGE.md)
+supplementary_2026/formal/responses.jsonl

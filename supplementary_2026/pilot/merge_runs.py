@@ -6,7 +6,12 @@ record among the shards wins, ordered by job_id, so `pilot/responses.jsonl` is a
 deterministic function of (shards, job list) and never drifts by accretion.
 
 Usage:
-    python merge_runs.py [--runs-root runs] [--out responses.jsonl]
+    python merge_runs.py [--runs-root runs] [--extra-runs-root other_runs]...
+                         [--out responses.jsonl] [--manifest responses_merge.json]
+
+Extra roots are read before the primary root. The primary shard therefore stays
+authoritative for any job_id it already holds (for example, seeded duplicates in
+a tail shard), while records present only in an extra root are still merged.
 """
 
 from __future__ import annotations
@@ -81,23 +86,34 @@ def fill_derived(rec: dict) -> int:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--runs-root", default=str(HERE / "runs"))
+    ap.add_argument("--extra-runs-root", action="append", default=[])
     ap.add_argument("--out", default=str(HERE / "responses.jsonl"))
     ap.add_argument("--manifest", default=str(HERE / "responses_merge.json"))
     args = ap.parse_args()
 
     runs_root = Path(args.runs_root)
-    shards = sorted(runs_root.glob("*/responses.jsonl"))
+    extra_roots = [Path(x) for x in args.extra_runs_root]
+    shards: list[tuple[str, Path]] = []
+    seen_keys: set[str] = set()
+    for root in [*extra_roots, runs_root]:
+        for shard in sorted(root.glob("*/responses.jsonl")):
+            key = shard.parent.name if root == runs_root else f"{root.name}/{shard.parent.name}"
+            if key in seen_keys:
+                raise SystemExit(f"duplicate shard key {key!r}; cannot merge unambiguously")
+            seen_keys.add(key)
+            shards.append((key, shard))
+
     merged: dict[str, dict] = {}
     per_shard = {}
     dupes = collections.Counter()
     derived = collections.Counter()
-    for shard in shards:
+    for key, shard in shards:
         rows = load_jsonl(shard)
         for rec in rows:
             n = fill_derived(rec)
             if n:
-                derived[shard.parent.name] += 1
-        per_shard[shard.parent.name] = {
+                derived[key] += 1
+        per_shard[key] = {
             "file": rel_path(shard),
             "records": len(rows),
             "sha256": hashlib.sha256(shard.read_bytes()).hexdigest(),
@@ -105,7 +121,7 @@ def main() -> int:
         }
         for rec in rows:
             if rec["job_id"] in merged:
-                dupes[shard.parent.name] += 1
+                dupes[key] += 1
             merged[rec["job_id"]] = rec
 
     out = Path(args.out)
@@ -115,14 +131,17 @@ def main() -> int:
     manifest = {
         "schema": "pilot_responses_merge/v1",
         "runs_root": rel_path(runs_root),
+        "extra_runs_roots": [rel_path(r) for r in extra_roots],
         "shards": per_shard,
+        "shard_read_order": [key for key, _ in shards],
         "n_shard_files": len(shards),
         "n_records_in_shards": sum(v["records"] for v in per_shard.values()),
         "n_jobs_merged": len(merged),
         "superseded_records": dict(dupes),
         "derived_from_raw_body": dict(derived),
         "derived_columns": list(DERIVED),
-        "rule": "last record per job_id wins; output ordered by job_id",
+        "rule": ("last record per job_id wins; extra roots read before primary; "
+                 "output ordered by job_id"),
         "out": rel_path(out),
         "out_sha256": hashlib.sha256(out.read_bytes()).hexdigest(),
         "out_lines": len(lines),

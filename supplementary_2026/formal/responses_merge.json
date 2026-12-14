@@ -1,0 +1,69 @@
+{
+  "schema": "pilot_responses_merge/v1",
+  "runs_root": "supplementary_2026/pilot/runs_formal",
+  "extra_runs_roots": [
+    "supplementary_2026/pilot/runs_formal_tail"
+  ],
+  "shards": {
+    "runs_formal_tail/volcano": {
+      "file": "supplementary_2026/pilot/runs_formal_tail/volcano/responses.jsonl",
+      "records": 32400,
+      "sha256": "9c646224bf91e0c4ed05b7f703dde5cf8cc0cf5adf79c0c2234f6636680b6d11",
+      "statuses": {
+        "completed": 32400
+      }
+    },
+    "anthropic": {
+      "file": "supplementary_2026/pilot/runs_formal/anthropic/responses.jsonl",
+      "records": 9600,
+      "sha256": "16888cba20381290c7a295732561353f1204f24d8c78bb544bdb04ab78e76479",
+      "statuses": {
+        "completed": 9600
+      }
+    },
+    "openai": {
+      "file": "supplementary_2026/pilot/runs_formal/openai/responses.jsonl",
+      "records": 12000,
+      "sha256": "a015ffd2c93cb67d890b9a36d5ce0d7ba3cd3c65bf4c569d7c06ef8c898ce3ac",
+      "statuses": {
+        "completed": 12000
+      }
+    },
+    "volcano": {
+      "file": "supplementary_2026/pilot/runs_formal/volcano/responses.jsonl",
+      "records": 40800,
+      "sha256": "79248fb8e9edd4c751eda4fcc1e0f805d23eb9d3fb168281463a4b7dbe4ac26a",
+      "statuses": {
+        "completed": 40800
+      }
+    }
+  },
+  "shard_read_order": [
+    "runs_formal_tail/volcano",
+    "anthropic",
+    "openai",
+    "volcano"
+  ],
+  "n_shard_files": 4,
+  "n_records_in_shards": 94800,
+  "n_jobs_merged": 64800,
+  "superseded_records": {
+    "volcano": 30000
+  },
+  "derived_from_raw_body": {
+    "runs_formal_tail/volcano": 2,
+    "volcano": 7
+  },
+  "derived_columns": [
+    "finish_reason",
+    "content_text",
+    "tool_calls",
+    "usage_input",
+    "usage_output",
+    "usage_reasoning"
+  ],
+  "rule": "last record per job_id wins; extra roots read before primary; output ordered by job_id",
+  "out": "supplementary_2026/formal/responses.jsonl",
+  "out_sha256": "915926492d646947ff3d410ae7bda8b203f2b0164a678d6b169d48598f9e1846",
+  "out_lines": 64800
+}

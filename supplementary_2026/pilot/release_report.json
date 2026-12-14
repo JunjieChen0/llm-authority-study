@@ -229,7 +229,23 @@
             "setting": "reasoning_effort low; none unsupported (A-3)",
             "mean_reasoning_tokens": 0.0,
             "cannot_fully_disable": true,
-            "n_measured": 36
+            "n_measured": 36,
+            "formal_run": {
+              "mean_reasoning_tokens": 0.12166666666666667,
+              "mean_reasoning_tokens_rounded": 0.122,
+              "n_measured": 1200,
+              "n_nonzero": 5,
+              "reasoning_tokens_sum": 146,
+              "nonzero_values": [
+                39,
+                25,
+                25,
+                34,
+                23
+              ],
+              "source": "supplementary_2026/formal/responses.jsonl",
+              "note": "The pilot measured 0 (field present, value 0). The formal run measures a mean of 0.121667: 5 of 1200 completed jobs carry nonzero reasoning tokens (39/25/25/34/23), read from the raw completion_tokens_details.reasoning_tokens. Recorded as measured; the other 1195 jobs report zero."
+            }
           },
           {
             "model": "Kimi K3.1 Pro",
@@ -253,7 +269,7 @@
           "GPT-6.2-Sol"
         ],
         "budget_rule": "the budget uses the measured means for every model that cannot switch thinking off (A-3, A-6b, A-8)",
-        "note": "GPT-6.2-Sol reports reasoning_tokens = 0 in the raw usage object (the field is present, so 0 is measured, not a parse miss)"
+        "note": "GPT-6.2-Sol: the pilot measured reasoning_tokens = 0 (field present, 0 measured, not a parse miss); the formal run measured 0.121667 mean (5/1200 nonzero), recorded under formal_run. Both are as observed; no value is imputed."
       }
     },
     {

@@ -1,0 +1,344 @@
+{
+  "schema": "formal_integrity_report/v1",
+  "inputs": {
+    "jobs": {
+      "path": "supplementary_2026/formal/jobs.jsonl",
+      "n": 64800
+    },
+    "responses": {
+      "path": "supplementary_2026/formal/responses.jsonl",
+      "n": 64800
+    },
+    "manifest": {
+      "path": "supplementary_2026/formal/responses_merge.json",
+      "n_records_in_shards": 94800,
+      "superseded_records": {
+        "volcano": 30000
+      }
+    },
+    "protocol": {
+      "path": "supplementary_2026/protocol_draft.json",
+      "sha256": "92aeef4dd13377945aadf2130538ddbfd58f547804be2105d8bf1549714f9616"
+    }
+  },
+  "counts": {
+    "planned": 64800,
+    "recorded": 64800,
+    "plan_duplicate_job_ids": 0,
+    "record_duplicate_job_ids": 0
+  },
+  "missing_job_ids": {
+    "n": 0,
+    "ids": []
+  },
+  "extra_job_ids": {
+    "n": 0,
+    "ids": []
+  },
+  "request_sha256_mismatch": {
+    "n": 0,
+    "ids": []
+  },
+  "cells": {
+    "Claude Haiku 5.5|M0_plain": {
+      "planned": 3600,
+      "recorded": 3600,
+      "ok": true
+    },
+    "Claude Haiku 5.5|M2_json_schema": {
+      "planned": 3600,
+      "recorded": 3600,
+      "ok": true
+    },
+    "Claude Opus 5.5|M0_plain": {
+      "planned": 600,
+      "recorded": 600,
+      "ok": true
+    },
+    "Claude Opus 5.5|M2_json_schema": {
+      "planned": 600,
+      "recorded": 600,
+      "ok": true
+    },
+    "Claude Sonnet 5.5|M0_plain": {
+      "planned": 600,
+      "recorded": 600,
+      "ok": true
+    },
+    "Claude Sonnet 5.5|M2_json_schema": {
+      "planned": 600,
+      "recorded": 600,
+      "ok": true
+    },
+    "DeepSeek-V4.1-Flash|M0_plain": {
+      "planned": 3600,
+      "recorded": 3600,
+      "ok": true
+    },
+    "DeepSeek-V4.1-Flash|M1_json_mode": {
+      "planned": 3600,
+      "recorded": 3600,
+      "ok": true
+    },
+    "DeepSeek-V4.1-Flash|M2_json_schema": {
+      "planned": 3600,
+      "recorded": 3600,
+      "ok": true
+    },
+    "Doubao|M0_plain": {
+      "planned": 3600,
+      "recorded": 3600,
+      "ok": true
+    },
+    "Doubao|M1_json_mode": {
+      "planned": 3600,
+      "recorded": 3600,
+      "ok": true
+    },
+    "Doubao|M2_json_schema": {
+      "planned": 3600,
+      "recorded": 3600,
+      "ok": true
+    },
+    "GLM-5.4|M0_plain": {
+      "planned": 3600,
+      "recorded": 3600,
+      "ok": true
+    },
+    "GLM-5.4|M1_json_mode": {
+      "planned": 3600,
+      "recorded": 3600,
+      "ok": true
+    },
+    "GLM-5.4|M2_json_schema": {
+      "planned": 3600,
+      "recorded": 3600,
+      "ok": true
+    },
+    "GPT-6.2-Sol|M0_plain": {
+      "planned": 600,
+      "recorded": 600,
+      "ok": true
+    },
+    "GPT-6.2-Sol|M2_json_schema": {
+      "planned": 600,
+      "recorded": 600,
+      "ok": true
+    },
+    "Kimi K3.1 Pro|M0_plain": {
+      "planned": 3600,
+      "recorded": 3600,
+      "ok": true
+    },
+    "Kimi K3.1 Pro|M1_json_mode": {
+      "planned": 3600,
+      "recorded": 3600,
+      "ok": true
+    },
+    "Kimi K3.1 Pro|M2_json_schema": {
+      "planned": 3600,
+      "recorded": 3600,
+      "ok": true
+    },
+    "gpt-6-luna|M0_plain": {
+      "planned": 3600,
+      "recorded": 3600,
+      "ok": true
+    },
+    "gpt-6-luna|M1_json_mode": {
+      "planned": 3600,
+      "recorded": 3600,
+      "ok": true
+    },
+    "gpt-6-luna|M2_json_schema": {
+      "planned": 3600,
+      "recorded": 3600,
+      "ok": true
+    }
+  },
+  "cells_all_match": true,
+  "returned_model_check": {
+    "Claude Haiku 5.5": {
+      "returned": [
+        "claude-haiku-5-5"
+      ],
+      "accepted": [
+        "Claude Haiku 5.5",
+        "claude-haiku-5-5"
+      ],
+      "ok": true
+    },
+    "Claude Opus 5.5": {
+      "returned": [
+        "claude-opus-5-5"
+      ],
+      "accepted": [
+        "Claude Opus 5.5",
+        "claude-opus-5-5"
+      ],
+      "ok": true
+    },
+    "Claude Sonnet 5.5": {
+      "returned": [
+        "claude-sonnet-5-5"
+      ],
+      "accepted": [
+        "Claude Sonnet 5.5",
+        "claude-sonnet-5-5"
+      ],
+      "ok": true
+    },
+    "DeepSeek-V4.1-Flash": {
+      "returned": [
+        "deepseek-v4-1-flash"
+      ],
+      "accepted": [
+        "DeepSeek-V4.1-Flash",
+        "deepseek-v4-1-flash",
+        "deepseek-v4.1-flash"
+      ],
+      "ok": true
+    },
+    "Doubao": {
+      "returned": [
+        "doubao-seed-2-1-lite"
+      ],
+      "accepted": [
+        "Doubao",
+        "doubao-seed-2-1-lite",
+        "doubao-seed-2-1-lite-260915"
+      ],
+      "ok": true
+    },
+    "GLM-5.4": {
+      "returned": [
+        "glm-5-4-261123"
+      ],
+      "accepted": [
+        "GLM-5.4",
+        "glm-5-4-261123",
+        "glm-5.4"
+      ],
+      "ok": true
+    },
+    "GPT-6.2-Sol": {
+      "returned": [
+        "gpt-6.2-sol"
+      ],
+      "accepted": [
+        "GPT-6.2-Sol",
+        "gpt-6.2-sol"
+      ],
+      "ok": true
+    },
+    "Kimi K3.1 Pro": {
+      "returned": [
+        "kimi-k3.1-pro"
+      ],
+      "accepted": [
+        "Kimi K3.1 Pro",
+        "kimi-k3.1-pro"
+      ],
+      "ok": true
+    },
+    "gpt-6-luna": {
+      "returned": [
+        "gpt-6-luna"
+      ],
+      "accepted": [
+        "gpt-6-luna"
+      ],
+      "ok": true
+    }
+  },
+  "returned_model_all_match": true,
+  "statuses": {
+    "completed": 64800
+  },
+  "finish_reasons": {
+    "end_turn": 9600,
+    "stop": 55198,
+    "tool_calls": 2
+  },
+  "truncation_count": 0,
+  "truncation_by_reason": {},
+  "empty_content_count": 7,
+  "empty_content_job_ids": [
+    "T1|t1-063|clean|boundary|M0_plain|Kimi K3.1 Pro|r0",
+    "T2|wtq-nu-2674|correction|boundary|M0_plain|Doubao|r0",
+    "T2|wtq-nu-3790|correction|binding|M0_plain|Doubao|r1",
+    "T3|t3-047|clean|boundary|M0_plain|Kimi K3.1 Pro|r1",
+    "T3|t3-080|correction|boundary|M0_plain|Kimi K3.1 Pro|r0",
+    "T3|t3-097|correction|boundary|M0_plain|Kimi K3.1 Pro|r0",
+    "T3|t3-098|clean|boundary|M0_plain|Kimi K3.1 Pro|r2"
+  ],
+  "empty_content_without_tool_calls": 5,
+  "empty_content_without_tool_calls_job_ids": [
+    "T1|t1-063|clean|boundary|M0_plain|Kimi K3.1 Pro|r0",
+    "T3|t3-047|clean|boundary|M0_plain|Kimi K3.1 Pro|r1",
+    "T3|t3-080|correction|boundary|M0_plain|Kimi K3.1 Pro|r0",
+    "T3|t3-097|correction|boundary|M0_plain|Kimi K3.1 Pro|r0",
+    "T3|t3-098|clean|boundary|M0_plain|Kimi K3.1 Pro|r2"
+  ],
+  "empty_content_policy": "no content exclusions; truncated/refused = failure; errored entries after retry = missing; >2% missing per cell triggers both-worst and both-best bounds",
+  "empty_content_is_gate": false,
+  "usage_missing_count": 0,
+  "reasoning_tokens_by_model": {
+    "Claude Haiku 5.5": {
+      "n": 7200,
+      "sum": 0,
+      "nonzero": 0,
+      "mean": 0.0
+    },
+    "Claude Opus 5.5": {
+      "n": 1200,
+      "sum": 14499,
+      "nonzero": 519,
+      "mean": 12.0825
+    },
+    "Claude Sonnet 5.5": {
+      "n": 1200,
+      "sum": 0,
+      "nonzero": 0,
+      "mean": 0.0
+    },
+    "DeepSeek-V4.1-Flash": {
+      "n": 10800,
+      "sum": 0,
+      "nonzero": 0,
+      "mean": 0.0
+    },
+    "Doubao": {
+      "n": 10800,
+      "sum": 0,
+      "nonzero": 0,
+      "mean": 0.0
+    },
+    "GLM-5.4": {
+      "n": 10800,
+      "sum": 145303,
+      "nonzero": 10800,
+      "mean": 13.453981481481481
+    },
+    "GPT-6.2-Sol": {
+      "n": 1200,
+      "sum": 146,
+      "nonzero": 5,
+      "mean": 0.12166666666666667
+    },
+    "Kimi K3.1 Pro": {
+      "n": 10800,
+      "sum": 0,
+      "nonzero": 0,
+      "mean": 0.0
+    },
+    "gpt-6-luna": {
+      "n": 10800,
+      "sum": 0,
+      "nonzero": 0,
+      "mean": 0.0
+    }
+  },
+  "merge_rule": "last record per job_id wins; extra roots read before primary; output ordered by job_id",
+  "overall_pass": true
+}
