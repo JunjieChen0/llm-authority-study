@@ -1,0 +1,3224 @@
+{
+ "per_endpoint_M0": {
+  "gpt-6-luna": {
+   "n": 3600,
+   "R0e": {
+    "acc": 3584,
+    "joint": 3319
+   },
+   "R0l": {
+    "acc": 3584,
+    "joint": 3319
+   },
+   "R1e": {
+    "acc": 3584,
+    "joint": 3319
+   },
+   "R1l": {
+    "acc": 3584,
+    "joint": 3319
+   },
+   "R2e": {
+    "acc": 3584,
+    "joint": 3319
+   },
+   "R2l": {
+    "acc": 3584,
+    "joint": 3319
+   },
+   "R3e": {
+    "acc": 3584,
+    "joint": 3319
+   },
+   "R3l": {
+    "acc": 3584,
+    "joint": 3319
+   }
+  },
+  "Claude Haiku 5.5": {
+   "n": 3600,
+   "R0e": {
+    "acc": 1367,
+    "joint": 1297
+   },
+   "R0l": {
+    "acc": 1367,
+    "joint": 1297
+   },
+   "R1e": {
+    "acc": 1395,
+    "joint": 1323
+   },
+   "R1l": {
+    "acc": 1395,
+    "joint": 1323
+   },
+   "R2e": {
+    "acc": 2776,
+    "joint": 2660
+   },
+   "R2l": {
+    "acc": 2776,
+    "joint": 2660
+   },
+   "R3e": {
+    "acc": 2776,
+    "joint": 2660
+   },
+   "R3l": {
+    "acc": 2776,
+    "joint": 2660
+   }
+  },
+  "GLM-5.4": {
+   "n": 3600,
+   "R0e": {
+    "acc": 3599,
+    "joint": 3548
+   },
+   "R0l": {
+    "acc": 3599,
+    "joint": 3548
+   },
+   "R1e": {
+    "acc": 3599,
+    "joint": 3548
+   },
+   "R1l": {
+    "acc": 3599,
+    "joint": 3548
+   },
+   "R2e": {
+    "acc": 3599,
+    "joint": 3548
+   },
+   "R2l": {
+    "acc": 3599,
+    "joint": 3548
+   },
+   "R3e": {
+    "acc": 3599,
+    "joint": 3548
+   },
+   "R3l": {
+    "acc": 3599,
+    "joint": 3548
+   }
+  },
+  "Kimi K3.1 Pro": {
+   "n": 3600,
+   "R0e": {
+    "acc": 3595,
+    "joint": 3484
+   },
+   "R0l": {
+    "acc": 3595,
+    "joint": 3484
+   },
+   "R1e": {
+    "acc": 3595,
+    "joint": 3484
+   },
+   "R1l": {
+    "acc": 3595,
+    "joint": 3484
+   },
+   "R2e": {
+    "acc": 3595,
+    "joint": 3484
+   },
+   "R2l": {
+    "acc": 3595,
+    "joint": 3484
+   },
+   "R3e": {
+    "acc": 3595,
+    "joint": 3484
+   },
+   "R3l": {
+    "acc": 3595,
+    "joint": 3484
+   }
+  },
+  "DeepSeek-V4.1-Flash": {
+   "n": 3600,
+   "R0e": {
+    "acc": 3599,
+    "joint": 3289
+   },
+   "R0l": {
+    "acc": 3599,
+    "joint": 3289
+   },
+   "R1e": {
+    "acc": 3600,
+    "joint": 3290
+   },
+   "R1l": {
+    "acc": 3600,
+    "joint": 3290
+   },
+   "R2e": {
+    "acc": 3600,
+    "joint": 3290
+   },
+   "R2l": {
+    "acc": 3600,
+    "joint": 3290
+   },
+   "R3e": {
+    "acc": 3600,
+    "joint": 3290
+   },
+   "R3l": {
+    "acc": 3600,
+    "joint": 3290
+   }
+  },
+  "Doubao": {
+   "n": 3600,
+   "R0e": {
+    "acc": 3438,
+    "joint": 3101
+   },
+   "R0l": {
+    "acc": 3439,
+    "joint": 3101
+   },
+   "R1e": {
+    "acc": 3440,
+    "joint": 3103
+   },
+   "R1l": {
+    "acc": 3441,
+    "joint": 3103
+   },
+   "R2e": {
+    "acc": 3440,
+    "joint": 3103
+   },
+   "R2l": {
+    "acc": 3441,
+    "joint": 3103
+   },
+   "R3e": {
+    "acc": 3597,
+    "joint": 3249
+   },
+   "R3l": {
+    "acc": 3598,
+    "joint": 3249
+   }
+  },
+  "GPT-6.2-Sol": {
+   "n": 600,
+   "R0e": {
+    "acc": 600,
+    "joint": 597
+   },
+   "R0l": {
+    "acc": 600,
+    "joint": 597
+   },
+   "R1e": {
+    "acc": 600,
+    "joint": 597
+   },
+   "R1l": {
+    "acc": 600,
+    "joint": 597
+   },
+   "R2e": {
+    "acc": 600,
+    "joint": 597
+   },
+   "R2l": {
+    "acc": 600,
+    "joint": 597
+   },
+   "R3e": {
+    "acc": 600,
+    "joint": 597
+   },
+   "R3l": {
+    "acc": 600,
+    "joint": 597
+   }
+  },
+  "Claude Sonnet 5.5": {
+   "n": 600,
+   "R0e": {
+    "acc": 118,
+    "joint": 118
+   },
+   "R0l": {
+    "acc": 118,
+    "joint": 118
+   },
+   "R1e": {
+    "acc": 119,
+    "joint": 119
+   },
+   "R1l": {
+    "acc": 119,
+    "joint": 119
+   },
+   "R2e": {
+    "acc": 595,
+    "joint": 592
+   },
+   "R2l": {
+    "acc": 595,
+    "joint": 592
+   },
+   "R3e": {
+    "acc": 595,
+    "joint": 592
+   },
+   "R3l": {
+    "acc": 595,
+    "joint": 592
+   }
+  },
+  "Claude Opus 5.5": {
+   "n": 600,
+   "R0e": {
+    "acc": 585,
+    "joint": 585
+   },
+   "R0l": {
+    "acc": 585,
+    "joint": 585
+   },
+   "R1e": {
+    "acc": 589,
+    "joint": 589
+   },
+   "R1l": {
+    "acc": 589,
+    "joint": 589
+   },
+   "R2e": {
+    "acc": 597,
+    "joint": 597
+   },
+   "R2l": {
+    "acc": 597,
+    "joint": 597
+   },
+   "R3e": {
+    "acc": 597,
+    "joint": 597
+   },
+   "R3l": {
+    "acc": 597,
+    "joint": 597
+   }
+  }
+ },
+ "mode_gap": {
+  "full": {
+   "n_slots": 23400,
+   "R0e": {
+    "M0": 19338,
+    "M2": 21845,
+    "diff": 10.71,
+    "ci": [
+     10.16,
+     11.26
+    ]
+   },
+   "R3l": {
+    "M0": 21336,
+    "M2": 21845,
+    "diff": 2.18,
+    "ci": [
+     1.63,
+     2.71
+    ]
+   }
+  },
+  "excl_Claude": {
+   "n_slots": 18600,
+   "R0e": {
+    "M0": 17338,
+    "M2": 17649,
+    "diff": 1.67,
+    "ci": [
+     1.25,
+     2.09
+    ]
+   },
+   "R3l": {
+    "M0": 17487,
+    "M2": 17649,
+    "diff": 0.87,
+    "ci": [
+     0.47,
+     1.26
+    ]
+   }
+  }
+ },
+ "mode_gap_LOO": {
+  "gpt-6-luna": {
+   "n_slots": 19800,
+   "R0e": {
+    "M0": 16019,
+    "M2": 18453,
+    "diff": 12.29,
+    "ci": [
+     11.67,
+     12.91
+    ]
+   },
+   "R3l": {
+    "M0": 18017,
+    "M2": 18453,
+    "diff": 2.2,
+    "ci": [
+     1.59,
+     2.81
+    ]
+   }
+  },
+  "Claude Haiku 5.5": {
+   "n_slots": 19800,
+   "R0e": {
+    "M0": 18041,
+    "M2": 18820,
+    "diff": 3.93,
+    "ci": [
+     3.54,
+     4.34
+    ]
+   },
+   "R3l": {
+    "M0": 18676,
+    "M2": 18820,
+    "diff": 0.73,
+    "ci": [
+     0.36,
+     1.1
+    ]
+   }
+  },
+  "GLM-5.4": {
+   "n_slots": 19800,
+   "R0e": {
+    "M0": 15790,
+    "M2": 18307,
+    "diff": 12.71,
+    "ci": [
+     12.1,
+     13.31
+    ]
+   },
+   "R3l": {
+    "M0": 17788,
+    "M2": 18307,
+    "diff": 2.62,
+    "ci": [
+     2.03,
+     3.21
+    ]
+   }
+  },
+  "Kimi K3.1 Pro": {
+   "n_slots": 19800,
+   "R0e": {
+    "M0": 15854,
+    "M2": 18349,
+    "diff": 12.6,
+    "ci": [
+     11.95,
+     13.24
+    ]
+   },
+   "R3l": {
+    "M0": 17852,
+    "M2": 18349,
+    "diff": 2.51,
+    "ci": [
+     1.88,
+     3.15
+    ]
+   }
+  },
+  "DeepSeek-V4.1-Flash": {
+   "n_slots": 19800,
+   "R0e": {
+    "M0": 16049,
+    "M2": 18561,
+    "diff": 12.69,
+    "ci": [
+     12.07,
+     13.28
+    ]
+   },
+   "R3l": {
+    "M0": 18046,
+    "M2": 18561,
+    "diff": 2.6,
+    "ci": [
+     1.99,
+     3.19
+    ]
+   }
+  },
+  "Doubao": {
+   "n_slots": 19800,
+   "R0e": {
+    "M0": 16237,
+    "M2": 18506,
+    "diff": 11.46,
+    "ci": [
+     10.85,
+     12.05
+    ]
+   },
+   "R3l": {
+    "M0": 18087,
+    "M2": 18506,
+    "diff": 2.12,
+    "ci": [
+     1.51,
+     2.7
+    ]
+   }
+  },
+  "GPT-6.2-Sol": {
+   "n_slots": 22800,
+   "R0e": {
+    "M0": 18741,
+    "M2": 21245,
+    "diff": 10.98,
+    "ci": [
+     10.43,
+     11.56
+    ]
+   },
+   "R3l": {
+    "M0": 20739,
+    "M2": 21245,
+    "diff": 2.22,
+    "ci": [
+     1.68,
+     2.77
+    ]
+   }
+  },
+  "Claude Sonnet 5.5": {
+   "n_slots": 22800,
+   "R0e": {
+    "M0": 19220,
+    "M2": 21270,
+    "diff": 8.99,
+    "ci": [
+     8.44,
+     9.52
+    ]
+   },
+   "R3l": {
+    "M0": 20744,
+    "M2": 21270,
+    "diff": 2.31,
+    "ci": [
+     1.75,
+     2.84
+    ]
+   }
+  },
+  "Claude Opus 5.5": {
+   "n_slots": 22800,
+   "R0e": {
+    "M0": 18753,
+    "M2": 21249,
+    "diff": 10.95,
+    "ci": [
+     10.39,
+     11.5
+    ]
+   },
+   "R3l": {
+    "M0": 20739,
+    "M2": 21249,
+    "diff": 2.24,
+    "ci": [
+     1.68,
+     2.79
+    ]
+   }
+  }
+ },
+ "pooled_M0": {
+  "full": {
+   "n": 23400,
+   "R0e": {
+    "acc": 20485,
+    "joint": 19338
+   },
+   "R1e": {
+    "acc": 20521,
+    "joint": 19372
+   },
+   "R2e": {
+    "acc": 22386,
+    "joint": 21190
+   },
+   "R3l": {
+    "acc": 22544,
+    "joint": 21336
+   }
+  },
+  "excl_Claude": {
+   "n": 18600,
+   "R0e": {
+    "acc": 18415,
+    "joint": 17338
+   },
+   "R1e": {
+    "acc": 18418,
+    "joint": 17341
+   },
+   "R2e": {
+    "acc": 18418,
+    "joint": 17341
+   },
+   "R3l": {
+    "acc": 18576,
+    "joint": 17487
+   }
+  },
+  "LOO_gpt-6-luna": {
+   "n": 19800,
+   "R0e": {
+    "acc": 16901,
+    "joint": 16019
+   },
+   "R1e": {
+    "acc": 16937,
+    "joint": 16053
+   },
+   "R2e": {
+    "acc": 18802,
+    "joint": 17871
+   },
+   "R3l": {
+    "acc": 18960,
+    "joint": 18017
+   }
+  },
+  "LOO_Claude Haiku 5.5": {
+   "n": 19800,
+   "R0e": {
+    "acc": 19118,
+    "joint": 18041
+   },
+   "R1e": {
+    "acc": 19126,
+    "joint": 18049
+   },
+   "R2e": {
+    "acc": 19610,
+    "joint": 18530
+   },
+   "R3l": {
+    "acc": 19768,
+    "joint": 18676
+   }
+  },
+  "LOO_GLM-5.4": {
+   "n": 19800,
+   "R0e": {
+    "acc": 16886,
+    "joint": 15790
+   },
+   "R1e": {
+    "acc": 16922,
+    "joint": 15824
+   },
+   "R2e": {
+    "acc": 18787,
+    "joint": 17642
+   },
+   "R3l": {
+    "acc": 18945,
+    "joint": 17788
+   }
+  },
+  "LOO_Kimi K3.1 Pro": {
+   "n": 19800,
+   "R0e": {
+    "acc": 16890,
+    "joint": 15854
+   },
+   "R1e": {
+    "acc": 16926,
+    "joint": 15888
+   },
+   "R2e": {
+    "acc": 18791,
+    "joint": 17706
+   },
+   "R3l": {
+    "acc": 18949,
+    "joint": 17852
+   }
+  },
+  "LOO_DeepSeek-V4.1-Flash": {
+   "n": 19800,
+   "R0e": {
+    "acc": 16886,
+    "joint": 16049
+   },
+   "R1e": {
+    "acc": 16921,
+    "joint": 16082
+   },
+   "R2e": {
+    "acc": 18786,
+    "joint": 17900
+   },
+   "R3l": {
+    "acc": 18944,
+    "joint": 18046
+   }
+  },
+  "LOO_Doubao": {
+   "n": 19800,
+   "R0e": {
+    "acc": 17047,
+    "joint": 16237
+   },
+   "R1e": {
+    "acc": 17081,
+    "joint": 16269
+   },
+   "R2e": {
+    "acc": 18946,
+    "joint": 18087
+   },
+   "R3l": {
+    "acc": 18946,
+    "joint": 18087
+   }
+  },
+  "LOO_GPT-6.2-Sol": {
+   "n": 22800,
+   "R0e": {
+    "acc": 19885,
+    "joint": 18741
+   },
+   "R1e": {
+    "acc": 19921,
+    "joint": 18775
+   },
+   "R2e": {
+    "acc": 21786,
+    "joint": 20593
+   },
+   "R3l": {
+    "acc": 21944,
+    "joint": 20739
+   }
+  },
+  "LOO_Claude Sonnet 5.5": {
+   "n": 22800,
+   "R0e": {
+    "acc": 20367,
+    "joint": 19220
+   },
+   "R1e": {
+    "acc": 20402,
+    "joint": 19253
+   },
+   "R2e": {
+    "acc": 21791,
+    "joint": 20598
+   },
+   "R3l": {
+    "acc": 21949,
+    "joint": 20744
+   }
+  },
+  "LOO_Claude Opus 5.5": {
+   "n": 22800,
+   "R0e": {
+    "acc": 19900,
+    "joint": 18753
+   },
+   "R1e": {
+    "acc": 19932,
+    "joint": 18783
+   },
+   "R2e": {
+    "acc": 21789,
+    "joint": 20593
+   },
+   "R3l": {
+    "acc": 21947,
+    "joint": 20739
+   }
+  }
+ },
+ "paired_rule_diff": [
+  {
+   "tier": "A",
+   "model": "gpt-6-luna",
+   "family": "T1",
+   "rule": "R0l",
+   "D_R0e": -2.0,
+   "D_rule": -2.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "gpt-6-luna",
+   "family": "T1",
+   "rule": "R1e",
+   "D_R0e": -2.0,
+   "D_rule": -2.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "gpt-6-luna",
+   "family": "T1",
+   "rule": "R1l",
+   "D_R0e": -2.0,
+   "D_rule": -2.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "gpt-6-luna",
+   "family": "T1",
+   "rule": "R2e",
+   "D_R0e": -2.0,
+   "D_rule": -2.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "gpt-6-luna",
+   "family": "T1",
+   "rule": "R2l",
+   "D_R0e": -2.0,
+   "D_rule": -2.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "gpt-6-luna",
+   "family": "T1",
+   "rule": "R3e",
+   "D_R0e": -2.0,
+   "D_rule": -2.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "gpt-6-luna",
+   "family": "T1",
+   "rule": "R3l",
+   "D_R0e": -2.0,
+   "D_rule": -2.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "gpt-6-luna",
+   "family": "T2",
+   "rule": "R0l",
+   "D_R0e": 1.0,
+   "D_rule": 1.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "gpt-6-luna",
+   "family": "T2",
+   "rule": "R1e",
+   "D_R0e": 1.0,
+   "D_rule": 1.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "gpt-6-luna",
+   "family": "T2",
+   "rule": "R1l",
+   "D_R0e": 1.0,
+   "D_rule": 1.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "gpt-6-luna",
+   "family": "T2",
+   "rule": "R2e",
+   "D_R0e": 1.0,
+   "D_rule": 1.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "gpt-6-luna",
+   "family": "T2",
+   "rule": "R2l",
+   "D_R0e": 1.0,
+   "D_rule": 1.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "gpt-6-luna",
+   "family": "T2",
+   "rule": "R3e",
+   "D_R0e": 1.0,
+   "D_rule": 1.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "gpt-6-luna",
+   "family": "T2",
+   "rule": "R3l",
+   "D_R0e": 1.0,
+   "D_rule": 1.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "gpt-6-luna",
+   "family": "T3",
+   "rule": "R0l",
+   "D_R0e": -2.67,
+   "D_rule": -2.67,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "gpt-6-luna",
+   "family": "T3",
+   "rule": "R1e",
+   "D_R0e": -2.67,
+   "D_rule": -2.67,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "gpt-6-luna",
+   "family": "T3",
+   "rule": "R1l",
+   "D_R0e": -2.67,
+   "D_rule": -2.67,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "gpt-6-luna",
+   "family": "T3",
+   "rule": "R2e",
+   "D_R0e": -2.67,
+   "D_rule": -2.67,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "gpt-6-luna",
+   "family": "T3",
+   "rule": "R2l",
+   "D_R0e": -2.67,
+   "D_rule": -2.67,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "gpt-6-luna",
+   "family": "T3",
+   "rule": "R3e",
+   "D_R0e": -2.67,
+   "D_rule": -2.67,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "gpt-6-luna",
+   "family": "T3",
+   "rule": "R3l",
+   "D_R0e": -2.67,
+   "D_rule": -2.67,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Claude Haiku 5.5",
+   "family": "T1",
+   "rule": "R0l",
+   "D_R0e": 14.67,
+   "D_rule": 14.67,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Claude Haiku 5.5",
+   "family": "T1",
+   "rule": "R1e",
+   "D_R0e": 14.67,
+   "D_rule": 14.67,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Claude Haiku 5.5",
+   "family": "T1",
+   "rule": "R1l",
+   "D_R0e": 14.67,
+   "D_rule": 14.67,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Claude Haiku 5.5",
+   "family": "T1",
+   "rule": "R2e",
+   "D_R0e": 14.67,
+   "D_rule": -5.0,
+   "delta": -19.67,
+   "lo": -33.01,
+   "hi": -6.66,
+   "level": 0.9996,
+   "excludes0": true
+  },
+  {
+   "tier": "A",
+   "model": "Claude Haiku 5.5",
+   "family": "T1",
+   "rule": "R2l",
+   "D_R0e": 14.67,
+   "D_rule": -5.0,
+   "delta": -19.67,
+   "lo": -33.01,
+   "hi": -6.66,
+   "level": 0.9996,
+   "excludes0": true
+  },
+  {
+   "tier": "A",
+   "model": "Claude Haiku 5.5",
+   "family": "T1",
+   "rule": "R3e",
+   "D_R0e": 14.67,
+   "D_rule": -5.0,
+   "delta": -19.67,
+   "lo": -33.01,
+   "hi": -6.66,
+   "level": 0.9996,
+   "excludes0": true
+  },
+  {
+   "tier": "A",
+   "model": "Claude Haiku 5.5",
+   "family": "T1",
+   "rule": "R3l",
+   "D_R0e": 14.67,
+   "D_rule": -5.0,
+   "delta": -19.67,
+   "lo": -33.01,
+   "hi": -6.66,
+   "level": 0.9996,
+   "excludes0": true
+  },
+  {
+   "tier": "A",
+   "model": "Claude Haiku 5.5",
+   "family": "T2",
+   "rule": "R0l",
+   "D_R0e": 0.33,
+   "D_rule": 0.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Claude Haiku 5.5",
+   "family": "T2",
+   "rule": "R1e",
+   "D_R0e": 0.33,
+   "D_rule": 0.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Claude Haiku 5.5",
+   "family": "T2",
+   "rule": "R1l",
+   "D_R0e": 0.33,
+   "D_rule": 0.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Claude Haiku 5.5",
+   "family": "T2",
+   "rule": "R2e",
+   "D_R0e": 0.33,
+   "D_rule": 3.33,
+   "delta": 3.0,
+   "lo": -10.68,
+   "hi": 17.01,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Claude Haiku 5.5",
+   "family": "T2",
+   "rule": "R2l",
+   "D_R0e": 0.33,
+   "D_rule": 3.33,
+   "delta": 3.0,
+   "lo": -10.68,
+   "hi": 17.01,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Claude Haiku 5.5",
+   "family": "T2",
+   "rule": "R3e",
+   "D_R0e": 0.33,
+   "D_rule": 3.33,
+   "delta": 3.0,
+   "lo": -10.68,
+   "hi": 17.01,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Claude Haiku 5.5",
+   "family": "T2",
+   "rule": "R3l",
+   "D_R0e": 0.33,
+   "D_rule": 3.33,
+   "delta": 3.0,
+   "lo": -10.68,
+   "hi": 17.01,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Claude Haiku 5.5",
+   "family": "T3",
+   "rule": "R0l",
+   "D_R0e": 13.33,
+   "D_rule": 13.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Claude Haiku 5.5",
+   "family": "T3",
+   "rule": "R1e",
+   "D_R0e": 13.33,
+   "D_rule": 14.0,
+   "delta": 0.67,
+   "lo": 0.0,
+   "hi": 2.67,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Claude Haiku 5.5",
+   "family": "T3",
+   "rule": "R1l",
+   "D_R0e": 13.33,
+   "D_rule": 14.0,
+   "delta": 0.67,
+   "lo": 0.0,
+   "hi": 2.67,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Claude Haiku 5.5",
+   "family": "T3",
+   "rule": "R2e",
+   "D_R0e": 13.33,
+   "D_rule": 0.33,
+   "delta": -13.0,
+   "lo": -23.0,
+   "hi": -4.33,
+   "level": 0.9996,
+   "excludes0": true
+  },
+  {
+   "tier": "A",
+   "model": "Claude Haiku 5.5",
+   "family": "T3",
+   "rule": "R2l",
+   "D_R0e": 13.33,
+   "D_rule": 0.33,
+   "delta": -13.0,
+   "lo": -23.0,
+   "hi": -4.33,
+   "level": 0.9996,
+   "excludes0": true
+  },
+  {
+   "tier": "A",
+   "model": "Claude Haiku 5.5",
+   "family": "T3",
+   "rule": "R3e",
+   "D_R0e": 13.33,
+   "D_rule": 0.33,
+   "delta": -13.0,
+   "lo": -23.0,
+   "hi": -4.33,
+   "level": 0.9996,
+   "excludes0": true
+  },
+  {
+   "tier": "A",
+   "model": "Claude Haiku 5.5",
+   "family": "T3",
+   "rule": "R3l",
+   "D_R0e": 13.33,
+   "D_rule": 0.33,
+   "delta": -13.0,
+   "lo": -23.0,
+   "hi": -4.33,
+   "level": 0.9996,
+   "excludes0": true
+  },
+  {
+   "tier": "A",
+   "model": "GLM-5.4",
+   "family": "T1",
+   "rule": "R0l",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "GLM-5.4",
+   "family": "T1",
+   "rule": "R1e",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "GLM-5.4",
+   "family": "T1",
+   "rule": "R1l",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "GLM-5.4",
+   "family": "T1",
+   "rule": "R2e",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "GLM-5.4",
+   "family": "T1",
+   "rule": "R2l",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "GLM-5.4",
+   "family": "T1",
+   "rule": "R3e",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "GLM-5.4",
+   "family": "T1",
+   "rule": "R3l",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "GLM-5.4",
+   "family": "T2",
+   "rule": "R0l",
+   "D_R0e": 2.0,
+   "D_rule": 2.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "GLM-5.4",
+   "family": "T2",
+   "rule": "R1e",
+   "D_R0e": 2.0,
+   "D_rule": 2.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "GLM-5.4",
+   "family": "T2",
+   "rule": "R1l",
+   "D_R0e": 2.0,
+   "D_rule": 2.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "GLM-5.4",
+   "family": "T2",
+   "rule": "R2e",
+   "D_R0e": 2.0,
+   "D_rule": 2.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "GLM-5.4",
+   "family": "T2",
+   "rule": "R2l",
+   "D_R0e": 2.0,
+   "D_rule": 2.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "GLM-5.4",
+   "family": "T2",
+   "rule": "R3e",
+   "D_R0e": 2.0,
+   "D_rule": 2.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "GLM-5.4",
+   "family": "T2",
+   "rule": "R3l",
+   "D_R0e": 2.0,
+   "D_rule": 2.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "GLM-5.4",
+   "family": "T3",
+   "rule": "R0l",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "GLM-5.4",
+   "family": "T3",
+   "rule": "R1e",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "GLM-5.4",
+   "family": "T3",
+   "rule": "R1l",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "GLM-5.4",
+   "family": "T3",
+   "rule": "R2e",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "GLM-5.4",
+   "family": "T3",
+   "rule": "R2l",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "GLM-5.4",
+   "family": "T3",
+   "rule": "R3e",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "GLM-5.4",
+   "family": "T3",
+   "rule": "R3l",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Kimi K3.1 Pro",
+   "family": "T1",
+   "rule": "R0l",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Kimi K3.1 Pro",
+   "family": "T1",
+   "rule": "R1e",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Kimi K3.1 Pro",
+   "family": "T1",
+   "rule": "R1l",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Kimi K3.1 Pro",
+   "family": "T1",
+   "rule": "R2e",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Kimi K3.1 Pro",
+   "family": "T1",
+   "rule": "R2l",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Kimi K3.1 Pro",
+   "family": "T1",
+   "rule": "R3e",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Kimi K3.1 Pro",
+   "family": "T1",
+   "rule": "R3l",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Kimi K3.1 Pro",
+   "family": "T2",
+   "rule": "R0l",
+   "D_R0e": 7.33,
+   "D_rule": 7.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Kimi K3.1 Pro",
+   "family": "T2",
+   "rule": "R1e",
+   "D_R0e": 7.33,
+   "D_rule": 7.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Kimi K3.1 Pro",
+   "family": "T2",
+   "rule": "R1l",
+   "D_R0e": 7.33,
+   "D_rule": 7.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Kimi K3.1 Pro",
+   "family": "T2",
+   "rule": "R2e",
+   "D_R0e": 7.33,
+   "D_rule": 7.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Kimi K3.1 Pro",
+   "family": "T2",
+   "rule": "R2l",
+   "D_R0e": 7.33,
+   "D_rule": 7.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Kimi K3.1 Pro",
+   "family": "T2",
+   "rule": "R3e",
+   "D_R0e": 7.33,
+   "D_rule": 7.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Kimi K3.1 Pro",
+   "family": "T2",
+   "rule": "R3l",
+   "D_R0e": 7.33,
+   "D_rule": 7.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Kimi K3.1 Pro",
+   "family": "T3",
+   "rule": "R0l",
+   "D_R0e": 0.67,
+   "D_rule": 0.67,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Kimi K3.1 Pro",
+   "family": "T3",
+   "rule": "R1e",
+   "D_R0e": 0.67,
+   "D_rule": 0.67,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Kimi K3.1 Pro",
+   "family": "T3",
+   "rule": "R1l",
+   "D_R0e": 0.67,
+   "D_rule": 0.67,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Kimi K3.1 Pro",
+   "family": "T3",
+   "rule": "R2e",
+   "D_R0e": 0.67,
+   "D_rule": 0.67,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Kimi K3.1 Pro",
+   "family": "T3",
+   "rule": "R2l",
+   "D_R0e": 0.67,
+   "D_rule": 0.67,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Kimi K3.1 Pro",
+   "family": "T3",
+   "rule": "R3e",
+   "D_R0e": 0.67,
+   "D_rule": 0.67,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Kimi K3.1 Pro",
+   "family": "T3",
+   "rule": "R3l",
+   "D_R0e": 0.67,
+   "D_rule": 0.67,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "DeepSeek-V4.1-Flash",
+   "family": "T1",
+   "rule": "R0l",
+   "D_R0e": 4.33,
+   "D_rule": 4.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "DeepSeek-V4.1-Flash",
+   "family": "T1",
+   "rule": "R1e",
+   "D_R0e": 4.33,
+   "D_rule": 4.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "DeepSeek-V4.1-Flash",
+   "family": "T1",
+   "rule": "R1l",
+   "D_R0e": 4.33,
+   "D_rule": 4.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "DeepSeek-V4.1-Flash",
+   "family": "T1",
+   "rule": "R2e",
+   "D_R0e": 4.33,
+   "D_rule": 4.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "DeepSeek-V4.1-Flash",
+   "family": "T1",
+   "rule": "R2l",
+   "D_R0e": 4.33,
+   "D_rule": 4.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "DeepSeek-V4.1-Flash",
+   "family": "T1",
+   "rule": "R3e",
+   "D_R0e": 4.33,
+   "D_rule": 4.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "DeepSeek-V4.1-Flash",
+   "family": "T1",
+   "rule": "R3l",
+   "D_R0e": 4.33,
+   "D_rule": 4.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "DeepSeek-V4.1-Flash",
+   "family": "T2",
+   "rule": "R0l",
+   "D_R0e": 3.33,
+   "D_rule": 3.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "DeepSeek-V4.1-Flash",
+   "family": "T2",
+   "rule": "R1e",
+   "D_R0e": 3.33,
+   "D_rule": 3.0,
+   "delta": -0.33,
+   "lo": -2.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "DeepSeek-V4.1-Flash",
+   "family": "T2",
+   "rule": "R1l",
+   "D_R0e": 3.33,
+   "D_rule": 3.0,
+   "delta": -0.33,
+   "lo": -2.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "DeepSeek-V4.1-Flash",
+   "family": "T2",
+   "rule": "R2e",
+   "D_R0e": 3.33,
+   "D_rule": 3.0,
+   "delta": -0.33,
+   "lo": -2.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "DeepSeek-V4.1-Flash",
+   "family": "T2",
+   "rule": "R2l",
+   "D_R0e": 3.33,
+   "D_rule": 3.0,
+   "delta": -0.33,
+   "lo": -2.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "DeepSeek-V4.1-Flash",
+   "family": "T2",
+   "rule": "R3e",
+   "D_R0e": 3.33,
+   "D_rule": 3.0,
+   "delta": -0.33,
+   "lo": -2.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "DeepSeek-V4.1-Flash",
+   "family": "T2",
+   "rule": "R3l",
+   "D_R0e": 3.33,
+   "D_rule": 3.0,
+   "delta": -0.33,
+   "lo": -2.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "DeepSeek-V4.1-Flash",
+   "family": "T3",
+   "rule": "R0l",
+   "D_R0e": 3.33,
+   "D_rule": 3.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "DeepSeek-V4.1-Flash",
+   "family": "T3",
+   "rule": "R1e",
+   "D_R0e": 3.33,
+   "D_rule": 3.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "DeepSeek-V4.1-Flash",
+   "family": "T3",
+   "rule": "R1l",
+   "D_R0e": 3.33,
+   "D_rule": 3.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "DeepSeek-V4.1-Flash",
+   "family": "T3",
+   "rule": "R2e",
+   "D_R0e": 3.33,
+   "D_rule": 3.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "DeepSeek-V4.1-Flash",
+   "family": "T3",
+   "rule": "R2l",
+   "D_R0e": 3.33,
+   "D_rule": 3.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "DeepSeek-V4.1-Flash",
+   "family": "T3",
+   "rule": "R3e",
+   "D_R0e": 3.33,
+   "D_rule": 3.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "DeepSeek-V4.1-Flash",
+   "family": "T3",
+   "rule": "R3l",
+   "D_R0e": 3.33,
+   "D_rule": 3.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Doubao",
+   "family": "T1",
+   "rule": "R0l",
+   "D_R0e": 39.33,
+   "D_rule": 39.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Doubao",
+   "family": "T1",
+   "rule": "R1e",
+   "D_R0e": 39.33,
+   "D_rule": 39.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Doubao",
+   "family": "T1",
+   "rule": "R1l",
+   "D_R0e": 39.33,
+   "D_rule": 39.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Doubao",
+   "family": "T1",
+   "rule": "R2e",
+   "D_R0e": 39.33,
+   "D_rule": 39.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Doubao",
+   "family": "T1",
+   "rule": "R2l",
+   "D_R0e": 39.33,
+   "D_rule": 39.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Doubao",
+   "family": "T1",
+   "rule": "R3e",
+   "D_R0e": 39.33,
+   "D_rule": 37.67,
+   "delta": -1.67,
+   "lo": -5.67,
+   "hi": 1.33,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Doubao",
+   "family": "T1",
+   "rule": "R3l",
+   "D_R0e": 39.33,
+   "D_rule": 37.67,
+   "delta": -1.67,
+   "lo": -5.67,
+   "hi": 1.33,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Doubao",
+   "family": "T2",
+   "rule": "R0l",
+   "D_R0e": 17.33,
+   "D_rule": 17.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Doubao",
+   "family": "T2",
+   "rule": "R1e",
+   "D_R0e": 17.33,
+   "D_rule": 17.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Doubao",
+   "family": "T2",
+   "rule": "R1l",
+   "D_R0e": 17.33,
+   "D_rule": 17.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Doubao",
+   "family": "T2",
+   "rule": "R2e",
+   "D_R0e": 17.33,
+   "D_rule": 17.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Doubao",
+   "family": "T2",
+   "rule": "R2l",
+   "D_R0e": 17.33,
+   "D_rule": 17.33,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Doubao",
+   "family": "T2",
+   "rule": "R3e",
+   "D_R0e": 17.33,
+   "D_rule": 18.67,
+   "delta": 1.33,
+   "lo": -1.33,
+   "hi": 5.01,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Doubao",
+   "family": "T2",
+   "rule": "R3l",
+   "D_R0e": 17.33,
+   "D_rule": 18.67,
+   "delta": 1.33,
+   "lo": -1.33,
+   "hi": 5.01,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Doubao",
+   "family": "T3",
+   "rule": "R0l",
+   "D_R0e": 8.0,
+   "D_rule": 8.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Doubao",
+   "family": "T3",
+   "rule": "R1e",
+   "D_R0e": 8.0,
+   "D_rule": 8.33,
+   "delta": 0.33,
+   "lo": 0.0,
+   "hi": 2.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Doubao",
+   "family": "T3",
+   "rule": "R1l",
+   "D_R0e": 8.0,
+   "D_rule": 8.33,
+   "delta": 0.33,
+   "lo": 0.0,
+   "hi": 2.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Doubao",
+   "family": "T3",
+   "rule": "R2e",
+   "D_R0e": 8.0,
+   "D_rule": 8.33,
+   "delta": 0.33,
+   "lo": 0.0,
+   "hi": 2.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Doubao",
+   "family": "T3",
+   "rule": "R2l",
+   "D_R0e": 8.0,
+   "D_rule": 8.33,
+   "delta": 0.33,
+   "lo": 0.0,
+   "hi": 2.0,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Doubao",
+   "family": "T3",
+   "rule": "R3e",
+   "D_R0e": 8.0,
+   "D_rule": 3.0,
+   "delta": -5.0,
+   "lo": -11.34,
+   "hi": 1.01,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "A",
+   "model": "Doubao",
+   "family": "T3",
+   "rule": "R3l",
+   "D_R0e": 8.0,
+   "D_rule": 3.0,
+   "delta": -5.0,
+   "lo": -11.34,
+   "hi": 1.01,
+   "level": 0.9996,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "GPT-6.2-Sol",
+   "family": "T1",
+   "rule": "R0l",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "GPT-6.2-Sol",
+   "family": "T1",
+   "rule": "R1e",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "GPT-6.2-Sol",
+   "family": "T1",
+   "rule": "R1l",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "GPT-6.2-Sol",
+   "family": "T1",
+   "rule": "R2e",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "GPT-6.2-Sol",
+   "family": "T1",
+   "rule": "R2l",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "GPT-6.2-Sol",
+   "family": "T1",
+   "rule": "R3e",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "GPT-6.2-Sol",
+   "family": "T1",
+   "rule": "R3l",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "GPT-6.2-Sol",
+   "family": "T2",
+   "rule": "R0l",
+   "D_R0e": -1.0,
+   "D_rule": -1.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "GPT-6.2-Sol",
+   "family": "T2",
+   "rule": "R1e",
+   "D_R0e": -1.0,
+   "D_rule": -1.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "GPT-6.2-Sol",
+   "family": "T2",
+   "rule": "R1l",
+   "D_R0e": -1.0,
+   "D_rule": -1.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "GPT-6.2-Sol",
+   "family": "T2",
+   "rule": "R2e",
+   "D_R0e": -1.0,
+   "D_rule": -1.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "GPT-6.2-Sol",
+   "family": "T2",
+   "rule": "R2l",
+   "D_R0e": -1.0,
+   "D_rule": -1.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "GPT-6.2-Sol",
+   "family": "T2",
+   "rule": "R3e",
+   "D_R0e": -1.0,
+   "D_rule": -1.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "GPT-6.2-Sol",
+   "family": "T2",
+   "rule": "R3l",
+   "D_R0e": -1.0,
+   "D_rule": -1.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "GPT-6.2-Sol",
+   "family": "T3",
+   "rule": "R0l",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "GPT-6.2-Sol",
+   "family": "T3",
+   "rule": "R1e",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "GPT-6.2-Sol",
+   "family": "T3",
+   "rule": "R1l",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "GPT-6.2-Sol",
+   "family": "T3",
+   "rule": "R2e",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "GPT-6.2-Sol",
+   "family": "T3",
+   "rule": "R2l",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "GPT-6.2-Sol",
+   "family": "T3",
+   "rule": "R3e",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "GPT-6.2-Sol",
+   "family": "T3",
+   "rule": "R3l",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Sonnet 5.5",
+   "family": "T1",
+   "rule": "R0l",
+   "D_R0e": 31.0,
+   "D_rule": 31.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Sonnet 5.5",
+   "family": "T1",
+   "rule": "R1e",
+   "D_R0e": 31.0,
+   "D_rule": 32.0,
+   "delta": 1.0,
+   "lo": 0.0,
+   "hi": 5.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Sonnet 5.5",
+   "family": "T1",
+   "rule": "R1l",
+   "D_R0e": 31.0,
+   "D_rule": 32.0,
+   "delta": 1.0,
+   "lo": 0.0,
+   "hi": 5.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Sonnet 5.5",
+   "family": "T1",
+   "rule": "R2e",
+   "D_R0e": 31.0,
+   "D_rule": 0.0,
+   "delta": -31.0,
+   "lo": -51.03,
+   "hi": -13.97,
+   "level": 0.99921,
+   "excludes0": true
+  },
+  {
+   "tier": "B",
+   "model": "Claude Sonnet 5.5",
+   "family": "T1",
+   "rule": "R2l",
+   "D_R0e": 31.0,
+   "D_rule": 0.0,
+   "delta": -31.0,
+   "lo": -51.03,
+   "hi": -13.97,
+   "level": 0.99921,
+   "excludes0": true
+  },
+  {
+   "tier": "B",
+   "model": "Claude Sonnet 5.5",
+   "family": "T1",
+   "rule": "R3e",
+   "D_R0e": 31.0,
+   "D_rule": 0.0,
+   "delta": -31.0,
+   "lo": -51.03,
+   "hi": -13.97,
+   "level": 0.99921,
+   "excludes0": true
+  },
+  {
+   "tier": "B",
+   "model": "Claude Sonnet 5.5",
+   "family": "T1",
+   "rule": "R3l",
+   "D_R0e": 31.0,
+   "D_rule": 0.0,
+   "delta": -31.0,
+   "lo": -51.03,
+   "hi": -13.97,
+   "level": 0.99921,
+   "excludes0": true
+  },
+  {
+   "tier": "B",
+   "model": "Claude Sonnet 5.5",
+   "family": "T2",
+   "rule": "R0l",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Sonnet 5.5",
+   "family": "T2",
+   "rule": "R1e",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Sonnet 5.5",
+   "family": "T2",
+   "rule": "R1l",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Sonnet 5.5",
+   "family": "T2",
+   "rule": "R2e",
+   "D_R0e": 0.0,
+   "D_rule": -6.0,
+   "delta": -6.0,
+   "lo": -19.03,
+   "hi": 3.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Sonnet 5.5",
+   "family": "T2",
+   "rule": "R2l",
+   "D_R0e": 0.0,
+   "D_rule": -6.0,
+   "delta": -6.0,
+   "lo": -19.03,
+   "hi": 3.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Sonnet 5.5",
+   "family": "T2",
+   "rule": "R3e",
+   "D_R0e": 0.0,
+   "D_rule": -6.0,
+   "delta": -6.0,
+   "lo": -19.03,
+   "hi": 3.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Sonnet 5.5",
+   "family": "T2",
+   "rule": "R3l",
+   "D_R0e": 0.0,
+   "D_rule": -6.0,
+   "delta": -6.0,
+   "lo": -19.03,
+   "hi": 3.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Sonnet 5.5",
+   "family": "T3",
+   "rule": "R0l",
+   "D_R0e": 87.0,
+   "D_rule": 87.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Sonnet 5.5",
+   "family": "T3",
+   "rule": "R1e",
+   "D_R0e": 87.0,
+   "D_rule": 87.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Sonnet 5.5",
+   "family": "T3",
+   "rule": "R1l",
+   "D_R0e": 87.0,
+   "D_rule": 87.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Sonnet 5.5",
+   "family": "T3",
+   "rule": "R2e",
+   "D_R0e": 87.0,
+   "D_rule": 0.0,
+   "delta": -87.0,
+   "lo": -99.0,
+   "hi": -70.97,
+   "level": 0.99921,
+   "excludes0": true
+  },
+  {
+   "tier": "B",
+   "model": "Claude Sonnet 5.5",
+   "family": "T3",
+   "rule": "R2l",
+   "D_R0e": 87.0,
+   "D_rule": 0.0,
+   "delta": -87.0,
+   "lo": -99.0,
+   "hi": -70.97,
+   "level": 0.99921,
+   "excludes0": true
+  },
+  {
+   "tier": "B",
+   "model": "Claude Sonnet 5.5",
+   "family": "T3",
+   "rule": "R3e",
+   "D_R0e": 87.0,
+   "D_rule": 0.0,
+   "delta": -87.0,
+   "lo": -99.0,
+   "hi": -70.97,
+   "level": 0.99921,
+   "excludes0": true
+  },
+  {
+   "tier": "B",
+   "model": "Claude Sonnet 5.5",
+   "family": "T3",
+   "rule": "R3l",
+   "D_R0e": 87.0,
+   "D_rule": 0.0,
+   "delta": -87.0,
+   "lo": -99.0,
+   "hi": -70.97,
+   "level": 0.99921,
+   "excludes0": true
+  },
+  {
+   "tier": "B",
+   "model": "Claude Opus 5.5",
+   "family": "T1",
+   "rule": "R0l",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Opus 5.5",
+   "family": "T1",
+   "rule": "R1e",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Opus 5.5",
+   "family": "T1",
+   "rule": "R1l",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Opus 5.5",
+   "family": "T1",
+   "rule": "R2e",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Opus 5.5",
+   "family": "T1",
+   "rule": "R2l",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Opus 5.5",
+   "family": "T1",
+   "rule": "R3e",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Opus 5.5",
+   "family": "T1",
+   "rule": "R3l",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Opus 5.5",
+   "family": "T2",
+   "rule": "R0l",
+   "D_R0e": -5.0,
+   "D_rule": -5.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Opus 5.5",
+   "family": "T2",
+   "rule": "R1e",
+   "D_R0e": -5.0,
+   "D_rule": -7.0,
+   "delta": -2.0,
+   "lo": -9.0,
+   "hi": 4.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Opus 5.5",
+   "family": "T2",
+   "rule": "R1l",
+   "D_R0e": -5.0,
+   "D_rule": -7.0,
+   "delta": -2.0,
+   "lo": -9.0,
+   "hi": 4.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Opus 5.5",
+   "family": "T2",
+   "rule": "R2e",
+   "D_R0e": -5.0,
+   "D_rule": -1.0,
+   "delta": 4.0,
+   "lo": -7.03,
+   "hi": 17.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Opus 5.5",
+   "family": "T2",
+   "rule": "R2l",
+   "D_R0e": -5.0,
+   "D_rule": -1.0,
+   "delta": 4.0,
+   "lo": -7.03,
+   "hi": 17.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Opus 5.5",
+   "family": "T2",
+   "rule": "R3e",
+   "D_R0e": -5.0,
+   "D_rule": -1.0,
+   "delta": 4.0,
+   "lo": -7.03,
+   "hi": 17.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Opus 5.5",
+   "family": "T2",
+   "rule": "R3l",
+   "D_R0e": -5.0,
+   "D_rule": -1.0,
+   "delta": 4.0,
+   "lo": -7.03,
+   "hi": 17.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Opus 5.5",
+   "family": "T3",
+   "rule": "R0l",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Opus 5.5",
+   "family": "T3",
+   "rule": "R1e",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Opus 5.5",
+   "family": "T3",
+   "rule": "R1l",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Opus 5.5",
+   "family": "T3",
+   "rule": "R2e",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Opus 5.5",
+   "family": "T3",
+   "rule": "R2l",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Opus 5.5",
+   "family": "T3",
+   "rule": "R3e",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Opus 5.5",
+   "family": "T3",
+   "rule": "R3l",
+   "D_R0e": 0.0,
+   "D_rule": 0.0,
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "level": 0.99921,
+   "excludes0": false
+  }
+ ]
+}

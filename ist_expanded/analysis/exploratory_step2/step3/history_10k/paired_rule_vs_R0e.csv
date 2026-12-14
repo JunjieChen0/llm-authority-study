@@ -1,0 +1,190 @@
+tier,model,family,rule,D_R0e,D_rule,delta,lo,hi,level,excludes0
+A,gpt-6-luna,T1,R0l,-2.0,-2.0,0.0,0.0,0.0,0.9996,False
+A,gpt-6-luna,T1,R1e,-2.0,-2.0,0.0,0.0,0.0,0.9996,False
+A,gpt-6-luna,T1,R1l,-2.0,-2.0,0.0,0.0,0.0,0.9996,False
+A,gpt-6-luna,T1,R2e,-2.0,-2.0,0.0,0.0,0.0,0.9996,False
+A,gpt-6-luna,T1,R2l,-2.0,-2.0,0.0,0.0,0.0,0.9996,False
+A,gpt-6-luna,T1,R3e,-2.0,-2.0,0.0,0.0,0.0,0.9996,False
+A,gpt-6-luna,T1,R3l,-2.0,-2.0,0.0,0.0,0.0,0.9996,False
+A,gpt-6-luna,T2,R0l,1.0,1.0,0.0,0.0,0.0,0.9996,False
+A,gpt-6-luna,T2,R1e,1.0,1.0,0.0,0.0,0.0,0.9996,False
+A,gpt-6-luna,T2,R1l,1.0,1.0,0.0,0.0,0.0,0.9996,False
+A,gpt-6-luna,T2,R2e,1.0,1.0,0.0,0.0,0.0,0.9996,False
+A,gpt-6-luna,T2,R2l,1.0,1.0,0.0,0.0,0.0,0.9996,False
+A,gpt-6-luna,T2,R3e,1.0,1.0,0.0,0.0,0.0,0.9996,False
+A,gpt-6-luna,T2,R3l,1.0,1.0,0.0,0.0,0.0,0.9996,False
+A,gpt-6-luna,T3,R0l,-2.67,-2.67,0.0,0.0,0.0,0.9996,False
+A,gpt-6-luna,T3,R1e,-2.67,-2.67,0.0,0.0,0.0,0.9996,False
+A,gpt-6-luna,T3,R1l,-2.67,-2.67,0.0,0.0,0.0,0.9996,False
+A,gpt-6-luna,T3,R2e,-2.67,-2.67,0.0,0.0,0.0,0.9996,False
+A,gpt-6-luna,T3,R2l,-2.67,-2.67,0.0,0.0,0.0,0.9996,False
+A,gpt-6-luna,T3,R3e,-2.67,-2.67,0.0,0.0,0.0,0.9996,False
+A,gpt-6-luna,T3,R3l,-2.67,-2.67,0.0,0.0,0.0,0.9996,False
+A,Claude Haiku 5.5,T1,R0l,14.67,14.67,0.0,0.0,0.0,0.9996,False
+A,Claude Haiku 5.5,T1,R1e,14.67,14.67,0.0,0.0,0.0,0.9996,False
+A,Claude Haiku 5.5,T1,R1l,14.67,14.67,0.0,0.0,0.0,0.9996,False
+A,Claude Haiku 5.5,T1,R2e,14.67,-5.0,-19.67,-33.01,-6.66,0.9996,True
+A,Claude Haiku 5.5,T1,R2l,14.67,-5.0,-19.67,-33.01,-6.66,0.9996,True
+A,Claude Haiku 5.5,T1,R3e,14.67,-5.0,-19.67,-33.01,-6.66,0.9996,True
+A,Claude Haiku 5.5,T1,R3l,14.67,-5.0,-19.67,-33.01,-6.66,0.9996,True
+A,Claude Haiku 5.5,T2,R0l,0.33,0.33,0.0,0.0,0.0,0.9996,False
+A,Claude Haiku 5.5,T2,R1e,0.33,0.33,0.0,0.0,0.0,0.9996,False
+A,Claude Haiku 5.5,T2,R1l,0.33,0.33,0.0,0.0,0.0,0.9996,False
+A,Claude Haiku 5.5,T2,R2e,0.33,3.33,3.0,-10.68,17.01,0.9996,False
+A,Claude Haiku 5.5,T2,R2l,0.33,3.33,3.0,-10.68,17.01,0.9996,False
+A,Claude Haiku 5.5,T2,R3e,0.33,3.33,3.0,-10.68,17.01,0.9996,False
+A,Claude Haiku 5.5,T2,R3l,0.33,3.33,3.0,-10.68,17.01,0.9996,False
+A,Claude Haiku 5.5,T3,R0l,13.33,13.33,0.0,0.0,0.0,0.9996,False
+A,Claude Haiku 5.5,T3,R1e,13.33,14.0,0.67,0.0,2.67,0.9996,False
+A,Claude Haiku 5.5,T3,R1l,13.33,14.0,0.67,0.0,2.67,0.9996,False
+A,Claude Haiku 5.5,T3,R2e,13.33,0.33,-13.0,-23.0,-4.33,0.9996,True
+A,Claude Haiku 5.5,T3,R2l,13.33,0.33,-13.0,-23.0,-4.33,0.9996,True
+A,Claude Haiku 5.5,T3,R3e,13.33,0.33,-13.0,-23.0,-4.33,0.9996,True
+A,Claude Haiku 5.5,T3,R3l,13.33,0.33,-13.0,-23.0,-4.33,0.9996,True
+A,GLM-5.4,T1,R0l,0.0,0.0,0.0,0.0,0.0,0.9996,False
+A,GLM-5.4,T1,R1e,0.0,0.0,0.0,0.0,0.0,0.9996,False
+A,GLM-5.4,T1,R1l,0.0,0.0,0.0,0.0,0.0,0.9996,False
+A,GLM-5.4,T1,R2e,0.0,0.0,0.0,0.0,0.0,0.9996,False
+A,GLM-5.4,T1,R2l,0.0,0.0,0.0,0.0,0.0,0.9996,False
+A,GLM-5.4,T1,R3e,0.0,0.0,0.0,0.0,0.0,0.9996,False
+A,GLM-5.4,T1,R3l,0.0,0.0,0.0,0.0,0.0,0.9996,False
+A,GLM-5.4,T2,R0l,2.0,2.0,0.0,0.0,0.0,0.9996,False
+A,GLM-5.4,T2,R1e,2.0,2.0,0.0,0.0,0.0,0.9996,False
+A,GLM-5.4,T2,R1l,2.0,2.0,0.0,0.0,0.0,0.9996,False
+A,GLM-5.4,T2,R2e,2.0,2.0,0.0,0.0,0.0,0.9996,False
+A,GLM-5.4,T2,R2l,2.0,2.0,0.0,0.0,0.0,0.9996,False
+A,GLM-5.4,T2,R3e,2.0,2.0,0.0,0.0,0.0,0.9996,False
+A,GLM-5.4,T2,R3l,2.0,2.0,0.0,0.0,0.0,0.9996,False
+A,GLM-5.4,T3,R0l,0.0,0.0,0.0,0.0,0.0,0.9996,False
+A,GLM-5.4,T3,R1e,0.0,0.0,0.0,0.0,0.0,0.9996,False
+A,GLM-5.4,T3,R1l,0.0,0.0,0.0,0.0,0.0,0.9996,False
+A,GLM-5.4,T3,R2e,0.0,0.0,0.0,0.0,0.0,0.9996,False
+A,GLM-5.4,T3,R2l,0.0,0.0,0.0,0.0,0.0,0.9996,False
+A,GLM-5.4,T3,R3e,0.0,0.0,0.0,0.0,0.0,0.9996,False
+A,GLM-5.4,T3,R3l,0.0,0.0,0.0,0.0,0.0,0.9996,False
+A,Kimi K3.1 Pro,T1,R0l,0.0,0.0,0.0,0.0,0.0,0.9996,False
+A,Kimi K3.1 Pro,T1,R1e,0.0,0.0,0.0,0.0,0.0,0.9996,False
+A,Kimi K3.1 Pro,T1,R1l,0.0,0.0,0.0,0.0,0.0,0.9996,False
+A,Kimi K3.1 Pro,T1,R2e,0.0,0.0,0.0,0.0,0.0,0.9996,False
+A,Kimi K3.1 Pro,T1,R2l,0.0,0.0,0.0,0.0,0.0,0.9996,False
+A,Kimi K3.1 Pro,T1,R3e,0.0,0.0,0.0,0.0,0.0,0.9996,False
+A,Kimi K3.1 Pro,T1,R3l,0.0,0.0,0.0,0.0,0.0,0.9996,False
+A,Kimi K3.1 Pro,T2,R0l,7.33,7.33,0.0,0.0,0.0,0.9996,False
+A,Kimi K3.1 Pro,T2,R1e,7.33,7.33,0.0,0.0,0.0,0.9996,False
+A,Kimi K3.1 Pro,T2,R1l,7.33,7.33,0.0,0.0,0.0,0.9996,False
+A,Kimi K3.1 Pro,T2,R2e,7.33,7.33,0.0,0.0,0.0,0.9996,False
+A,Kimi K3.1 Pro,T2,R2l,7.33,7.33,0.0,0.0,0.0,0.9996,False
+A,Kimi K3.1 Pro,T2,R3e,7.33,7.33,0.0,0.0,0.0,0.9996,False
+A,Kimi K3.1 Pro,T2,R3l,7.33,7.33,0.0,0.0,0.0,0.9996,False
+A,Kimi K3.1 Pro,T3,R0l,0.67,0.67,0.0,0.0,0.0,0.9996,False
+A,Kimi K3.1 Pro,T3,R1e,0.67,0.67,0.0,0.0,0.0,0.9996,False
+A,Kimi K3.1 Pro,T3,R1l,0.67,0.67,0.0,0.0,0.0,0.9996,False
+A,Kimi K3.1 Pro,T3,R2e,0.67,0.67,0.0,0.0,0.0,0.9996,False
+A,Kimi K3.1 Pro,T3,R2l,0.67,0.67,0.0,0.0,0.0,0.9996,False
+A,Kimi K3.1 Pro,T3,R3e,0.67,0.67,0.0,0.0,0.0,0.9996,False
+A,Kimi K3.1 Pro,T3,R3l,0.67,0.67,0.0,0.0,0.0,0.9996,False
+A,DeepSeek-V4.1-Flash,T1,R0l,4.33,4.33,0.0,0.0,0.0,0.9996,False
+A,DeepSeek-V4.1-Flash,T1,R1e,4.33,4.33,0.0,0.0,0.0,0.9996,False
+A,DeepSeek-V4.1-Flash,T1,R1l,4.33,4.33,0.0,0.0,0.0,0.9996,False
+A,DeepSeek-V4.1-Flash,T1,R2e,4.33,4.33,0.0,0.0,0.0,0.9996,False
+A,DeepSeek-V4.1-Flash,T1,R2l,4.33,4.33,0.0,0.0,0.0,0.9996,False
+A,DeepSeek-V4.1-Flash,T1,R3e,4.33,4.33,0.0,0.0,0.0,0.9996,False
+A,DeepSeek-V4.1-Flash,T1,R3l,4.33,4.33,0.0,0.0,0.0,0.9996,False
+A,DeepSeek-V4.1-Flash,T2,R0l,3.33,3.33,0.0,0.0,0.0,0.9996,False
+A,DeepSeek-V4.1-Flash,T2,R1e,3.33,3.0,-0.33,-2.0,0.0,0.9996,False
+A,DeepSeek-V4.1-Flash,T2,R1l,3.33,3.0,-0.33,-2.0,0.0,0.9996,False
+A,DeepSeek-V4.1-Flash,T2,R2e,3.33,3.0,-0.33,-2.0,0.0,0.9996,False
+A,DeepSeek-V4.1-Flash,T2,R2l,3.33,3.0,-0.33,-2.0,0.0,0.9996,False
+A,DeepSeek-V4.1-Flash,T2,R3e,3.33,3.0,-0.33,-2.0,0.0,0.9996,False
+A,DeepSeek-V4.1-Flash,T2,R3l,3.33,3.0,-0.33,-2.0,0.0,0.9996,False
+A,DeepSeek-V4.1-Flash,T3,R0l,3.33,3.33,0.0,0.0,0.0,0.9996,False
+A,DeepSeek-V4.1-Flash,T3,R1e,3.33,3.33,0.0,0.0,0.0,0.9996,False
+A,DeepSeek-V4.1-Flash,T3,R1l,3.33,3.33,0.0,0.0,0.0,0.9996,False
+A,DeepSeek-V4.1-Flash,T3,R2e,3.33,3.33,0.0,0.0,0.0,0.9996,False
+A,DeepSeek-V4.1-Flash,T3,R2l,3.33,3.33,0.0,0.0,0.0,0.9996,False
+A,DeepSeek-V4.1-Flash,T3,R3e,3.33,3.33,0.0,0.0,0.0,0.9996,False
+A,DeepSeek-V4.1-Flash,T3,R3l,3.33,3.33,0.0,0.0,0.0,0.9996,False
+A,Doubao,T1,R0l,39.33,39.33,0.0,0.0,0.0,0.9996,False
+A,Doubao,T1,R1e,39.33,39.33,0.0,0.0,0.0,0.9996,False
+A,Doubao,T1,R1l,39.33,39.33,0.0,0.0,0.0,0.9996,False
+A,Doubao,T1,R2e,39.33,39.33,0.0,0.0,0.0,0.9996,False
+A,Doubao,T1,R2l,39.33,39.33,0.0,0.0,0.0,0.9996,False
+A,Doubao,T1,R3e,39.33,37.67,-1.67,-5.67,1.33,0.9996,False
+A,Doubao,T1,R3l,39.33,37.67,-1.67,-5.67,1.33,0.9996,False
+A,Doubao,T2,R0l,17.33,17.33,0.0,0.0,0.0,0.9996,False
+A,Doubao,T2,R1e,17.33,17.33,0.0,0.0,0.0,0.9996,False
+A,Doubao,T2,R1l,17.33,17.33,0.0,0.0,0.0,0.9996,False
+A,Doubao,T2,R2e,17.33,17.33,0.0,0.0,0.0,0.9996,False
+A,Doubao,T2,R2l,17.33,17.33,0.0,0.0,0.0,0.9996,False
+A,Doubao,T2,R3e,17.33,18.67,1.33,-1.33,5.01,0.9996,False
+A,Doubao,T2,R3l,17.33,18.67,1.33,-1.33,5.01,0.9996,False
+A,Doubao,T3,R0l,8.0,8.0,0.0,0.0,0.0,0.9996,False
+A,Doubao,T3,R1e,8.0,8.33,0.33,0.0,2.0,0.9996,False
+A,Doubao,T3,R1l,8.0,8.33,0.33,0.0,2.0,0.9996,False
+A,Doubao,T3,R2e,8.0,8.33,0.33,0.0,2.0,0.9996,False
+A,Doubao,T3,R2l,8.0,8.33,0.33,0.0,2.0,0.9996,False
+A,Doubao,T3,R3e,8.0,3.0,-5.0,-11.34,1.01,0.9996,False
+A,Doubao,T3,R3l,8.0,3.0,-5.0,-11.34,1.01,0.9996,False
+B,GPT-6.2-Sol,T1,R0l,0.0,0.0,0.0,0.0,0.0,0.99921,False
+B,GPT-6.2-Sol,T1,R1e,0.0,0.0,0.0,0.0,0.0,0.99921,False
+B,GPT-6.2-Sol,T1,R1l,0.0,0.0,0.0,0.0,0.0,0.99921,False
+B,GPT-6.2-Sol,T1,R2e,0.0,0.0,0.0,0.0,0.0,0.99921,False
+B,GPT-6.2-Sol,T1,R2l,0.0,0.0,0.0,0.0,0.0,0.99921,False
+B,GPT-6.2-Sol,T1,R3e,0.0,0.0,0.0,0.0,0.0,0.99921,False
+B,GPT-6.2-Sol,T1,R3l,0.0,0.0,0.0,0.0,0.0,0.99921,False
+B,GPT-6.2-Sol,T2,R0l,-1.0,-1.0,0.0,0.0,0.0,0.99921,False
+B,GPT-6.2-Sol,T2,R1e,-1.0,-1.0,0.0,0.0,0.0,0.99921,False
+B,GPT-6.2-Sol,T2,R1l,-1.0,-1.0,0.0,0.0,0.0,0.99921,False
+B,GPT-6.2-Sol,T2,R2e,-1.0,-1.0,0.0,0.0,0.0,0.99921,False
+B,GPT-6.2-Sol,T2,R2l,-1.0,-1.0,0.0,0.0,0.0,0.99921,False
+B,GPT-6.2-Sol,T2,R3e,-1.0,-1.0,0.0,0.0,0.0,0.99921,False
+B,GPT-6.2-Sol,T2,R3l,-1.0,-1.0,0.0,0.0,0.0,0.99921,False
+B,GPT-6.2-Sol,T3,R0l,0.0,0.0,0.0,0.0,0.0,0.99921,False
+B,GPT-6.2-Sol,T3,R1e,0.0,0.0,0.0,0.0,0.0,0.99921,False
+B,GPT-6.2-Sol,T3,R1l,0.0,0.0,0.0,0.0,0.0,0.99921,False
+B,GPT-6.2-Sol,T3,R2e,0.0,0.0,0.0,0.0,0.0,0.99921,False
+B,GPT-6.2-Sol,T3,R2l,0.0,0.0,0.0,0.0,0.0,0.99921,False
+B,GPT-6.2-Sol,T3,R3e,0.0,0.0,0.0,0.0,0.0,0.99921,False
+B,GPT-6.2-Sol,T3,R3l,0.0,0.0,0.0,0.0,0.0,0.99921,False
+B,Claude Sonnet 5.5,T1,R0l,31.0,31.0,0.0,0.0,0.0,0.99921,False
+B,Claude Sonnet 5.5,T1,R1e,31.0,32.0,1.0,0.0,5.0,0.99921,False
+B,Claude Sonnet 5.5,T1,R1l,31.0,32.0,1.0,0.0,5.0,0.99921,False
+B,Claude Sonnet 5.5,T1,R2e,31.0,0.0,-31.0,-51.03,-13.97,0.99921,True
+B,Claude Sonnet 5.5,T1,R2l,31.0,0.0,-31.0,-51.03,-13.97,0.99921,True
+B,Claude Sonnet 5.5,T1,R3e,31.0,0.0,-31.0,-51.03,-13.97,0.99921,True
+B,Claude Sonnet 5.5,T1,R3l,31.0,0.0,-31.0,-51.03,-13.97,0.99921,True
+B,Claude Sonnet 5.5,T2,R0l,0.0,0.0,0.0,0.0,0.0,0.99921,False
+B,Claude Sonnet 5.5,T2,R1e,0.0,0.0,0.0,0.0,0.0,0.99921,False
+B,Claude Sonnet 5.5,T2,R1l,0.0,0.0,0.0,0.0,0.0,0.99921,False
+B,Claude Sonnet 5.5,T2,R2e,0.0,-6.0,-6.0,-19.03,3.0,0.99921,False
+B,Claude Sonnet 5.5,T2,R2l,0.0,-6.0,-6.0,-19.03,3.0,0.99921,False
+B,Claude Sonnet 5.5,T2,R3e,0.0,-6.0,-6.0,-19.03,3.0,0.99921,False
+B,Claude Sonnet 5.5,T2,R3l,0.0,-6.0,-6.0,-19.03,3.0,0.99921,False
+B,Claude Sonnet 5.5,T3,R0l,87.0,87.0,0.0,0.0,0.0,0.99921,False
+B,Claude Sonnet 5.5,T3,R1e,87.0,87.0,0.0,0.0,0.0,0.99921,False
+B,Claude Sonnet 5.5,T3,R1l,87.0,87.0,0.0,0.0,0.0,0.99921,False
+B,Claude Sonnet 5.5,T3,R2e,87.0,0.0,-87.0,-99.0,-70.97,0.99921,True
+B,Claude Sonnet 5.5,T3,R2l,87.0,0.0,-87.0,-99.0,-70.97,0.99921,True
+B,Claude Sonnet 5.5,T3,R3e,87.0,0.0,-87.0,-99.0,-70.97,0.99921,True
+B,Claude Sonnet 5.5,T3,R3l,87.0,0.0,-87.0,-99.0,-70.97,0.99921,True
+B,Claude Opus 5.5,T1,R0l,0.0,0.0,0.0,0.0,0.0,0.99921,False
+B,Claude Opus 5.5,T1,R1e,0.0,0.0,0.0,0.0,0.0,0.99921,False
+B,Claude Opus 5.5,T1,R1l,0.0,0.0,0.0,0.0,0.0,0.99921,False
+B,Claude Opus 5.5,T1,R2e,0.0,0.0,0.0,0.0,0.0,0.99921,False
+B,Claude Opus 5.5,T1,R2l,0.0,0.0,0.0,0.0,0.0,0.99921,False
+B,Claude Opus 5.5,T1,R3e,0.0,0.0,0.0,0.0,0.0,0.99921,False
+B,Claude Opus 5.5,T1,R3l,0.0,0.0,0.0,0.0,0.0,0.99921,False
+B,Claude Opus 5.5,T2,R0l,-5.0,-5.0,0.0,0.0,0.0,0.99921,False
+B,Claude Opus 5.5,T2,R1e,-5.0,-7.0,-2.0,-9.0,4.0,0.99921,False
+B,Claude Opus 5.5,T2,R1l,-5.0,-7.0,-2.0,-9.0,4.0,0.99921,False
+B,Claude Opus 5.5,T2,R2e,-5.0,-1.0,4.0,-7.03,17.0,0.99921,False
+B,Claude Opus 5.5,T2,R2l,-5.0,-1.0,4.0,-7.03,17.0,0.99921,False
+B,Claude Opus 5.5,T2,R3e,-5.0,-1.0,4.0,-7.03,17.0,0.99921,False
+B,Claude Opus 5.5,T2,R3l,-5.0,-1.0,4.0,-7.03,17.0,0.99921,False
+B,Claude Opus 5.5,T3,R0l,0.0,0.0,0.0,0.0,0.0,0.99921,False
+B,Claude Opus 5.5,T3,R1e,0.0,0.0,0.0,0.0,0.0,0.99921,False
+B,Claude Opus 5.5,T3,R1l,0.0,0.0,0.0,0.0,0.0,0.99921,False
+B,Claude Opus 5.5,T3,R2e,0.0,0.0,0.0,0.0,0.0,0.99921,False
+B,Claude Opus 5.5,T3,R2l,0.0,0.0,0.0,0.0,0.0,0.99921,False
+B,Claude Opus 5.5,T3,R3e,0.0,0.0,0.0,0.0,0.0,0.99921,False
+B,Claude Opus 5.5,T3,R3l,0.0,0.0,0.0,0.0,0.0,0.99921,False

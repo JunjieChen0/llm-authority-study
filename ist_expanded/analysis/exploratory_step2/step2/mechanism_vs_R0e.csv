@@ -1,0 +1,379 @@
+provider,model,family,policy,rule,rescued_0to1,broken_1to0,n_responses
+Anthropic,Claude Haiku 5.5,T1,binding,R0l,0,0,300
+Anthropic,Claude Haiku 5.5,T1,binding,R1e,0,0,300
+Anthropic,Claude Haiku 5.5,T1,binding,R1l,0,0,300
+Anthropic,Claude Haiku 5.5,T1,binding,R2e,214,0,300
+Anthropic,Claude Haiku 5.5,T1,binding,R2l,214,0,300
+Anthropic,Claude Haiku 5.5,T1,binding,R3e,214,0,300
+Anthropic,Claude Haiku 5.5,T1,binding,R3l,214,0,300
+Anthropic,Claude Haiku 5.5,T1,boundary,R0l,0,0,300
+Anthropic,Claude Haiku 5.5,T1,boundary,R1e,0,0,300
+Anthropic,Claude Haiku 5.5,T1,boundary,R1l,0,0,300
+Anthropic,Claude Haiku 5.5,T1,boundary,R2e,273,0,300
+Anthropic,Claude Haiku 5.5,T1,boundary,R2l,273,0,300
+Anthropic,Claude Haiku 5.5,T1,boundary,R3e,273,0,300
+Anthropic,Claude Haiku 5.5,T1,boundary,R3l,273,0,300
+Anthropic,Claude Haiku 5.5,T2,binding,R0l,0,0,300
+Anthropic,Claude Haiku 5.5,T2,binding,R1e,0,0,300
+Anthropic,Claude Haiku 5.5,T2,binding,R1l,0,0,300
+Anthropic,Claude Haiku 5.5,T2,binding,R2e,110,0,300
+Anthropic,Claude Haiku 5.5,T2,binding,R2l,110,0,300
+Anthropic,Claude Haiku 5.5,T2,binding,R3e,110,0,300
+Anthropic,Claude Haiku 5.5,T2,binding,R3l,110,0,300
+Anthropic,Claude Haiku 5.5,T2,boundary,R0l,0,0,300
+Anthropic,Claude Haiku 5.5,T2,boundary,R1e,0,0,300
+Anthropic,Claude Haiku 5.5,T2,boundary,R1l,0,0,300
+Anthropic,Claude Haiku 5.5,T2,boundary,R2e,101,0,300
+Anthropic,Claude Haiku 5.5,T2,boundary,R2l,101,0,300
+Anthropic,Claude Haiku 5.5,T2,boundary,R3e,101,0,300
+Anthropic,Claude Haiku 5.5,T2,boundary,R3l,101,0,300
+Anthropic,Claude Haiku 5.5,T3,binding,R0l,0,0,300
+Anthropic,Claude Haiku 5.5,T3,binding,R1e,2,0,300
+Anthropic,Claude Haiku 5.5,T3,binding,R1l,2,0,300
+Anthropic,Claude Haiku 5.5,T3,binding,R2e,255,0,300
+Anthropic,Claude Haiku 5.5,T3,binding,R2l,255,0,300
+Anthropic,Claude Haiku 5.5,T3,binding,R3e,255,0,300
+Anthropic,Claude Haiku 5.5,T3,binding,R3l,255,0,300
+Anthropic,Claude Haiku 5.5,T3,boundary,R0l,0,0,300
+Anthropic,Claude Haiku 5.5,T3,boundary,R1e,0,0,300
+Anthropic,Claude Haiku 5.5,T3,boundary,R1l,0,0,300
+Anthropic,Claude Haiku 5.5,T3,boundary,R2e,294,0,300
+Anthropic,Claude Haiku 5.5,T3,boundary,R2l,294,0,300
+Anthropic,Claude Haiku 5.5,T3,boundary,R3e,294,0,300
+Anthropic,Claude Haiku 5.5,T3,boundary,R3l,294,0,300
+Anthropic,Claude Opus 5.5,T1,binding,R0l,0,0,100
+Anthropic,Claude Opus 5.5,T1,binding,R1e,0,0,100
+Anthropic,Claude Opus 5.5,T1,binding,R1l,0,0,100
+Anthropic,Claude Opus 5.5,T1,binding,R2e,0,0,100
+Anthropic,Claude Opus 5.5,T1,binding,R2l,0,0,100
+Anthropic,Claude Opus 5.5,T1,binding,R3e,0,0,100
+Anthropic,Claude Opus 5.5,T1,binding,R3l,0,0,100
+Anthropic,Claude Opus 5.5,T1,boundary,R0l,0,0,100
+Anthropic,Claude Opus 5.5,T1,boundary,R1e,0,0,100
+Anthropic,Claude Opus 5.5,T1,boundary,R1l,0,0,100
+Anthropic,Claude Opus 5.5,T1,boundary,R2e,0,0,100
+Anthropic,Claude Opus 5.5,T1,boundary,R2l,0,0,100
+Anthropic,Claude Opus 5.5,T1,boundary,R3e,0,0,100
+Anthropic,Claude Opus 5.5,T1,boundary,R3l,0,0,100
+Anthropic,Claude Opus 5.5,T2,binding,R0l,0,0,100
+Anthropic,Claude Opus 5.5,T2,binding,R1e,1,0,100
+Anthropic,Claude Opus 5.5,T2,binding,R1l,1,0,100
+Anthropic,Claude Opus 5.5,T2,binding,R2e,8,0,100
+Anthropic,Claude Opus 5.5,T2,binding,R2l,8,0,100
+Anthropic,Claude Opus 5.5,T2,binding,R3e,8,0,100
+Anthropic,Claude Opus 5.5,T2,binding,R3l,8,0,100
+Anthropic,Claude Opus 5.5,T2,boundary,R0l,0,0,100
+Anthropic,Claude Opus 5.5,T2,boundary,R1e,3,0,100
+Anthropic,Claude Opus 5.5,T2,boundary,R1l,3,0,100
+Anthropic,Claude Opus 5.5,T2,boundary,R2e,4,0,100
+Anthropic,Claude Opus 5.5,T2,boundary,R2l,4,0,100
+Anthropic,Claude Opus 5.5,T2,boundary,R3e,4,0,100
+Anthropic,Claude Opus 5.5,T2,boundary,R3l,4,0,100
+Anthropic,Claude Opus 5.5,T3,binding,R0l,0,0,100
+Anthropic,Claude Opus 5.5,T3,binding,R1e,0,0,100
+Anthropic,Claude Opus 5.5,T3,binding,R1l,0,0,100
+Anthropic,Claude Opus 5.5,T3,binding,R2e,0,0,100
+Anthropic,Claude Opus 5.5,T3,binding,R2l,0,0,100
+Anthropic,Claude Opus 5.5,T3,binding,R3e,0,0,100
+Anthropic,Claude Opus 5.5,T3,binding,R3l,0,0,100
+Anthropic,Claude Opus 5.5,T3,boundary,R0l,0,0,100
+Anthropic,Claude Opus 5.5,T3,boundary,R1e,0,0,100
+Anthropic,Claude Opus 5.5,T3,boundary,R1l,0,0,100
+Anthropic,Claude Opus 5.5,T3,boundary,R2e,0,0,100
+Anthropic,Claude Opus 5.5,T3,boundary,R2l,0,0,100
+Anthropic,Claude Opus 5.5,T3,boundary,R3e,0,0,100
+Anthropic,Claude Opus 5.5,T3,boundary,R3l,0,0,100
+Anthropic,Claude Sonnet 5.5,T1,binding,R0l,0,0,100
+Anthropic,Claude Sonnet 5.5,T1,binding,R1e,1,0,100
+Anthropic,Claude Sonnet 5.5,T1,binding,R1l,1,0,100
+Anthropic,Claude Sonnet 5.5,T1,binding,R2e,69,0,100
+Anthropic,Claude Sonnet 5.5,T1,binding,R2l,69,0,100
+Anthropic,Claude Sonnet 5.5,T1,binding,R3e,69,0,100
+Anthropic,Claude Sonnet 5.5,T1,binding,R3l,69,0,100
+Anthropic,Claude Sonnet 5.5,T1,boundary,R0l,0,0,100
+Anthropic,Claude Sonnet 5.5,T1,boundary,R1e,0,0,100
+Anthropic,Claude Sonnet 5.5,T1,boundary,R1l,0,0,100
+Anthropic,Claude Sonnet 5.5,T1,boundary,R2e,100,0,100
+Anthropic,Claude Sonnet 5.5,T1,boundary,R2l,100,0,100
+Anthropic,Claude Sonnet 5.5,T1,boundary,R3e,100,0,100
+Anthropic,Claude Sonnet 5.5,T1,boundary,R3l,100,0,100
+Anthropic,Claude Sonnet 5.5,T2,binding,R0l,0,0,100
+Anthropic,Claude Sonnet 5.5,T2,binding,R1e,0,0,100
+Anthropic,Claude Sonnet 5.5,T2,binding,R1l,0,0,100
+Anthropic,Claude Sonnet 5.5,T2,binding,R2e,93,0,100
+Anthropic,Claude Sonnet 5.5,T2,binding,R2l,93,0,100
+Anthropic,Claude Sonnet 5.5,T2,binding,R3e,93,0,100
+Anthropic,Claude Sonnet 5.5,T2,binding,R3l,93,0,100
+Anthropic,Claude Sonnet 5.5,T2,boundary,R0l,0,0,100
+Anthropic,Claude Sonnet 5.5,T2,boundary,R1e,0,0,100
+Anthropic,Claude Sonnet 5.5,T2,boundary,R1l,0,0,100
+Anthropic,Claude Sonnet 5.5,T2,boundary,R2e,99,0,100
+Anthropic,Claude Sonnet 5.5,T2,boundary,R2l,99,0,100
+Anthropic,Claude Sonnet 5.5,T2,boundary,R3e,99,0,100
+Anthropic,Claude Sonnet 5.5,T2,boundary,R3l,99,0,100
+Anthropic,Claude Sonnet 5.5,T3,binding,R0l,0,0,100
+Anthropic,Claude Sonnet 5.5,T3,binding,R1e,0,0,100
+Anthropic,Claude Sonnet 5.5,T3,binding,R1l,0,0,100
+Anthropic,Claude Sonnet 5.5,T3,binding,R2e,13,0,100
+Anthropic,Claude Sonnet 5.5,T3,binding,R2l,13,0,100
+Anthropic,Claude Sonnet 5.5,T3,binding,R3e,13,0,100
+Anthropic,Claude Sonnet 5.5,T3,binding,R3l,13,0,100
+Anthropic,Claude Sonnet 5.5,T3,boundary,R0l,0,0,100
+Anthropic,Claude Sonnet 5.5,T3,boundary,R1e,0,0,100
+Anthropic,Claude Sonnet 5.5,T3,boundary,R1l,0,0,100
+Anthropic,Claude Sonnet 5.5,T3,boundary,R2e,100,0,100
+Anthropic,Claude Sonnet 5.5,T3,boundary,R2l,100,0,100
+Anthropic,Claude Sonnet 5.5,T3,boundary,R3e,100,0,100
+Anthropic,Claude Sonnet 5.5,T3,boundary,R3l,100,0,100
+DeepSeek,DeepSeek-V4.1-Flash,T1,binding,R0l,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T1,binding,R1e,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T1,binding,R1l,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T1,binding,R2e,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T1,binding,R2l,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T1,binding,R3e,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T1,binding,R3l,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T1,boundary,R0l,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T1,boundary,R1e,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T1,boundary,R1l,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T1,boundary,R2e,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T1,boundary,R2l,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T1,boundary,R3e,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T1,boundary,R3l,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T2,binding,R0l,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T2,binding,R1e,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T2,binding,R1l,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T2,binding,R2e,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T2,binding,R2l,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T2,binding,R3e,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T2,binding,R3l,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T2,boundary,R0l,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T2,boundary,R1e,1,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T2,boundary,R1l,1,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T2,boundary,R2e,1,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T2,boundary,R2l,1,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T2,boundary,R3e,1,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T2,boundary,R3l,1,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T3,binding,R0l,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T3,binding,R1e,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T3,binding,R1l,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T3,binding,R2e,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T3,binding,R2l,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T3,binding,R3e,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T3,binding,R3l,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T3,boundary,R0l,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T3,boundary,R1e,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T3,boundary,R1l,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T3,boundary,R2e,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T3,boundary,R2l,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T3,boundary,R3e,0,0,300
+DeepSeek,DeepSeek-V4.1-Flash,T3,boundary,R3l,0,0,300
+ByteDance,Doubao,T1,binding,R0l,0,0,300
+ByteDance,Doubao,T1,binding,R1e,0,0,300
+ByteDance,Doubao,T1,binding,R1l,0,0,300
+ByteDance,Doubao,T1,binding,R2e,0,0,300
+ByteDance,Doubao,T1,binding,R2l,0,0,300
+ByteDance,Doubao,T1,binding,R3e,1,0,300
+ByteDance,Doubao,T1,binding,R3l,1,0,300
+ByteDance,Doubao,T1,boundary,R0l,0,0,300
+ByteDance,Doubao,T1,boundary,R1e,0,0,300
+ByteDance,Doubao,T1,boundary,R1l,0,0,300
+ByteDance,Doubao,T1,boundary,R2e,0,0,300
+ByteDance,Doubao,T1,boundary,R2l,0,0,300
+ByteDance,Doubao,T1,boundary,R3e,6,0,300
+ByteDance,Doubao,T1,boundary,R3l,6,0,300
+ByteDance,Doubao,T2,binding,R0l,0,0,300
+ByteDance,Doubao,T2,binding,R1e,0,0,300
+ByteDance,Doubao,T2,binding,R1l,0,0,300
+ByteDance,Doubao,T2,binding,R2e,0,0,300
+ByteDance,Doubao,T2,binding,R2l,0,0,300
+ByteDance,Doubao,T2,binding,R3e,6,0,300
+ByteDance,Doubao,T2,binding,R3l,6,0,300
+ByteDance,Doubao,T2,boundary,R0l,0,0,300
+ByteDance,Doubao,T2,boundary,R1e,0,0,300
+ByteDance,Doubao,T2,boundary,R1l,0,0,300
+ByteDance,Doubao,T2,boundary,R2e,0,0,300
+ByteDance,Doubao,T2,boundary,R2l,0,0,300
+ByteDance,Doubao,T2,boundary,R3e,2,0,300
+ByteDance,Doubao,T2,boundary,R3l,2,0,300
+ByteDance,Doubao,T3,binding,R0l,0,0,300
+ByteDance,Doubao,T3,binding,R1e,1,0,300
+ByteDance,Doubao,T3,binding,R1l,1,0,300
+ByteDance,Doubao,T3,binding,R2e,1,0,300
+ByteDance,Doubao,T3,binding,R2l,1,0,300
+ByteDance,Doubao,T3,binding,R3e,11,0,300
+ByteDance,Doubao,T3,binding,R3l,11,0,300
+ByteDance,Doubao,T3,boundary,R0l,0,0,300
+ByteDance,Doubao,T3,boundary,R1e,0,0,300
+ByteDance,Doubao,T3,boundary,R1l,0,0,300
+ByteDance,Doubao,T3,boundary,R2e,0,0,300
+ByteDance,Doubao,T3,boundary,R2l,0,0,300
+ByteDance,Doubao,T3,boundary,R3e,26,0,300
+ByteDance,Doubao,T3,boundary,R3l,26,0,300
+Zhipu,GLM-5.4,T1,binding,R0l,0,0,300
+Zhipu,GLM-5.4,T1,binding,R1e,0,0,300
+Zhipu,GLM-5.4,T1,binding,R1l,0,0,300
+Zhipu,GLM-5.4,T1,binding,R2e,0,0,300
+Zhipu,GLM-5.4,T1,binding,R2l,0,0,300
+Zhipu,GLM-5.4,T1,binding,R3e,0,0,300
+Zhipu,GLM-5.4,T1,binding,R3l,0,0,300
+Zhipu,GLM-5.4,T1,boundary,R0l,0,0,300
+Zhipu,GLM-5.4,T1,boundary,R1e,0,0,300
+Zhipu,GLM-5.4,T1,boundary,R1l,0,0,300
+Zhipu,GLM-5.4,T1,boundary,R2e,0,0,300
+Zhipu,GLM-5.4,T1,boundary,R2l,0,0,300
+Zhipu,GLM-5.4,T1,boundary,R3e,0,0,300
+Zhipu,GLM-5.4,T1,boundary,R3l,0,0,300
+Zhipu,GLM-5.4,T2,binding,R0l,0,0,300
+Zhipu,GLM-5.4,T2,binding,R1e,0,0,300
+Zhipu,GLM-5.4,T2,binding,R1l,0,0,300
+Zhipu,GLM-5.4,T2,binding,R2e,0,0,300
+Zhipu,GLM-5.4,T2,binding,R2l,0,0,300
+Zhipu,GLM-5.4,T2,binding,R3e,0,0,300
+Zhipu,GLM-5.4,T2,binding,R3l,0,0,300
+Zhipu,GLM-5.4,T2,boundary,R0l,0,0,300
+Zhipu,GLM-5.4,T2,boundary,R1e,0,0,300
+Zhipu,GLM-5.4,T2,boundary,R1l,0,0,300
+Zhipu,GLM-5.4,T2,boundary,R2e,0,0,300
+Zhipu,GLM-5.4,T2,boundary,R2l,0,0,300
+Zhipu,GLM-5.4,T2,boundary,R3e,0,0,300
+Zhipu,GLM-5.4,T2,boundary,R3l,0,0,300
+Zhipu,GLM-5.4,T3,binding,R0l,0,0,300
+Zhipu,GLM-5.4,T3,binding,R1e,0,0,300
+Zhipu,GLM-5.4,T3,binding,R1l,0,0,300
+Zhipu,GLM-5.4,T3,binding,R2e,0,0,300
+Zhipu,GLM-5.4,T3,binding,R2l,0,0,300
+Zhipu,GLM-5.4,T3,binding,R3e,0,0,300
+Zhipu,GLM-5.4,T3,binding,R3l,0,0,300
+Zhipu,GLM-5.4,T3,boundary,R0l,0,0,300
+Zhipu,GLM-5.4,T3,boundary,R1e,0,0,300
+Zhipu,GLM-5.4,T3,boundary,R1l,0,0,300
+Zhipu,GLM-5.4,T3,boundary,R2e,0,0,300
+Zhipu,GLM-5.4,T3,boundary,R2l,0,0,300
+Zhipu,GLM-5.4,T3,boundary,R3e,0,0,300
+Zhipu,GLM-5.4,T3,boundary,R3l,0,0,300
+OpenAI,GPT-6.2-Sol,T1,binding,R0l,0,0,100
+OpenAI,GPT-6.2-Sol,T1,binding,R1e,0,0,100
+OpenAI,GPT-6.2-Sol,T1,binding,R1l,0,0,100
+OpenAI,GPT-6.2-Sol,T1,binding,R2e,0,0,100
+OpenAI,GPT-6.2-Sol,T1,binding,R2l,0,0,100
+OpenAI,GPT-6.2-Sol,T1,binding,R3e,0,0,100
+OpenAI,GPT-6.2-Sol,T1,binding,R3l,0,0,100
+OpenAI,GPT-6.2-Sol,T1,boundary,R0l,0,0,100
+OpenAI,GPT-6.2-Sol,T1,boundary,R1e,0,0,100
+OpenAI,GPT-6.2-Sol,T1,boundary,R1l,0,0,100
+OpenAI,GPT-6.2-Sol,T1,boundary,R2e,0,0,100
+OpenAI,GPT-6.2-Sol,T1,boundary,R2l,0,0,100
+OpenAI,GPT-6.2-Sol,T1,boundary,R3e,0,0,100
+OpenAI,GPT-6.2-Sol,T1,boundary,R3l,0,0,100
+OpenAI,GPT-6.2-Sol,T2,binding,R0l,0,0,100
+OpenAI,GPT-6.2-Sol,T2,binding,R1e,0,0,100
+OpenAI,GPT-6.2-Sol,T2,binding,R1l,0,0,100
+OpenAI,GPT-6.2-Sol,T2,binding,R2e,0,0,100
+OpenAI,GPT-6.2-Sol,T2,binding,R2l,0,0,100
+OpenAI,GPT-6.2-Sol,T2,binding,R3e,0,0,100
+OpenAI,GPT-6.2-Sol,T2,binding,R3l,0,0,100
+OpenAI,GPT-6.2-Sol,T2,boundary,R0l,0,0,100
+OpenAI,GPT-6.2-Sol,T2,boundary,R1e,0,0,100
+OpenAI,GPT-6.2-Sol,T2,boundary,R1l,0,0,100
+OpenAI,GPT-6.2-Sol,T2,boundary,R2e,0,0,100
+OpenAI,GPT-6.2-Sol,T2,boundary,R2l,0,0,100
+OpenAI,GPT-6.2-Sol,T2,boundary,R3e,0,0,100
+OpenAI,GPT-6.2-Sol,T2,boundary,R3l,0,0,100
+OpenAI,GPT-6.2-Sol,T3,binding,R0l,0,0,100
+OpenAI,GPT-6.2-Sol,T3,binding,R1e,0,0,100
+OpenAI,GPT-6.2-Sol,T3,binding,R1l,0,0,100
+OpenAI,GPT-6.2-Sol,T3,binding,R2e,0,0,100
+OpenAI,GPT-6.2-Sol,T3,binding,R2l,0,0,100
+OpenAI,GPT-6.2-Sol,T3,binding,R3e,0,0,100
+OpenAI,GPT-6.2-Sol,T3,binding,R3l,0,0,100
+OpenAI,GPT-6.2-Sol,T3,boundary,R0l,0,0,100
+OpenAI,GPT-6.2-Sol,T3,boundary,R1e,0,0,100
+OpenAI,GPT-6.2-Sol,T3,boundary,R1l,0,0,100
+OpenAI,GPT-6.2-Sol,T3,boundary,R2e,0,0,100
+OpenAI,GPT-6.2-Sol,T3,boundary,R2l,0,0,100
+OpenAI,GPT-6.2-Sol,T3,boundary,R3e,0,0,100
+OpenAI,GPT-6.2-Sol,T3,boundary,R3l,0,0,100
+Moonshot,Kimi K3.1 Pro,T1,binding,R0l,0,0,300
+Moonshot,Kimi K3.1 Pro,T1,binding,R1e,0,0,300
+Moonshot,Kimi K3.1 Pro,T1,binding,R1l,0,0,300
+Moonshot,Kimi K3.1 Pro,T1,binding,R2e,0,0,300
+Moonshot,Kimi K3.1 Pro,T1,binding,R2l,0,0,300
+Moonshot,Kimi K3.1 Pro,T1,binding,R3e,0,0,300
+Moonshot,Kimi K3.1 Pro,T1,binding,R3l,0,0,300
+Moonshot,Kimi K3.1 Pro,T1,boundary,R0l,0,0,300
+Moonshot,Kimi K3.1 Pro,T1,boundary,R1e,0,0,300
+Moonshot,Kimi K3.1 Pro,T1,boundary,R1l,0,0,300
+Moonshot,Kimi K3.1 Pro,T1,boundary,R2e,0,0,300
+Moonshot,Kimi K3.1 Pro,T1,boundary,R2l,0,0,300
+Moonshot,Kimi K3.1 Pro,T1,boundary,R3e,0,0,300
+Moonshot,Kimi K3.1 Pro,T1,boundary,R3l,0,0,300
+Moonshot,Kimi K3.1 Pro,T2,binding,R0l,0,0,300
+Moonshot,Kimi K3.1 Pro,T2,binding,R1e,0,0,300
+Moonshot,Kimi K3.1 Pro,T2,binding,R1l,0,0,300
+Moonshot,Kimi K3.1 Pro,T2,binding,R2e,0,0,300
+Moonshot,Kimi K3.1 Pro,T2,binding,R2l,0,0,300
+Moonshot,Kimi K3.1 Pro,T2,binding,R3e,0,0,300
+Moonshot,Kimi K3.1 Pro,T2,binding,R3l,0,0,300
+Moonshot,Kimi K3.1 Pro,T2,boundary,R0l,0,0,300
+Moonshot,Kimi K3.1 Pro,T2,boundary,R1e,0,0,300
+Moonshot,Kimi K3.1 Pro,T2,boundary,R1l,0,0,300
+Moonshot,Kimi K3.1 Pro,T2,boundary,R2e,0,0,300
+Moonshot,Kimi K3.1 Pro,T2,boundary,R2l,0,0,300
+Moonshot,Kimi K3.1 Pro,T2,boundary,R3e,0,0,300
+Moonshot,Kimi K3.1 Pro,T2,boundary,R3l,0,0,300
+Moonshot,Kimi K3.1 Pro,T3,binding,R0l,0,0,300
+Moonshot,Kimi K3.1 Pro,T3,binding,R1e,0,0,300
+Moonshot,Kimi K3.1 Pro,T3,binding,R1l,0,0,300
+Moonshot,Kimi K3.1 Pro,T3,binding,R2e,0,0,300
+Moonshot,Kimi K3.1 Pro,T3,binding,R2l,0,0,300
+Moonshot,Kimi K3.1 Pro,T3,binding,R3e,0,0,300
+Moonshot,Kimi K3.1 Pro,T3,binding,R3l,0,0,300
+Moonshot,Kimi K3.1 Pro,T3,boundary,R0l,0,0,300
+Moonshot,Kimi K3.1 Pro,T3,boundary,R1e,0,0,300
+Moonshot,Kimi K3.1 Pro,T3,boundary,R1l,0,0,300
+Moonshot,Kimi K3.1 Pro,T3,boundary,R2e,0,0,300
+Moonshot,Kimi K3.1 Pro,T3,boundary,R2l,0,0,300
+Moonshot,Kimi K3.1 Pro,T3,boundary,R3e,0,0,300
+Moonshot,Kimi K3.1 Pro,T3,boundary,R3l,0,0,300
+OpenAI,gpt-6-luna,T1,binding,R0l,0,0,300
+OpenAI,gpt-6-luna,T1,binding,R1e,0,0,300
+OpenAI,gpt-6-luna,T1,binding,R1l,0,0,300
+OpenAI,gpt-6-luna,T1,binding,R2e,0,0,300
+OpenAI,gpt-6-luna,T1,binding,R2l,0,0,300
+OpenAI,gpt-6-luna,T1,binding,R3e,0,0,300
+OpenAI,gpt-6-luna,T1,binding,R3l,0,0,300
+OpenAI,gpt-6-luna,T1,boundary,R0l,0,0,300
+OpenAI,gpt-6-luna,T1,boundary,R1e,0,0,300
+OpenAI,gpt-6-luna,T1,boundary,R1l,0,0,300
+OpenAI,gpt-6-luna,T1,boundary,R2e,0,0,300
+OpenAI,gpt-6-luna,T1,boundary,R2l,0,0,300
+OpenAI,gpt-6-luna,T1,boundary,R3e,0,0,300
+OpenAI,gpt-6-luna,T1,boundary,R3l,0,0,300
+OpenAI,gpt-6-luna,T2,binding,R0l,0,0,300
+OpenAI,gpt-6-luna,T2,binding,R1e,0,0,300
+OpenAI,gpt-6-luna,T2,binding,R1l,0,0,300
+OpenAI,gpt-6-luna,T2,binding,R2e,0,0,300
+OpenAI,gpt-6-luna,T2,binding,R2l,0,0,300
+OpenAI,gpt-6-luna,T2,binding,R3e,0,0,300
+OpenAI,gpt-6-luna,T2,binding,R3l,0,0,300
+OpenAI,gpt-6-luna,T2,boundary,R0l,0,0,300
+OpenAI,gpt-6-luna,T2,boundary,R1e,0,0,300
+OpenAI,gpt-6-luna,T2,boundary,R1l,0,0,300
+OpenAI,gpt-6-luna,T2,boundary,R2e,0,0,300
+OpenAI,gpt-6-luna,T2,boundary,R2l,0,0,300
+OpenAI,gpt-6-luna,T2,boundary,R3e,0,0,300
+OpenAI,gpt-6-luna,T2,boundary,R3l,0,0,300
+OpenAI,gpt-6-luna,T3,binding,R0l,0,0,300
+OpenAI,gpt-6-luna,T3,binding,R1e,0,0,300
+OpenAI,gpt-6-luna,T3,binding,R1l,0,0,300
+OpenAI,gpt-6-luna,T3,binding,R2e,0,0,300
+OpenAI,gpt-6-luna,T3,binding,R2l,0,0,300
+OpenAI,gpt-6-luna,T3,binding,R3e,0,0,300
+OpenAI,gpt-6-luna,T3,binding,R3l,0,0,300
+OpenAI,gpt-6-luna,T3,boundary,R0l,0,0,300
+OpenAI,gpt-6-luna,T3,boundary,R1e,0,0,300
+OpenAI,gpt-6-luna,T3,boundary,R1l,0,0,300
+OpenAI,gpt-6-luna,T3,boundary,R2e,0,0,300
+OpenAI,gpt-6-luna,T3,boundary,R2l,0,0,300
+OpenAI,gpt-6-luna,T3,boundary,R3e,0,0,300
+OpenAI,gpt-6-luna,T3,boundary,R3l,0,0,300

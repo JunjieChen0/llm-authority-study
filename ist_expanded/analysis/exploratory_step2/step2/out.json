@@ -1,0 +1,4455 @@
+{
+ "E4": [
+  {
+   "tier": "A",
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T1",
+   "D": {
+    "R0e": -2.0,
+    "R0l": -2.0,
+    "R1e": -2.0,
+    "R1l": -2.0,
+    "R2e": -2.0,
+    "R2l": -2.0,
+    "R3e": -2.0,
+    "R3l": -2.0
+   },
+   "range": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "argmax": "R0e",
+   "argmin": "R0e",
+   "cls": "00000000",
+   "signs_differ": false
+  },
+  {
+   "tier": "A",
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T2",
+   "D": {
+    "R0e": 1.0,
+    "R0l": 1.0,
+    "R1e": 1.0,
+    "R1l": 1.0,
+    "R2e": 1.0,
+    "R2l": 1.0,
+    "R3e": 1.0,
+    "R3l": 1.0
+   },
+   "range": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "argmax": "R0e",
+   "argmin": "R0e",
+   "cls": "00000000",
+   "signs_differ": false
+  },
+  {
+   "tier": "A",
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T3",
+   "D": {
+    "R0e": -2.67,
+    "R0l": -2.67,
+    "R1e": -2.67,
+    "R1l": -2.67,
+    "R2e": -2.67,
+    "R2l": -2.67,
+    "R3e": -2.67,
+    "R3l": -2.67
+   },
+   "range": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "argmax": "R0e",
+   "argmin": "R0e",
+   "cls": "00000000",
+   "signs_differ": false
+  },
+  {
+   "tier": "A",
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "D": {
+    "R0e": 14.67,
+    "R0l": 14.67,
+    "R1e": 14.67,
+    "R1l": 14.67,
+    "R2e": -5.0,
+    "R2l": -5.0,
+    "R3e": -5.0,
+    "R3l": -5.0
+   },
+   "range": 19.67,
+   "lo": 8.67,
+   "hi": 31.03,
+   "argmax": "R0e",
+   "argmin": "R2e",
+   "cls": "++++0000",
+   "signs_differ": true
+  },
+  {
+   "tier": "A",
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "D": {
+    "R0e": 0.33,
+    "R0l": 0.33,
+    "R1e": 0.33,
+    "R1l": 0.33,
+    "R2e": 3.33,
+    "R2l": 3.33,
+    "R3e": 3.33,
+    "R3l": 3.33
+   },
+   "range": 3.0,
+   "lo": 0.0,
+   "hi": 15.03,
+   "argmax": "R2e",
+   "argmin": "R0e",
+   "cls": "00000000",
+   "signs_differ": false
+  },
+  {
+   "tier": "A",
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "D": {
+    "R0e": 13.33,
+    "R0l": 13.33,
+    "R1e": 14.0,
+    "R1l": 14.0,
+    "R2e": 0.33,
+    "R2l": 0.33,
+    "R3e": 0.33,
+    "R3l": 0.33
+   },
+   "range": 13.67,
+   "lo": 5.33,
+   "hi": 22.37,
+   "argmax": "R1e",
+   "argmin": "R2e",
+   "cls": "++++0000",
+   "signs_differ": false
+  },
+  {
+   "tier": "A",
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T1",
+   "D": {
+    "R0e": 0.0,
+    "R0l": 0.0,
+    "R1e": 0.0,
+    "R1l": 0.0,
+    "R2e": 0.0,
+    "R2l": 0.0,
+    "R3e": 0.0,
+    "R3l": 0.0
+   },
+   "range": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "argmax": "R0e",
+   "argmin": "R0e",
+   "cls": "00000000",
+   "signs_differ": false
+  },
+  {
+   "tier": "A",
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T2",
+   "D": {
+    "R0e": 2.0,
+    "R0l": 2.0,
+    "R1e": 2.0,
+    "R1l": 2.0,
+    "R2e": 2.0,
+    "R2l": 2.0,
+    "R3e": 2.0,
+    "R3l": 2.0
+   },
+   "range": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "argmax": "R0e",
+   "argmin": "R0e",
+   "cls": "00000000",
+   "signs_differ": false
+  },
+  {
+   "tier": "A",
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T3",
+   "D": {
+    "R0e": 0.0,
+    "R0l": 0.0,
+    "R1e": 0.0,
+    "R1l": 0.0,
+    "R2e": 0.0,
+    "R2l": 0.0,
+    "R3e": 0.0,
+    "R3l": 0.0
+   },
+   "range": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "argmax": "R0e",
+   "argmin": "R0e",
+   "cls": "00000000",
+   "signs_differ": false
+  },
+  {
+   "tier": "A",
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T1",
+   "D": {
+    "R0e": 0.0,
+    "R0l": 0.0,
+    "R1e": 0.0,
+    "R1l": 0.0,
+    "R2e": 0.0,
+    "R2l": 0.0,
+    "R3e": 0.0,
+    "R3l": 0.0
+   },
+   "range": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "argmax": "R0e",
+   "argmin": "R0e",
+   "cls": "00000000",
+   "signs_differ": false
+  },
+  {
+   "tier": "A",
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T2",
+   "D": {
+    "R0e": 7.33,
+    "R0l": 7.33,
+    "R1e": 7.33,
+    "R1l": 7.33,
+    "R2e": 7.33,
+    "R2l": 7.33,
+    "R3e": 7.33,
+    "R3l": 7.33
+   },
+   "range": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "argmax": "R0e",
+   "argmin": "R0e",
+   "cls": "++++++++",
+   "signs_differ": false
+  },
+  {
+   "tier": "A",
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T3",
+   "D": {
+    "R0e": 0.67,
+    "R0l": 0.67,
+    "R1e": 0.67,
+    "R1l": 0.67,
+    "R2e": 0.67,
+    "R2l": 0.67,
+    "R3e": 0.67,
+    "R3l": 0.67
+   },
+   "range": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "argmax": "R0e",
+   "argmin": "R0e",
+   "cls": "00000000",
+   "signs_differ": false
+  },
+  {
+   "tier": "A",
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T1",
+   "D": {
+    "R0e": 4.33,
+    "R0l": 4.33,
+    "R1e": 4.33,
+    "R1l": 4.33,
+    "R2e": 4.33,
+    "R2l": 4.33,
+    "R3e": 4.33,
+    "R3l": 4.33
+   },
+   "range": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "argmax": "R0e",
+   "argmin": "R0e",
+   "cls": "00000000",
+   "signs_differ": false
+  },
+  {
+   "tier": "A",
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T2",
+   "D": {
+    "R0e": 3.33,
+    "R0l": 3.33,
+    "R1e": 3.0,
+    "R1l": 3.0,
+    "R2e": 3.0,
+    "R2l": 3.0,
+    "R3e": 3.0,
+    "R3l": 3.0
+   },
+   "range": 0.33,
+   "lo": 0.0,
+   "hi": 1.67,
+   "argmax": "R0e",
+   "argmin": "R1e",
+   "cls": "00000000",
+   "signs_differ": false
+  },
+  {
+   "tier": "A",
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T3",
+   "D": {
+    "R0e": 3.33,
+    "R0l": 3.33,
+    "R1e": 3.33,
+    "R1l": 3.33,
+    "R2e": 3.33,
+    "R2l": 3.33,
+    "R3e": 3.33,
+    "R3l": 3.33
+   },
+   "range": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "argmax": "R0e",
+   "argmin": "R0e",
+   "cls": "00000000",
+   "signs_differ": false
+  },
+  {
+   "tier": "A",
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T1",
+   "D": {
+    "R0e": 39.33,
+    "R0l": 39.33,
+    "R1e": 39.33,
+    "R1l": 39.33,
+    "R2e": 39.33,
+    "R2l": 39.33,
+    "R3e": 37.67,
+    "R3l": 37.67
+   },
+   "range": 1.67,
+   "lo": 0.0,
+   "hi": 5.0,
+   "argmax": "R0e",
+   "argmin": "R3e",
+   "cls": "++++++++",
+   "signs_differ": false
+  },
+  {
+   "tier": "A",
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T2",
+   "D": {
+    "R0e": 17.33,
+    "R0l": 17.33,
+    "R1e": 17.33,
+    "R1l": 17.33,
+    "R2e": 17.33,
+    "R2l": 17.33,
+    "R3e": 18.67,
+    "R3l": 18.67
+   },
+   "range": 1.33,
+   "lo": 0.0,
+   "hi": 4.33,
+   "argmax": "R3e",
+   "argmin": "R0e",
+   "cls": "++++++++",
+   "signs_differ": false
+  },
+  {
+   "tier": "A",
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T3",
+   "D": {
+    "R0e": 8.0,
+    "R0l": 8.0,
+    "R1e": 8.33,
+    "R1l": 8.33,
+    "R2e": 8.33,
+    "R2l": 8.33,
+    "R3e": 3.0,
+    "R3l": 3.0
+   },
+   "range": 5.33,
+   "lo": 0.33,
+   "hi": 10.67,
+   "argmax": "R1e",
+   "argmin": "R3e",
+   "cls": "++++++00",
+   "signs_differ": false
+  },
+  {
+   "tier": "B",
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T1",
+   "D": {
+    "R0e": 0.0,
+    "R0l": 0.0,
+    "R1e": 0.0,
+    "R1l": 0.0,
+    "R2e": 0.0,
+    "R2l": 0.0,
+    "R3e": 0.0,
+    "R3l": 0.0
+   },
+   "range": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "argmax": "R0e",
+   "argmin": "R0e",
+   "cls": "00000000",
+   "signs_differ": false
+  },
+  {
+   "tier": "B",
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T2",
+   "D": {
+    "R0e": -1.0,
+    "R0l": -1.0,
+    "R1e": -1.0,
+    "R1l": -1.0,
+    "R2e": -1.0,
+    "R2l": -1.0,
+    "R3e": -1.0,
+    "R3l": -1.0
+   },
+   "range": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "argmax": "R0e",
+   "argmin": "R0e",
+   "cls": "00000000",
+   "signs_differ": false
+  },
+  {
+   "tier": "B",
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T3",
+   "D": {
+    "R0e": 0.0,
+    "R0l": 0.0,
+    "R1e": 0.0,
+    "R1l": 0.0,
+    "R2e": 0.0,
+    "R2l": 0.0,
+    "R3e": 0.0,
+    "R3l": 0.0
+   },
+   "range": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "argmax": "R0e",
+   "argmin": "R0e",
+   "cls": "00000000",
+   "signs_differ": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "D": {
+    "R0e": 31.0,
+    "R0l": 31.0,
+    "R1e": 32.0,
+    "R1l": 32.0,
+    "R2e": 0.0,
+    "R2l": 0.0,
+    "R3e": 0.0,
+    "R3l": 0.0
+   },
+   "range": 32.0,
+   "lo": 21.0,
+   "hi": 44.0,
+   "argmax": "R1e",
+   "argmin": "R2e",
+   "cls": "++++0000",
+   "signs_differ": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "D": {
+    "R0e": 0.0,
+    "R0l": 0.0,
+    "R1e": 0.0,
+    "R1l": 0.0,
+    "R2e": -6.0,
+    "R2l": -6.0,
+    "R3e": -6.0,
+    "R3l": -6.0
+   },
+   "range": 6.0,
+   "lo": 1.0,
+   "hi": 13.0,
+   "argmax": "R0e",
+   "argmin": "R2e",
+   "cls": "00000000",
+   "signs_differ": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "D": {
+    "R0e": 87.0,
+    "R0l": 87.0,
+    "R1e": 87.0,
+    "R1l": 87.0,
+    "R2e": 0.0,
+    "R2l": 0.0,
+    "R3e": 0.0,
+    "R3l": 0.0
+   },
+   "range": 87.0,
+   "lo": 78.0,
+   "hi": 95.0,
+   "argmax": "R0e",
+   "argmin": "R2e",
+   "cls": "++++0000",
+   "signs_differ": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "D": {
+    "R0e": 0.0,
+    "R0l": 0.0,
+    "R1e": 0.0,
+    "R1l": 0.0,
+    "R2e": 0.0,
+    "R2l": 0.0,
+    "R3e": 0.0,
+    "R3l": 0.0
+   },
+   "range": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "argmax": "R0e",
+   "argmin": "R0e",
+   "cls": "00000000",
+   "signs_differ": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "D": {
+    "R0e": -5.0,
+    "R0l": -5.0,
+    "R1e": -7.0,
+    "R1l": -7.0,
+    "R2e": -1.0,
+    "R2l": -1.0,
+    "R3e": -1.0,
+    "R3l": -1.0
+   },
+   "range": 6.0,
+   "lo": 2.0,
+   "hi": 13.0,
+   "argmax": "R2e",
+   "argmin": "R1e",
+   "cls": "00--0000",
+   "signs_differ": false
+  },
+  {
+   "tier": "B",
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "D": {
+    "R0e": 0.0,
+    "R0l": 0.0,
+    "R1e": 0.0,
+    "R1l": 0.0,
+    "R2e": 0.0,
+    "R2l": 0.0,
+    "R3e": 0.0,
+    "R3l": 0.0
+   },
+   "range": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "argmax": "R0e",
+   "argmin": "R0e",
+   "cls": "00000000",
+   "signs_differ": false
+  }
+ ],
+ "mech": [
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R2e",
+   "rescued": 214,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R2l",
+   "rescued": 214,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R3e",
+   "rescued": 214,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R3l",
+   "rescued": 214,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R2e",
+   "rescued": 273,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R2l",
+   "rescued": 273,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R3e",
+   "rescued": 273,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R3l",
+   "rescued": 273,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R2e",
+   "rescued": 110,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R2l",
+   "rescued": 110,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R3e",
+   "rescued": 110,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R3l",
+   "rescued": 110,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R2e",
+   "rescued": 101,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R2l",
+   "rescued": 101,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R3e",
+   "rescued": 101,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R3l",
+   "rescued": 101,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R1e",
+   "rescued": 2,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R1l",
+   "rescued": 2,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R2e",
+   "rescued": 255,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R2l",
+   "rescued": 255,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R3e",
+   "rescued": 255,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R3l",
+   "rescued": 255,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R2e",
+   "rescued": 294,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R2l",
+   "rescued": 294,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R3e",
+   "rescued": 294,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R3l",
+   "rescued": 294,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R3e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R3l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R3e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R3l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R1e",
+   "rescued": 1,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R1l",
+   "rescued": 1,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R2e",
+   "rescued": 8,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R2l",
+   "rescued": 8,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R3e",
+   "rescued": 8,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R3l",
+   "rescued": 8,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R1e",
+   "rescued": 3,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R1l",
+   "rescued": 3,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R2e",
+   "rescued": 4,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R2l",
+   "rescued": 4,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R3e",
+   "rescued": 4,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R3l",
+   "rescued": 4,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R3e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R3l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R3e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R3l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R1e",
+   "rescued": 1,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R1l",
+   "rescued": 1,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R2e",
+   "rescued": 69,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R2l",
+   "rescued": 69,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R3e",
+   "rescued": 69,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R3l",
+   "rescued": 69,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R2e",
+   "rescued": 100,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R2l",
+   "rescued": 100,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R3e",
+   "rescued": 100,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R3l",
+   "rescued": 100,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R2e",
+   "rescued": 93,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R2l",
+   "rescued": 93,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R3e",
+   "rescued": 93,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R3l",
+   "rescued": 93,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R2e",
+   "rescued": 99,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R2l",
+   "rescued": 99,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R3e",
+   "rescued": 99,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R3l",
+   "rescued": 99,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R2e",
+   "rescued": 13,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R2l",
+   "rescued": 13,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R3e",
+   "rescued": 13,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R3l",
+   "rescued": 13,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R2e",
+   "rescued": 100,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R2l",
+   "rescued": 100,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R3e",
+   "rescued": 100,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "prov": "Anthropic",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R3l",
+   "rescued": 100,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R3e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R3l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R3e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R3l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R3e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R3l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R1e",
+   "rescued": 1,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R1l",
+   "rescued": 1,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R2e",
+   "rescued": 1,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R2l",
+   "rescued": 1,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R3e",
+   "rescued": 1,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R3l",
+   "rescued": 1,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R3e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R3l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R3e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash",
+   "prov": "DeepSeek",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R3l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R3e",
+   "rescued": 1,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R3l",
+   "rescued": 1,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R3e",
+   "rescued": 6,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R3l",
+   "rescued": 6,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R3e",
+   "rescued": 6,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R3l",
+   "rescued": 6,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R3e",
+   "rescued": 2,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R3l",
+   "rescued": 2,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R1e",
+   "rescued": 1,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R1l",
+   "rescued": 1,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R2e",
+   "rescued": 1,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R2l",
+   "rescued": 1,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R3e",
+   "rescued": 11,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R3l",
+   "rescued": 11,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R3e",
+   "rescued": 26,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Doubao",
+   "prov": "ByteDance",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R3l",
+   "rescued": 26,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R3e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R3l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R3e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R3l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R3e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R3l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R3e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R3l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R3e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R3l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R3e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GLM-5.4",
+   "prov": "Zhipu",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R3l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R3e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R3l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R3e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R3l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R3e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R3l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R3e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R3l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R3e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R3l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R3e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "GPT-6.2-Sol",
+   "prov": "OpenAI",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R3l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 100
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R3e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R3l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R3e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R3l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R3e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R3l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R3e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R3l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R3e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R3l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R3e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "prov": "Moonshot",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R3l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R3e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T1",
+   "policy": "binding",
+   "rule": "R3l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R3e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T1",
+   "policy": "boundary",
+   "rule": "R3l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R3e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T2",
+   "policy": "binding",
+   "rule": "R3l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R3e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T2",
+   "policy": "boundary",
+   "rule": "R3l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R3e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T3",
+   "policy": "binding",
+   "rule": "R3l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R0l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R1e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R1l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R2e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R2l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R3e",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  },
+  {
+   "model": "gpt-6-luna",
+   "prov": "OpenAI",
+   "family": "T3",
+   "policy": "boundary",
+   "rule": "R3l",
+   "rescued": 0,
+   "broken": 0,
+   "n": 300
+  }
+ ],
+ "loo": {},
+ "accept_gain_R0e_R2e": {
+  "Claude Haiku 5.5": {
+   "gain": 1409,
+   "joint_gain": 1363,
+   "n": 7200
+  },
+  "DeepSeek-V4.1-Flash": {
+   "gain": 1,
+   "joint_gain": 1,
+   "n": 10800
+  },
+  "Doubao": {
+   "gain": 2,
+   "joint_gain": 2,
+   "n": 10800
+  },
+  "GLM-5.4": {
+   "gain": 0,
+   "joint_gain": 0,
+   "n": 10800
+  },
+  "Kimi K3.1 Pro": {
+   "gain": 0,
+   "joint_gain": 0,
+   "n": 10800
+  },
+  "gpt-6-luna": {
+   "gain": 0,
+   "joint_gain": 0,
+   "n": 10800
+  },
+  "Claude Opus 5.5": {
+   "gain": 12,
+   "joint_gain": 12,
+   "n": 1200
+  },
+  "Claude Sonnet 5.5": {
+   "gain": 477,
+   "joint_gain": 474,
+   "n": 1200
+  },
+  "GPT-6.2-Sol": {
+   "gain": 0,
+   "joint_gain": 0,
+   "n": 1200
+  }
+ }
+}

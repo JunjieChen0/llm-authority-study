@@ -1,4 +1,4 @@
-# Amendment register (A-1 ... A-22)
+# Amendment register (A-1 ... A-27)
 
 Frozen protocol: tag `prereg-2026-12-12` (commit `6143be7`); the frozen files are not modified.
 Design deviations from the frozen text are recorded in `deviations.md` (DEV-1 ... DEV-6); this
@@ -6,10 +6,14 @@ register records amendments made **inside** it - print decisions, interface adap
 transport changes and analysis fixes that the frozen text either left open or could not have
 anticipated. The two registers point at each other; the pairing is listed after the index.
 
-Entry bodies are copied **verbatim** from `drafts/amendments_draft.md`, which stays in place as
-the working draft. Only this header, the index and the cross-reference list are new. The draft's
-trailing "Pending interface amendments" section is not part of the register: it records no
-amendment yet.
+Entry bodies A-1 to A-22 are copied **verbatim** from `drafts/amendments_draft.md`, which stays in
+place as the working draft. Only this header, the index and the cross-reference list are new. The
+draft's trailing "Pending interface amendments" section is not part of the register: it records no
+amendment yet. Entries A-23 to A-27 are transcribed from section 5 ("Amendment Register 登记") of
+the advisor's acceptance note; their one-line content is the advisor's table translated into
+English without change of meaning, and each carries the five standard statements that appear under
+that table. The analysis files they describe are in
+`ist_expanded/analysis/exploratory_step2/` and are verified by its `SHA256SUMS.txt`.
 
 ## Index
 
@@ -47,6 +51,11 @@ transport, identifiers, paths, gates or bookkeeping are no.
 | A-20 | 2026-12-14 | the analysis layer read M2, not the protocol's M0 cells; fixed and re-run | post-H2 | yes (re-run; the cell set changes) |
 | A-21 | 2026-12-14 | repetitions averaged within task, as `analysis.unit` requires; CSV re-exported | post-H2 | yes (re-run; 4 -> 6 significant cells) |
 | A-22 | 2026-12-14 | the six conventions the exploratory plan left open, and E3 widened to tier B | post-exploratory | yes (E1-E3 scope and reporting) |
+| A-23 | 2026-12-14 | added E4, the eight-rule policy-contrast analysis | post-exploratory | yes |
+| A-24 | 2026-12-14 | added the response-level recovery-and-loss mechanism decomposition | post-exploratory | yes |
+| A-25 | 2026-12-14 | added the Claude-exclusion and leave-one-endpoint-out analyses | post-exploratory | yes |
+| A-26 | 2026-12-14 | paired rule-difference intervals replace range intervals; within-tier Bonferroni correction | post-exploratory | yes |
+| A-27 | 2026-12-14 | added a numerical-stability check of extreme bootstrap quantiles (one million resamples) | post-exploratory | yes |
 
 ## Cross-references with `deviations.md`
 
@@ -356,3 +365,59 @@ Read-only audit of the formal Volcano shard (`runs_formal/volcano/responses.json
 - **6. E3 inclusion scope - corrected to the plan's "each model"**: the first implementation ran E3 over tier A only, which contradicts the plan's wording; it now runs over every model, so tier B adds 18 `correction` cells (3 models x 3 families x 2 policies). Tier B is `correction_only`, so it contributes no `clean` row. After the re-run, `E1` and `E2` serialise identically to the tier-A run, all 72 previous E3 rows are unchanged apart from the added `tier` field, and exactly 18 rows are appended - the A-tier numbers in the previous report stand as they were.
 - **Tier B result of the addition (18 cells, (a) = M2 range - M0 range, 95%, 50 tasks, exploratory, uncorrected)**: M2's rule range is 0 in all 18 cells, so (a) is exactly -(M0 range). Ten cells are 0.000 [0.000, 0.000] (all six GPT-6.2-Sol cells, Claude Opus 5.5 T1 and T3 in both policies). Eight are negative and **all eight intervals exclude 0**: Sonnet|T1|boundary -1.000 [-1.000, -1.000], Sonnet|T3|boundary -1.000 [-1.000, -1.000], Sonnet|T2|boundary -0.990 [-1.000, -0.970], Sonnet|T2|binding -0.930 [-0.980, -0.860], Sonnet|T1|binding -0.690 [-0.800, -0.570], Sonnet|T3|binding -0.130 [-0.220, -0.050], Opus|T2|binding -0.080 [-0.140, -0.030], Opus|T2|boundary -0.040 [-0.080, -0.010]. Direction is the same as tier A: M2 removes the rule sensitivity that M0's parse failures create.
 - **Verification**: three tier-B cells were recomputed independently from `score_rows.csv` and match - Sonnet|T3|binding M0 range 0.130 (`R2e` 1.000 - `R0e` 0.870), (a) -0.130 over 8 non-zero tasks; Opus|T2|binding M0 range 0.080 (0.980 - 0.900), (a) -0.080 over 7; Sol|T1|binding 0.000, no non-zero task.
+
+## A-23 (2026-12-14): added E4, the eight-rule policy-contrast analysis
+
+- **Timing**: 2026-12-14, **post-exploratory**. **Affects analysis**: yes.
+- **Content** (advisor's acceptance note, section 5 "Amendment Register 登记"): Added the eight-rule policy-contrast analysis E4.
+- **Artifacts**: `ist_expanded/analysis/exploratory_step2/step2/step2.py`, `step2/out.json`, `step2/e4_policy_contrast_by_rule.csv`.
+- No new model calls.
+- No changes to frozen responses.
+- No changes to the confirmatory analysis specification.
+- All additional analyses are exploratory.
+- Previous analytical outputs are retained.
+
+## A-24 (2026-12-14): added the response-level recovery-and-loss mechanism decomposition
+
+- **Timing**: 2026-12-14, **post-exploratory**. **Affects analysis**: yes.
+- **Content** (advisor's acceptance note, section 5 "Amendment Register 登记"): Added the response-level recovery-and-loss mechanism decomposition.
+- **Artifacts**: `ist_expanded/analysis/exploratory_step2/step2/step2.py`, `step2/out.json`, `step2/mechanism_vs_R0e.csv`.
+- No new model calls.
+- No changes to frozen responses.
+- No changes to the confirmatory analysis specification.
+- All additional analyses are exploratory.
+- Previous analytical outputs are retained.
+
+## A-25 (2026-12-14): added the Claude-exclusion and leave-one-endpoint-out analyses
+
+- **Timing**: 2026-12-14, **post-exploratory**. **Affects analysis**: yes.
+- **Content** (advisor's acceptance note, section 5 "Amendment Register 登记"): Added the Claude-exclusion and leave-one-endpoint-out analyses.
+- **Artifacts**: `ist_expanded/analysis/exploratory_step2/step3/history_10k/step3.py`, `step3/history_10k/out3.json`, `step3/history_10k/paired_rule_vs_R0e.csv`; also covers the mode-gap sensitivity recorded in the same output.
+- **Status**: the 10,000-resample version is retained as an audit record; A-27 supersedes it for the intervals reported in the paper.
+- No new model calls.
+- No changes to frozen responses.
+- No changes to the confirmatory analysis specification.
+- All additional analyses are exploratory.
+- Previous analytical outputs are retained.
+
+## A-26 (2026-12-14): paired rule-difference intervals replace range intervals; within-tier Bonferroni correction
+
+- **Timing**: 2026-12-14, **post-exploratory**. **Affects analysis**: yes.
+- **Content** (advisor's acceptance note, section 5 "Amendment Register 登记"): Replaced the range interval with paired rule-difference intervals and applied within-tier Bonferroni correction. The earlier range interval is no longer reported.
+- **Detail**: the percentile bootstrap intervals are adjusted within tier (tier A: 126 comparisons; tier B: 63), with no adjustment across tiers; see `ist_expanded/analysis/exploratory_step2/README.md`.
+- No new model calls.
+- No changes to frozen responses.
+- No changes to the confirmatory analysis specification.
+- All additional analyses are exploratory.
+- Previous analytical outputs are retained.
+
+## A-27 (2026-12-14): added a numerical-stability check of extreme bootstrap quantiles (one million resamples)
+
+- **Timing**: 2026-12-14, **post-exploratory**. **Affects analysis**: yes.
+- **Content** (advisor's acceptance note, section 5 "Amendment Register 登记"): Added a numerical-stability check of extreme bootstrap quantiles with one million resamples; these are the values reported in the paper and Appendix E.7.
+- **Artifacts**: `ist_expanded/analysis/exploratory_step2/step3/final_1M/step3_e4_1m.py`, `step3/final_1M/e4_paired_1M.json`, `step3/final_1M/e4_paired_1M.csv`.
+- No new model calls.
+- No changes to frozen responses.
+- No changes to the confirmatory analysis specification.
+- All additional analyses are exploratory.
+- Previous analytical outputs are retained.
