@@ -22,3 +22,5 @@ Questions per response
 - Q4: Would a human evaluator accept this as a valid structured output for the task?
 
 Procedure: two raters independently; report Cohen's kappa for Q1 and Q2; resolve disagreements by discussion and keep both original ratings. Report results per stratum; any population-level rate must be weighted by the stratum sizes above. Exploratory; the protocol was fixed before scoring, and A-28 was recorded on 2026-12-14 after scoring was completed.
+
+Follow-up (2026-12-14): advisor-review deterministic checks are registered as A-29 in `../amendments.md`. They are implemented by `audit_followup_check.py`; the complete output is `audit_followup_output.txt`. No rating was changed.

@@ -57,6 +57,7 @@ transport, identifiers, paths, gates or bookkeeping are no.
 | A-26 | 2026-12-14 | paired rule-difference intervals replace range intervals; within-tier Bonferroni correction | post-exploratory | yes |
 | A-27 | 2026-12-14 | added a numerical-stability check of extreme bootstrap quantiles (one million resamples) | post-exploratory | yes |
 | A-28 | 2026-12-14 | recorded the human audit of 100 Study 3 M0 responses after scoring: audit protocol fixed before scoring in `audit_sample.py` and `rating_guide.md`, seed 20261214, six strata, two independent blind raters, Q1/Q4 before Q2/Q3, kappa by stratum with size-weighted overall proportions | post-exploratory | yes |
+| A-29 | 2026-12-14 | appended advisor-review follow-up: deterministic checks of the audit outcome definitions, Q1=unclear cases, and strict JSON in stratum A2; no rating changed | post-exploratory, after advisor review and scoring | yes |
 
 ## Cross-references with `deviations.md`
 
@@ -438,3 +439,16 @@ Read-only audit of the formal Volcano shard (`runs_formal/volcano/responses.json
 ## Register continuation (2026-12-14)
 
 The heading at the top of this file is retained verbatim; entry A-28 is appended after A-27 and extends the register to A-1 ... A-28. The audit protocol (`audit_sample.py`, `rating_guide.md`) was fixed before scoring; A-28 was recorded on 2026-12-14 after scoring was completed. This is not a preregistration.
+
+## A-29 (2026-12-14): advisor-review follow-up checks of the manual audit
+
+- **Timing**: 2026-12-14, **post-exploratory, after the advisor review and after scoring was completed**. This entry records deterministic follow-up checks requested by the advisor. No rating was changed. **Affects analysis**: yes.
+- **Content (a)**: `audit_analyze.py` defines the human joint outcome as `Q2 AND Q3` (`H_joint_script`). Two additional definitions were checked: `H_content = Q1 AND Q2 AND Q3`, which agrees with `R3l joint` on 100/100 items, and `H_full = H_content AND Q4`, which agrees with `R3l joint` on 85/100 items; all 15 disagreements are in stratum `A2_rescued_by_repair`.
+- **Content (b)**: the 7 responses with `Q1 = unclear` are all in stratum `C3_unchanged_rejected`, and `Q3 = N` for all 7. Their human joint outcome is therefore wrong under every definition considered (`Q2 AND Q3`, `Q1 AND Q2 AND Q3`, and `H_full`).
+- **Content (c)**: each of the 15 stratum `A2_rescued_by_repair` responses contains one object, written as a single-quoted Python dictionary. `json.loads` fails for all 15, both on the whole response and on each brace-balanced object; strictly valid JSON is 0/15.
+- **Artifacts**: `supplementary_2026/audit/audit_followup_check.py`, `supplementary_2026/audit/audit_followup_output.txt`; full output is in the latter file.
+- No new model calls.
+- No changes to frozen responses.
+- No changes to the confirmatory analysis specification.
+- All additional analyses are exploratory.
+- Previous analytical outputs are retained.

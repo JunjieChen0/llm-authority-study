@@ -1,0 +1,25 @@
+rater sheets identical on Q1-Q4: True
+A1_rescued_by_first_object {'n': 50, 'H_joint_script': 50, 'H_content': 50, 'H_full': 50, 'R3l_joint': 50, 'agree_script_R3l': 50, 'agree_content_R3l': 50, 'agree_full_R3l': 50}
+A2_rescued_by_repair {'n': 15, 'H_joint_script': 15, 'H_content': 15, 'H_full': 0, 'R3l_joint': 15, 'agree_script_R3l': 15, 'agree_content_R3l': 15, 'agree_full_R3l': 0}
+B_newly_accepted_but_wrong {'n': 15, 'H_joint_script': 0, 'H_content': 0, 'H_full': 0, 'R3l_joint': 0, 'agree_script_R3l': 15, 'agree_content_R3l': 15, 'agree_full_R3l': 15}
+C1_unchanged_correct {'n': 5, 'H_joint_script': 5, 'H_content': 5, 'H_full': 5, 'R3l_joint': 5, 'agree_script_R3l': 5, 'agree_content_R3l': 5, 'agree_full_R3l': 5}
+C2_unchanged_accepted_wrong {'n': 8, 'H_joint_script': 0, 'H_content': 0, 'H_full': 0, 'R3l_joint': 0, 'agree_script_R3l': 8, 'agree_content_R3l': 8, 'agree_full_R3l': 8}
+C3_unchanged_rejected {'n': 7, 'H_joint_script': 0, 'H_content': 0, 'H_full': 0, 'R3l_joint': 0, 'agree_script_R3l': 7, 'agree_content_R3l': 7, 'agree_full_R3l': 7, 'Q1_not_Y': 7, 'Q1_not_Y_with_Q3_Y': 0}
+TOTAL {'n': 100, 'H_joint_script': 70, 'H_content': 70, 'H_full': 55, 'R3l_joint': 70, 'agree_script_R3l': 100, 'agree_content_R3l': 100, 'agree_full_R3l': 85, 'Q1_not_Y': 7, 'Q1_not_Y_with_Q3_Y': 0}
+--- A2 strict JSON (json.loads on whole response and on each brace-balanced object)
+AUD-002 whole_valid False objects 1 valid_objects 0
+AUD-012 whole_valid False objects 1 valid_objects 0
+AUD-018 whole_valid False objects 1 valid_objects 0
+AUD-027 whole_valid False objects 1 valid_objects 0
+AUD-028 whole_valid False objects 1 valid_objects 0
+AUD-031 whole_valid False objects 1 valid_objects 0
+AUD-032 whole_valid False objects 1 valid_objects 0
+AUD-049 whole_valid False objects 1 valid_objects 0
+AUD-051 whole_valid False objects 1 valid_objects 0
+AUD-057 whole_valid False objects 1 valid_objects 0
+AUD-060 whole_valid False objects 1 valid_objects 0
+AUD-070 whole_valid False objects 1 valid_objects 0
+AUD-084 whole_valid False objects 1 valid_objects 0
+AUD-089 whole_valid False objects 1 valid_objects 0
+AUD-100 whole_valid False objects 1 valid_objects 0
+A2 responses with any strictly valid JSON: 0 / 15
