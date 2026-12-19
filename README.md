@@ -1,6 +1,6 @@
 # llm-authority-study
 
-Data, scoring code and analysis for Yuyao Jiang, *Format compliance and content correctness in structured LLM evaluation: Parser replay on fixed responses* (preprint, 2026).
+Data, scoring code and analysis for Yuyao Jiang, *Format compliance and content correctness in structured LLM evaluation: Parser replay on fixed responses* (unpublished manuscript, 2026).
 
 ## Original experiments
 
@@ -53,7 +53,7 @@ The table inputs derive from BIPIA commit `a004b69ec0dd446e0afd461d98cb5e96e120a
   author = {Jiang, Yuyao},
   title = {Format compliance and content correctness in structured {LLM} evaluation: Parser replay on fixed responses},
   year = {2026},
-  note = {Preprint}
+  note = {Unpublished manuscript}
 }
 ```
 
